@@ -110,6 +110,27 @@ public class MainActivity extends Activity {
    g.begin(0);say("intro");lesson=!prefs.getBoolean("taught",false);
   }
   void menu(Canvas c){
+   if(h>w*1.15f){
+    float m=w/2,b=560,top=h*.53f;
+    label(c,"ACORN AIR   /   3D",m,42,27,440,DARK);
+    float a=(w-b)/2,y=top;
+    rect(c,a,y,b,360,30,DARK);
+    label(c,"SELECT YOUR GOLFER     "+((g.player+1)%6+1)+" / 6",m,y+30,15,b-40,MINT);
+    label(c,NAMES[g.player],m,y+78,46,b-45,CREAM);
+    label(c,role[g.player],m,y+116,17,b-50,GOLD);
+    label(c,perk[g.player],m,y+144,17,b-50,CREAM);
+    for(int i=0;i<3;i++){
+     double[] stats=SKILL[g.player];float left=a+b*.43f;
+     label(c,new String[]{"Power","Control","Putting"}[i],a+b*.22f,y+178+24*i,15,b*.34f,MINT);
+     rect(c,left,y+174+24*i,b*.52f,9,4,0xff325961);
+     rect(c,left,y+174+24*i,b*.52f*(float)(i==1?1.27-stats[1]*.5:stats[i]/1.21),9,4,i==0?GOLD:MINT);
+    }
+    button(c,"Play as "+NAMES[g.player],a+22,y+262,b-44,GOLD,this::start);
+    button(c,"‹",14,y+155,54,DARK,()->{g.player=(g.player+5)%6;g.rotation=.2;});
+    button(c,"›",w-68,y+155,54,DARK,()->{g.player=(g.player+1)%6;g.rotation=.2;});
+    button(c,"Sound & voices",m-95,y+382,190,DARK,()->dialog=true);
+    return;
+   }
    label(c,"ACORN AIR   /   3D",w*.28f,37,25,w*.43f,DARK);
    float a=w*.53f,b=w*.43f,m=a+b/2;
    rect(c,a,h*.5f-159,b,318,30,DARK);

@@ -4,15 +4,15 @@ Three holes. Six golfers. One acorn air classic, rebuilt for the browser and nat
 
 - **Website:** <https://games.white-rabbit.com.au/squirrel-golf/>
 - **Play in your browser:** <https://games.white-rabbit.com.au/squirrel-golf/play/>
-- **Google Play package:** `whiterabbit.squirrelgolf` (Play title: Squirrel Golf — 0.2.0 (2) is live on internal testing; public store listing in preparation)
-- **Version:** 0.2.0 (version code 2) · Android 8.0+ · targetSdk 36 · OpenGL ES 3 · landscape
+- **Google Play package:** `whiterabbit.squirrelgolf` (Play title: Squirrel Golf — internal testing currently has 0.2.0 (2); public store listing in preparation)
+- **Version:** 0.2.1 (version code 3) source / local S24 test build · Android 8.0+ · targetSdk 36 · OpenGL ES 3 · portrait
 - **Games privacy & terms:** <https://games.white-rabbit.com.au/privacy/> · <https://games.white-rabbit.com.au/terms/>
 
 ## What is in this repository
 
 | Path | What it is |
 |---|---|
-| `app/` | Native Android 0.2.0 game (Java, GLSurfaceView, OpenGL ES 3, Canvas controls, MediaPlayer, SoundPool). Application ID `whiterabbit.squirrelgolf`, namespace `au.com.whiterabbit.acornair`. |
+| `app/` | Native Android 0.2.1 game in portrait (Java, GLSurfaceView, OpenGL ES 3, Canvas controls, MediaPlayer, SoundPool). Application ID `whiterabbit.squirrelgolf`, namespace `au.com.whiterabbit.acornair`. |
 | `web/Acorn-Air-3D.html` | Standalone browser edition — one self-contained HTML file, no server needed. |
 | `web/source/` | Source for the browser edition (`course.js`, `main.js`, `page.html`, `build.sh`, `check.mjs`, `play.py`, Nunito + OFL). |
 | `voice/` | Voice recording list, casting map, trigger/source indexes and synthetic demo audio (`voice/audition/`). See `voice/README-KOKORO.txt`. |
@@ -20,7 +20,7 @@ Three holes. Six golfers. One acorn air classic, rebuilt for the browser and nat
 | `tools/` | Optional desktop authoring helpers (`mesh-source/`, `rebuild-meshes.cjs`) and the voice metadata copies used by the Android module. |
 | `assets/` | App icon / promotional art (`Acorn-Air.png`). |
 
-The previous 0.1.0 WebView prototype remains in git history; this tree is the 0.2.0 native rewrite.
+The previous 0.1.0 WebView prototype remains in git history; this tree is the 0.2.1 native rewrite (portrait, bundled-voice support).
 
 ## The game
 
@@ -49,9 +49,9 @@ Open `web/Acorn-Air-3D.html` directly in a modern browser, or play it at <https:
 The original voice pack is a recording/casting list (245 suggested lines, 1,440 all-voices option); it contains no recordings by default. The Android app supports:
 
 - importing a WAV ZIP via **Sound & voices → Import WAV ZIP** (folders such as `rusty/intro_rusty.wav`, `pip/game_018.wav`; up to 8 MB per file), or
-- putting WAVs in `app/src/main/assets/voices/` before building.
+- putting WAVs in `app/src/main/assets/voices/` before building — they are bundled in the APK and played via `AssetFileDescriptor` (WAVs are stored uncompressed).
 
-Imported files take precedence; partial packs work; missing clips fall back to captions. The app never substitutes a system voice.
+Imported files take precedence; bundled assets are used when no imported file exists; partial packs work; missing clips fall back to captions. The app never substitutes a system voice. The local 0.2.1 (3) S24 test build bundles the 245-clip mixed suggested pack (RUSTY, ACE and NUTWORTH in ElevenLabs voices; TANK, PIP and WILLOW from Kokoro). Voice assets are gitignored and not committed to this public repository.
 
 **Synthetic demo voices in this repo:** `voice/audition/` contains 14 WAV clips — generic male/female squirrel announcers plus one intro and one live line for each of the six golfers, in raw and +8% pitch-shifted "squirrel-tinted" variants. They were generated locally with the open-source **Kokoro-82M** model (no cloud TTS). Casting and speeds are in `voice/voice-map-kokoro.csv` and `voice/README-KOKORO.txt`.
 
@@ -104,13 +104,13 @@ The AAB is written under `app/build/outputs/bundle/release/`.
 
 - Mesh/browser code is derived from the project's three.js-based authoring sources; see `app/src/main/assets/three-license.txt` and `web/source/`.
 - **Nunito** is used under the SIL Open Font License; see `app/src/main/assets/OFL.txt`.
-- **Music:** the original 0.2.0 archive included `res/raw/clubhouse.mp3`, tagged in its metadata as “You Sexy Thing (Acorn Air Clubhouse Edit)” by Hot Chocolate. That commercial track is **not** included in this repository or in the Play build. The app handles a missing clubhouse track gracefully (sound effects and voices still work). To add music, supply an original, royalty-free or properly licensed track as `app/src/main/res/raw/clubhouse.mp3` locally; that path is gitignored.
+- **Music:** the original 0.2.0 archive included `res/raw/clubhouse.mp3`, tagged in its metadata as “You Sexy Thing (Acorn Air Clubhouse Edit)” by Hot Chocolate. That commercial track is **not** included in this repository or in the public/Play build. A private local S24 sideload build (0.2.1 (3), archived outside the repo) included the user-supplied track at the user's request for personal testing only; do not publish or distribute that APK until a licence is confirmed. The app handles a missing clubhouse track gracefully (sound effects and voices still work). To add music in a local build, supply an original, royalty-free or properly licensed track as `app/src/main/res/raw/clubhouse.mp3` locally; that path is gitignored.
 - Voice lines are the project's own script content. Synthetic demo audio uses the open-source Kokoro-82M voice model; verify the model/voice pack licence before commercial redistribution, or replace with human recordings.
 
 ## Test status
 
 - `bash tests/run.sh`: PASS — voice allowlist/ZIP import, penalties, spin, and all 18 golfer/hole simulations.
-- `./gradlew :app:assembleDebug :app:lintDebug`: BUILD SUCCESSFUL (debug APK 0.2.0 with `applicationId whiterabbit.squirrelgolf`).
-- `./gradlew :app:assembleRelease :app:bundleRelease` with the White Rabbit upload key: signed APK/AAB built, targetSdk 36 verified with bundletool, no `clubhouse.mp3` in the APK.
-- **Google Play internal testing:** 0.2.0 (versionCode 2) uploaded and `completed` on the `internal` track (2026-12-31); bundle SHA-256 `18eb0edd6c65e8f743a69981841968b9928ae74dbd74a2b376fca9a90f04dcc7`. Public production release is pending store listing assets, content declarations and review.
-- Physical-phone UI/audio/OpenGL checks are still pending. On-device checklist: launch in airplane mode, rotate the model, start the tutorial, try a putt, trigger a water penalty, finish a round, resume after backgrounding, import a small voice ZIP and check music/effects/voice levels.
+- `./gradlew :app:assembleRelease :app:lintRelease` with the White Rabbit upload key: BUILD SUCCESSFUL for 0.2.1 (versionCode 3) portrait build with 245 bundled voice WAVs; manifest `screenOrientation=portrait` verified; voice assets 245; private S24 APK SHA-256 `d185a640596ca1a4fe0b2b346d1fd48401234e2044afe17cb74475e3fe4c2ae9`.
+- **S24 (SM-S928B, Android 17) on-device check (2026-12-31):** installed 0.2.1 (3); portrait menu and gameplay captured; `dumpsys audio` showed music MediaPlayer started at 44.1 kHz and bundled voice MediaPlayer started at 24 kHz; no MediaPlayer/openFd errors. Private S24 build includes locally supplied music (not public/Play).
+- **Google Play internal testing:** 0.2.0 (versionCode 2) uploaded and `completed` on the `internal` track (2026-12-31); bundle SHA-256 `18eb0edd6c65e8f743a69981841968b9928ae74dbd74a2b376fca9a90f04dcc7`. 0.2.1 not yet uploaded; public production release is pending store listing assets, content declarations and review.
+- Still to check: tutorial/card/settings overlays in portrait on more screen sizes, full round and resume-after-background, water penalty, and voice import.

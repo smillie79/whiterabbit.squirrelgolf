@@ -114,7 +114,7 @@ final class Scene implements GLSurfaceView.Renderer {
  void render(){
   glClearColor(.42f,.8f,.93f,1);glClear(GL_COLOR_BUFFER_BIT|GL_DEPTH_BUFFER_BIT);
   if(g.state==MENU){
-   camera(0,1.54,-5.65,aspect*.63,1.04,0,34);
+   if(aspect<1f)camera(0,1.8,-9.5,0,0,0,34);else camera(0,1.54,-5.65,aspect*.63,1.04,0,34);
    oval(0,-.38,0,9,.29,8,0x58a847);oval(0,-.115,0,1.77,.14,1.44,0xb6e670);
    oval(-.1,.016,0,.89,.02,.49,0x538840);
    for(int j=-4;j<=4;j++)oval(j*2,2.55+sin(j)*.5,6,1.35,.28,.42,0xfff8dd);
@@ -126,7 +126,8 @@ final class Scene implements GLSurfaceView.Renderer {
   boolean putt=g.club==7;
   if(fly){int j=min(g.path.end,(int)(g.age*1.55/DT));x=g.path.x[j];y=g.path.y[j];z=g.path.z[j];}
   if(win){x=FX[h];z=FZ[h];y=c.y(x,z);}
-  double back=putt?3.9:8.4,up=putt?2.05:4.35;
+  boolean portrait=aspect<1f;
+  double back=portrait?(putt?4.3:9.1):(putt?3.9:8.4),up=portrait?(putt?2.35:5.15):(putt?2.05:4.35);
   double tx=x,tz=z,ty=y;
   if(fly&&g.age<.42){
    double u=min(1,g.age/.42);u*=u;tx=g.x+(x-g.x)*u;tz=g.z+(z-g.z)*u;ty=c.y(g.x,g.z)+(y-c.y(g.x,g.z))*u;
@@ -134,7 +135,7 @@ final class Scene implements GLSurfaceView.Renderer {
   if(g.overhead){
    double mx=(g.x+FX[h])*.5,mz=(g.z+FZ[h])*.5;
    camera(mx,max(23,dist*1.31),mz-6,mx,0,mz,52);
-  }else camera(tx-s*back+.32*co,ty+up,tz-co*back-.32*s,tx+s*(fly?3:putt?3:9),ty+(fly?0:.67),tz+co*(fly?3:putt?3:9),49);
+  }else camera(tx-s*back+.32*co,ty+up,tz-co*back-.32*s,tx+s*(fly?3:putt?3:9),ty+(fly?0:.67),tz+co*(fly?3:putt?3:9),portrait?56:49);
   Matrix.setIdentityM(world,0);paint(terrain,-1);
   for(float[] t:c.trees){
    double a=t[0],b=t[1],d=(a-tx)*s+(b-tz)*co,lat=abs((a-tx)*co-(b-tz)*s);
@@ -149,7 +150,7 @@ final class Scene implements GLSurfaceView.Renderer {
    oval(fx+.46*k,fy+2.92*k,fz,.61*k,.29*k,.1*k,0xff4726);
   }
   if(!g.overhead&&(!fly||g.age<.75)){
-   double side=putt?1.25:1.75,a=(win?fx:g.x)-co*side,b=(win?fz:g.z)+s*side;
+   double side=portrait?(putt?.9:1.2):(putt?1.25:1.75),a=(win?fx:g.x)-co*side,b=(win?fz:g.z)+s*side;
    int base=48+(putt?49:0);
    double p=g.power;
    if(g.state==STRIKE)p*=pow(max(0,1-g.age/g.duration()),1.35);

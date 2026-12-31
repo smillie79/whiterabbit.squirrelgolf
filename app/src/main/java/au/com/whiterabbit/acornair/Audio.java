@@ -18,6 +18,7 @@ final class Audio {
  final File dir;
  final List<String[]> lines=new ArrayList<>();
  final Set<String> allowed=new HashSet<>();
+ final Set<String> assetFiles=new HashSet<>();
  final ArrayDeque<String> history=new ArrayDeque<>();
  final MediaPlayer song;
  MediaPlayer voice;
@@ -37,6 +38,10 @@ final class Audio {
      if(!row[0].startsWith("intro_")||row[0].equals("intro_"+folder))allowed.add(folder+"/"+row[0]+".wav");
     }
    }
+  }
+  for(String n:NAMES){
+   String folder=n.toLowerCase(Locale.ROOT);
+   try{String[] fs=ctx.getAssets().list("voices/"+folder);if(fs!=null)for(String f:fs)assetFiles.add(folder+"/"+f);}catch(IOException ignored){}
   }
   int musicId=ctx.getResources().getIdentifier("clubhouse","raw",ctx.getPackageName());
   song=musicId==0?null:MediaPlayer.create(ctx,musicId);if(song!=null)song.setLooping(true);
@@ -67,15 +72,17 @@ final class Audio {
   if(!fresh.isEmpty())pool=fresh;
   Collections.shuffle(pool);
   String[] row=pool.get(0);
-  for(String[] option:pool)if(new File(dir,folder+"/"+option[0]+".wav").isFile()){row=option;break;}
+  for(String[] option:pool){String f=folder+"/"+option[0]+".wav";if(new File(dir,f).isFile()||assetFiles.contains(f)){row=option;break;}}
   history.add(row[0]);if(history.size()>12)history.removeFirst();
   caption=NAMES[player]+"   •   "+row[3];until=android.os.SystemClock.uptimeMillis()+Math.max(3700,59*row[3].length());
   stopVoice();if(paused||(!voices&&!test))return;
   String file=folder+"/"+row[0]+".wav";
+  boolean localFile=new File(dir,file).isFile(),assetFile=assetFiles.contains(file);
+  if(!localFile&&!assetFile)return;
   try{
    MediaPlayer mp=new MediaPlayer();voice=mp;
    File local=new File(dir,file);
-   if(local.isFile())mp.setDataSource(local.getAbsolutePath());
+   if(localFile)mp.setDataSource(local.getAbsolutePath());
    else try(AssetFileDescriptor f=ctx.getAssets().openFd("voices/"+file)){mp.setDataSource(f.getFileDescriptor(),f.getStartOffset(),f.getLength());}
    mp.setOnPreparedListener(v->{if(voice==v&&!paused){volume();v.start();}});
    mp.setOnErrorListener((v,a,b)->{if(voice==v)stopVoice();return true;});
