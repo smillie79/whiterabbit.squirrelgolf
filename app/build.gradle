@@ -7,8 +7,8 @@ android {
         applicationId 'whiterabbit.squirrelgolf'
         minSdk 26
         targetSdk 36
-        versionCode 3
-        versionName '0.2.1'
+        versionCode 4
+        versionName '0.2.2'
     }
     if (System.getenv('SQ_KEYSTORE')) {
         signingConfigs {
@@ -28,9 +28,21 @@ android {
             }
         }
     }
-    androidResources { noCompress += ['bin','wav','mp3'] }
+    androidResources { noCompress += ['bin','wav'] }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
 }
+
+// Prevent an old, ignored private resource from returning in a local build.
+def checkAudio = tasks.register('checkAudio') {
+    def oldTracks = fileTree('src') {
+        include '**/res/raw*/clubhouse.*', '**/assets/**/clubhouse.mp3', '**/assets/**/Clubhouse-Remix.mp3'
+    }
+    inputs.files(oldTracks)
+    doLast {
+        if (!oldTracks.isEmpty()) throw new GradleException('Move the old clubhouse audio outside app/src before building.')
+    }
+}
+tasks.named('preBuild').configure { dependsOn(checkAudio) }

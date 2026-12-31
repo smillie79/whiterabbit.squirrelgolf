@@ -15,6 +15,8 @@ final class Scene implements GLSurfaceView.Renderer {
  private final AssetManager assets;
  private final Golf g;
  private float aspect;
+ private Framing fit;
+ private float shift;
  private int program,matrix,model,tint,eye,ground=-1;
  private final float[] proj=new float[16],view=new float[16],vp=new float[16],actor=new float[16],local=new float[16],world=new float[16];
  private Mesh[] shapes;
@@ -68,7 +70,7 @@ final class Scene implements GLSurfaceView.Renderer {
    for(int i=0;i<colors.length;i++){colors[i]=in.readInt();if(colors[i]!=0)for(int j=0;j<16;j++)poses[i*16+j]=in.readFloat();}
   }catch(IOException ex){throw new IllegalStateException(ex);}
  }
- public void onSurfaceChanged(GL10 ignored,int w,int h){glViewport(0,0,w,h);aspect=(float)w/max(h,1);}
+ public void onSurfaceChanged(GL10 ignored,int w,int h){glViewport(0,0,w,h);aspect=(float)w/max(h,1);fit=new Framing(aspect);}
  void buildGround(){
   if(terrain!=null)glDeleteBuffers(2,terrain.ids,0);
   ground=g.hole;Course c=g.c;
@@ -86,7 +88,7 @@ final class Scene implements GLSurfaceView.Renderer {
   vb.rewind();ib.rewind();terrain=new Mesh(vb,ib,true);
  }
  void camera(double x,double y,double z,double tx,double ty,double tz,float fov){
-  Matrix.perspectiveM(proj,0,fov,aspect,.055f,750);
+  Matrix.perspectiveM(proj,0,fov,aspect,.055f,1100);proj[9]=shift;
   Matrix.setLookAtM(view,0,(float)x,(float)y,(float)-z,(float)tx,(float)ty,(float)-tz,0,1,0);
   Matrix.multiplyMM(vp,0,proj,0,view,0);glUniformMatrix4fv(matrix,1,false,vp,0);glUniform3f(eye,(float)x,(float)y,(float)-z);
  }
@@ -113,8 +115,13 @@ final class Scene implements GLSurfaceView.Renderer {
  }
  void render(){
   glClearColor(.42f,.8f,.93f,1);glClear(GL_COLOR_BUFFER_BIT|GL_DEPTH_BUFFER_BIT);
+  if(fit==null)return;
+  shift=0;
   if(g.state==MENU){
-   if(aspect<1f)camera(0,1.8,-9.5,0,0,0,34);else camera(0,1.54,-5.65,aspect*.63,1.04,0,34);
+   if(aspect<1){
+    shift=-.38f;
+    camera(0,1.18,-fit.menuDistance(),0,1.18,0,fit.fov);
+   }else camera(0,1.54,-5.65,aspect*.63,1.04,0,34);
    oval(0,-.38,0,9,.29,8,0x58a847);oval(0,-.115,0,1.77,.14,1.44,0xb6e670);
    oval(-.1,.016,0,.89,.02,.49,0x538840);
    for(int j=-4;j<=4;j++)oval(j*2,2.55+sin(j)*.5,6,1.35,.28,.42,0xfff8dd);
@@ -126,16 +133,25 @@ final class Scene implements GLSurfaceView.Renderer {
   boolean putt=g.club==7;
   if(fly){int j=min(g.path.end,(int)(g.age*1.55/DT));x=g.path.x[j];y=g.path.y[j];z=g.path.z[j];}
   if(win){x=FX[h];z=FZ[h];y=c.y(x,z);}
-  boolean portrait=aspect<1f;
-  double back=portrait?(putt?4.3:9.1):(putt?3.9:8.4),up=portrait?(putt?2.35:5.15):(putt?2.05:4.35);
+  double back=putt?3.9:8.4,up=putt?2.05:4.35;
   double tx=x,tz=z,ty=y;
   if(fly&&g.age<.42){
    double u=min(1,g.age/.42);u*=u;tx=g.x+(x-g.x)*u;tz=g.z+(z-g.z)*u;ty=c.y(g.x,g.z)+(y-c.y(g.x,g.z))*u;
   }
   if(g.overhead){
    double mx=(g.x+FX[h])*.5,mz=(g.z+FZ[h])*.5;
-   camera(mx,max(23,dist*1.31),mz-6,mx,0,mz,52);
-  }else camera(tx-s*back+.32*co,ty+up,tz-co*back-.32*s,tx+s*(fly?3:putt?3:9),ty+(fly?0:.67),tz+co*(fly?3:putt?3:9),portrait?56:49);
+   double yaw=atan2(FX[h]-g.x,FZ[h]-g.z);
+   camera(mx-2*sin(yaw),fit.overviewHeight(dist),mz-2*cos(yaw),mx,1,mz,fit.fov);
+  }else if(aspect<1){
+   // Offset the rig together so the full tail and club stay inside the portrait view.
+   double follow=fly?min(1,max(0,(g.age-.28)/.5)):0;
+   follow=follow*follow*(3-2*follow);
+   double d=fit.distance(putt),pitch=toRadians(putt?26:20);
+   double side=win?.65:fit.offset(putt)*(1-follow);
+   double xx=tx-co*side,zz=tz+s*side;
+   shift=(float)(.26-.16*follow);
+   camera(xx-d*cos(pitch)*s,ty+d*sin(pitch),zz-d*cos(pitch)*co,xx,ty,zz,fit.fov);
+  }else camera(tx-s*back+.32*co,ty+up,tz-co*back-.32*s,tx+s*(fly?3:putt?3:9),ty+(fly?0:.67),tz+co*(fly?3:putt?3:9),49);
   Matrix.setIdentityM(world,0);paint(terrain,-1);
   for(float[] t:c.trees){
    double a=t[0],b=t[1],d=(a-tx)*s+(b-tz)*co,lat=abs((a-tx)*co-(b-tz)*s);
@@ -150,7 +166,7 @@ final class Scene implements GLSurfaceView.Renderer {
    oval(fx+.46*k,fy+2.92*k,fz,.61*k,.29*k,.1*k,0xff4726);
   }
   if(!g.overhead&&(!fly||g.age<.75)){
-   double side=portrait?(putt?.9:1.2):(putt?1.25:1.75),a=(win?fx:g.x)-co*side,b=(win?fz:g.z)+s*side;
+   double side=putt?1.25:1.75,a=(win?fx:g.x)-co*side,b=(win?fz:g.z)+s*side;
    int base=48+(putt?49:0);
    double p=g.power;
    if(g.state==STRIKE)p*=pow(max(0,1-g.age/g.duration()),1.35);
@@ -159,7 +175,7 @@ final class Scene implements GLSurfaceView.Renderer {
    golfer(a,c.y(a,b)-.025+(win?.29*abs(sin(g.age*6)):0),b,win?-g.aim:PI/2-g.aim,putt?.72f:1,frame);
   }
   if(!win){
-   double rad=g.overhead?max(.4,dist*.014):putt?.082:.13;
+   double rad=g.overhead?max(.4,dist*.014):putt?.09:.145;
    oval(x,c.y(x,z)+.025,z,rad*1.35,.018,rad,0x253e28);
    oval(x,y+rad,z,rad,rad,rad,0xfffcec);
   }

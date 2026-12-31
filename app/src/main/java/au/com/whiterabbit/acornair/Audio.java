@@ -20,11 +20,10 @@ final class Audio {
  final Set<String> allowed=new HashSet<>();
  final Set<String> assetFiles=new HashSet<>();
  final ArrayDeque<String> history=new ArrayDeque<>();
- final MediaPlayer song;
  MediaPlayer voice;
  final SoundPool fx;
  int shot,putt;
- boolean music=true,voices=true,effects=true,paused=true,soft=false;
+ boolean voices=true,effects=true,paused=true;
  int mode;
  String caption="";
  long until;
@@ -43,20 +42,13 @@ final class Audio {
    String folder=n.toLowerCase(Locale.ROOT);
    try{String[] fs=ctx.getAssets().list("voices/"+folder);if(fs!=null)for(String f:fs)assetFiles.add(folder+"/"+f);}catch(IOException ignored){}
   }
-  int musicId=ctx.getResources().getIdentifier("clubhouse","raw",ctx.getPackageName());
-  song=musicId==0?null:MediaPlayer.create(ctx,musicId);if(song!=null)song.setLooping(true);
   fx=new SoundPool.Builder().setMaxStreams(3).setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_GAME).build()).build();
   shot=fx.load(ctx,R.raw.drive,1);putt=fx.load(ctx,R.raw.putt,1);
  }
- void volume(){
-  if(song==null)return;
-  float v=voice!=null?.045f:soft?.08f:.245f;song.setVolume(v,v);
-  if(music&&!paused){if(!song.isPlaying())song.start();}else if(song.isPlaying())song.pause();
- }
- void stopVoice(){if(voice!=null){voice.release();voice=null;}volume();}
+ void stopVoice(){if(voice!=null){voice.release();voice=null;}}
  void pause(){paused=true;stopVoice();fx.autoPause();}
- void resume(){paused=false;volume();}
- void release(){pause();if(song!=null)song.release();fx.release();}
+ void resume(){paused=false;}
+ void release(){pause();fx.release();}
  void swing(boolean putting){if(effects)fx.play(putting?putt:shot,.85f,.85f,1,0,1);}
  void say(int player,String trigger,boolean test){
   if(!test&&(mode==3||trigger.isEmpty()))return;
@@ -84,7 +76,7 @@ final class Audio {
    File local=new File(dir,file);
    if(localFile)mp.setDataSource(local.getAbsolutePath());
    else try(AssetFileDescriptor f=ctx.getAssets().openFd("voices/"+file)){mp.setDataSource(f.getFileDescriptor(),f.getStartOffset(),f.getLength());}
-   mp.setOnPreparedListener(v->{if(voice==v&&!paused){volume();v.start();}});
+   mp.setOnPreparedListener(v->{if(voice==v&&!paused){v.start();}});
    mp.setOnErrorListener((v,a,b)->{if(voice==v)stopVoice();return true;});
    mp.setOnCompletionListener(v->{if(voice==v)stopVoice();});
    mp.prepareAsync();
