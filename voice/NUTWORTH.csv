@@ -1,0 +1,40 @@
+﻿character,trigger,text,file,status,other_triggers,audience,cue,id,sources,voice_key,base_voice
+NUTWORTH,avoidPayment,"The scorecard doesn't lie, and neither does my memory.",nutworth/new_023.wav,New trigger,,Mates,Someone tries to avoid paying,new_023,new_023,nutworth,male
+NUTWORTH,bad,That’s why they call it ‘golf’ — all the other four-letter words were taken.,nutworth/game_008.wav,Live,,Corporate,Bad shot,game_008,game_008,nutworth,male
+NUTWORTH,chunk,Just setting a realistic benchmark for everyone else.,nutworth/game_048.wav,Live,,Mates,Poor tee shot,game_048,game_048 new_048,nutworth,male
+NUTWORTH,chunk,That's what we call a 'gentleman's start.',nutworth/new_014.wav,New line • existing trigger,,Mates,A tee shot that barely moves,new_014,new_014,nutworth,male
+NUTWORTH,eight,Put me down for a snowman.,nutworth/game_007.wav,Live,,Mates,Eight on a hole,game_007,game_007,nutworth,male
+NUTWORTH,firstTee,My handicap is 18. My confidence is scratch. My anxiety is off the charts.,nutworth/new_025.wav,New trigger,,Mates,First tee nerves,new_025,new_025,nutworth,male
+NUTWORTH,green,Time to bring out the putter.,nutworth/game_106.wav,Live,,"Mates, Corporate, Family",green,game_106,game_106,nutworth,male
+NUTWORTH,intro,"Hmm. Wind, slope… yes. Definitely a tree.",nutworth/intro_nutworth.wav,Fixed intro,,"Mates, Corporate, Family",First confirmed selection or Test voice,intro_nutworth,intro_nutworth,nutworth,male
+NUTWORTH,lip,It had a look. Didn’t like the rent.,nutworth/game_067.wav,Live,,"Mates, Corporate, Family",lip,game_067,game_067,nutworth,male
+NUTWORTH,longGimme,That's not inside the leather—that's inside the parking lot.,nutworth/new_017.wav,New trigger,,Mates,Someone asks for a gimme from twelve feet,new_017,new_017,nutworth,male
+NUTWORTH,longGimme,That's not inside the leather—that's inside the car park.,nutworth/new_060.wav,New trigger,,Mates,Long gimme,new_060,new_060,nutworth,male
+NUTWORTH,lucky,I'd like to thank that tree for its assistance and my opponent for his silence.,nutworth/new_073.wav,New line • existing trigger,recoveryTree,Mates,Lucky,new_073,new_073 new_089,nutworth,male
+NUTWORTH,negotiateStrokes,"You want strokes? Fair dinkum, I'll give you two a side and a shoulder to cry on.",nutworth/new_037.wav,New trigger,,Mates,Negotiate strokes,new_037,new_037,nutworth,male
+NUTWORTH,opponentThreePutt,You're not putting. You're conducting a survey of the green.,nutworth/new_120.wav,New trigger,,Mates,A mate three-putts,new_120,new_120,nutworth,male
+NUTWORTH,par,All square on that one.,nutworth/game_097.wav,Live,,"Mates, Corporate, Family",par,game_097,game_097,nutworth,male
+NUTWORTH,par,Right on the nut.,nutworth/game_123.wav,Live,,"Mates, Corporate, Family",Par,game_123,game_123,nutworth,male
+NUTWORTH,pluggedLie,Great. My ball's found the one spot in this bunker with a mortgage.,nutworth/new_082.wav,New trigger,,Mates,A fried-egg lie,new_082,new_082,nutworth,male
+NUTWORTH,pressAfterBirdie,Easy there—one good hole doesn't make you a bookie.,nutworth/new_002.wav,New trigger,,Mates,Someone wants to press after a birdie,new_002,new_002,nutworth,male
+NUTWORTH,rakeOut,That's not a penalty—that's just me being tidy.,nutworth/new_097.wav,New trigger,,Mates,Leaving the rake outside the bunker,new_097,new_097,nutworth,male
+NUTWORTH,rematchThreat,I've heard that before. I've got the receipts.,nutworth/new_125.wav,New trigger,,Mates,"Someone says ""I'll get you next week.""",new_125,new_125,nutworth,male
+NUTWORTH,renegotiateBet,"The bet was locked on the first tee, not in your imagination.",nutworth/new_006.wav,New trigger,,Mates,Someone tries to renegotiate a bet,new_006,new_006 new_041,nutworth,male
+NUTWORTH,roughRound,"My handicap isn’t a number, it’s a cry for help.",nutworth/game_028.wav,Live,,Mates,Rough scorecard,game_028,game_028,nutworth,male
+NUTWORTH,roughRound,I didn’t play golf today — I went for a long walk and occasionally swung a stick in anger.,nutworth/game_041.wav,Live,,Mates,Tallying the score,game_041,game_041,nutworth,male
+NUTWORTH,round,Meeting adjourned. Same time next week?,nutworth/game_117.wav,Live,,Corporate,Round complete,game_117,game_117,nutworth,male
+NUTWORTH,sandOvershoot,I was aiming for the next tee. Efficient golf.,nutworth/new_103.wav,New trigger,,Mates,After a bunker shot goes fifty metres past the green,new_103,new_103,nutworth,male
+NUTWORTH,save,Just like we drew it up.,nutworth/game_080.wav,Live,,"Mates, Corporate, Family",save,game_080,game_080,nutworth,male
+NUTWORTH,shank,That's called a 'strategic redirect.',nutworth/new_029.wav,New trigger,,Mates,After a shank,new_029,new_029,nutworth,male
+NUTWORTH,shank,That's not a shank—it's a strategic redirect.,nutworth/new_069.wav,New trigger,,Mates,Shank,new_069,new_069,nutworth,male
+NUTWORTH,short,Just needed one more revolution.,nutworth/game_063.wav,Live,,"Mates, Corporate, Family",short,game_063,game_063,nutworth,male
+NUTWORTH,short,Let’s pencil in a follow-up.,nutworth/game_113.wav,Live,,Corporate,Short putt,game_113,game_113,nutworth,male
+NUTWORTH,slice,That’s a very wide right turn.,nutworth/game_086.wav,Live,,"Mates, Corporate, Family",slice,game_086,game_086,nutworth,male
+NUTWORTH,slow,Shall we set up a meeting to discuss the swing?,nutworth/game_120.wav,Live,,Corporate,Waiting,game_120,game_120,nutworth,male
+NUTWORTH,slowGroup,I think they’re reading the green in Braille.,nutworth/game_026.wav,Guide only,,Mates,Slow group ahead,game_026,game_026,nutworth,male
+NUTWORTH,slowOpponentPutt,Take your time. We've got all day. Literally. The sun's still up.,nutworth/new_112.wav,New trigger,,Mates,A mate takes forever to line up a putt,new_112,new_112,nutworth,male
+NUTWORTH,trapped,Found the sand again. Very consistent.,nutworth/game_060.wav,Live,,"Mates, Corporate, Family",trapped,game_060,game_060,nutworth,male
+NUTWORTH,trapped,Just checking the sand quality. Very gritty. Would not recommend.,nutworth/new_085.wav,New line • existing trigger,,Mates,Leaving it in the bunker,new_085,new_085,nutworth,male
+NUTWORTH,water,Good depth. Wrong sport.,nutworth/game_057.wav,Live,,"Mates, Corporate, Family",water,game_057,game_057,nutworth,male
+NUTWORTH,water,I’ll file that under liquid assets.,nutworth/game_114.wav,Live,,Corporate,Water,game_114,game_114,nutworth,male
+NUTWORTH,wood,Pure course management.,nutworth/game_035.wav,Live,,"Mates, Corporate, Family",Tree rebound,game_035,game_035,nutworth,male

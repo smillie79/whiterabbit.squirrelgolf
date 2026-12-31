@@ -1,0 +1,41 @@
+﻿character,trigger,text,file,status,other_triggers,audience,cue,id,sources,voice_key,base_voice
+TANK,badWeather,Perfect golf weather—for ducks and people who already lost their money.,tank/new_031.wav,New trigger,,Mates,Weather turns bad,new_031,new_031,tank,male
+TANK,beerExcuse,"Good, because your golf's not here at all.",tank/new_118.wav,New trigger,,Mates,"A mate says ""I'm just here for the beers.""",new_118,new_118,tank,male
+TANK,bogey,Nearly had par there.,tank/game_109.wav,Live,,"Mates, Corporate, Family",bogey,game_109,game_109,tank,male
+TANK,bunkerDepth,Deep enough to lose a small child and your sense of humour.,tank/new_081.wav,New trigger,,Mates,Someone asks how deep the bunker is,new_081,new_081,tank,male
+TANK,bush,Anyone see where I parked the ball?,tank/game_075.wav,Live,,"Mates, Corporate, Family",bush,game_075,game_075,tank,male
+TANK,buyDrinks,"I played terrible, so I’m drinking to forget. You played great, so you’re drinking to celebrate.",tank/game_029.wav,Guide only,,Mates,First round,game_029,game_029,tank,male
+TANK,chunk,Still your turn.,tank/game_002.wav,Live,,Mates,Chunked drive,game_002,game_002,tank,male
+TANK,chunk,Great worm-burner — no birds were harmed in that shot.,tank/game_033.wav,Live,,"Mates, Family",Topped shot,game_033,game_033,tank,male
+TANK,chunk,Good news. I can still see it.,tank/game_087.wav,Live,,"Mates, Corporate, Family",chunk,game_087,game_087,tank,male
+TANK,chunk,I was aiming for the senior tees—mission accomplished.,tank/new_010.wav,New line • existing trigger,,Mates,A drive that goes nowhere,new_010,new_010,tank,male
+TANK,collectBet,Settle up slow—I want to savour the look on your face.,tank/new_043.wav,New trigger,,Mates,Collect bet,new_043,new_043,tank,male
+TANK,collectDrinks,Thanks for sponsoring today’s beers — same handicaps next week?,tank/game_054.wav,Guide only,,Mates,Collecting at the 19th,game_054,game_054 new_063,tank,male
+TANK,driveDistance,Far enough that you should stop asking questions.,tank/new_015.wav,New trigger,,Mates,Someone asks how far your drive went,new_015,new_015,tank,male
+TANK,firstTee,"Righto, let's get this over with before I sober up.",tank/new_105.wav,New trigger,,Mates,"First tee, everyone's watching",new_105,new_105,tank,male
+TANK,gimme,"I'd love to give you that, but I really want to see you earn it.",tank/new_057.wav,New line • existing trigger,,Mates,Gimme,new_057,new_057,tank,male
+TANK,handicapBoast,"Handicap's a number, mate. Yours is a cry for help.",tank/new_109.wav,New trigger,,Mates,Someone brags about their handicap,new_109,new_109,tank,male
+TANK,hitInto,"Oi! I'm right here! You want to lose your money, not my teeth.",tank/new_124.wav,New trigger,,Mates,A mate hits into you,new_124,new_124,tank,male
+TANK,intro,"Right! Stand back, little nuts.",tank/intro_tank.wav,Fixed intro,,"Mates, Corporate, Family",First confirmed selection or Test voice,intro_tank,intro_tank,tank,male
+TANK,longSandShot,I've got a good feeling about this. Ignore the last four holes.,tank/new_102.wav,New trigger,,Mates,Staring down a long bunker shot,new_102,new_102,tank,male
+TANK,lost,"Forget it, that ball belongs to the course now.",tank/game_021.wav,Live,,"Mates, Corporate, Family",Calling off the search,game_021,game_021,tank,male
+TANK,opener,Should we order lunch while they line up that six-footer?,tank/game_024.wav,Live,,Mates,Waiting on the tee,game_024,game_024,tank,male
+TANK,opponentBoasts,I've seen your swing. Confidence is a hell of a drug.,tank/new_004.wav,New trigger,,Mates,A confident opponent,new_004,new_004,tank,male
+TANK,opponentMissFairway,"Fairway's over there, mate—just thought I'd mention it.",tank/new_049.wav,New trigger,,Mates,Opponent miss fairway,new_049,new_049,tank,male
+TANK,opponentSulks,"Don't sulk. It's not a good look on anyone, and it's a terrible look on you.",tank/new_131.wav,New trigger,,Mates,Someone's sulking after a bad hole,new_131,new_131,tank,male
+TANK,par,Right on the money.,tank/game_098.wav,Live,,"Mates, Corporate, Family",par,game_098,game_098,tank,male
+TANK,past,"Good speed, wrong country.",tank/game_040.wav,Live,,"Mates, Family",Long putt,game_040,game_040,tank,male
+TANK,phoneRings,That's a one-shot penalty and a lifetime of grief from me.,tank/new_113.wav,New trigger,,Mates,Someone's phone goes off mid-backswing,new_113,new_113,tank,male
+TANK,punchOut,"Not pretty, but neither's your scorecard.",tank/new_087.wav,New trigger,,Mates,Punching out to the fairway,new_087,new_087,tank,male
+TANK,refuseMulligan,Mulligans are for practice rounds and broken promises.,tank/new_019.wav,New trigger,,Mates,Refusing a mulligan request,new_019,new_019 new_058 new_114,tank,male
+TANK,roughRound,I'm not playing badly—I'm just exploring the course's hidden features.,tank/new_026.wav,New line • existing trigger,,Mates,A bad round,new_026,new_026,tank,male
+TANK,sand,I should’ve packed a bucket and spade.,tank/game_058.wav,Live,,"Mates, Corporate, Family",sand,game_058,game_058,tank,male
+TANK,sandCompliment,"Don't—I've had plenty of practice. Too much, honestly.",tank/new_094.wav,New trigger,,Mates,Someone compliments your sand game,new_094,new_094,tank,male
+TANK,save,Back in business!,tank/game_079.wav,Live,,"Mates, Corporate, Family",save,game_079,game_079,tank,male
+TANK,setStakes,"Let's keep it small—a slab or your dignity, dealer's choice.",tank/new_035.wav,New trigger,,Mates,Set stakes,new_035,new_035,tank,male
+TANK,short,Does your husband play?,tank/game_016.wav,Live,,Mates,Slow putt,game_016,game_016,tank,male
+TANK,threePutt,I was just checking the hole was still there. Twice.,tank/new_070.wav,New trigger,,Mates,Three putt,new_070,new_070,tank,male
+TANK,trapped,You building a castle in there or playing golf?,tank/game_005.wav,Live,,Mates,Bunker struggles,game_005,game_005,tank,male
+TANK,trapped,At least I’m getting my beach time in today.,tank/game_036.wav,Live,sand,"Mates, Corporate, Family",Bunker,game_036,game_036,tank,male
+TANK,trapped,I think I live here now.,tank/game_061.wav,Live,,"Mates, Corporate, Family",trapped,game_061,game_061,tank,male
+TANK,wood,Nice pass. The tree sent it straight back.,tank/game_071.wav,Live,,"Mates, Corporate, Family",wood,game_071,game_071,tank,male

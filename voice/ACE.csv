@@ -1,0 +1,35 @@
+﻿character,trigger,text,file,status,other_triggers,audience,cue,id,sources,voice_key,base_voice
+ACE,ace,One swing. No witnesses. Typical.,ace/game_121.wav,Live,,"Mates, Corporate, Family",Hole in one,game_121,game_121,ace,male
+ACE,bogey,One over. We’ll get it back.,ace/game_108.wav,Live,,"Mates, Corporate, Family",bogey,game_108,game_108,ace,male
+ACE,close,"Put your wallets away, boys, the tape measure stays in the bag.",ace/game_049.wav,Live,,Mates,Close on a par 3,game_049,game_049 new_053,ace,male
+ACE,close,Almost in the tin!,ace/game_082.wav,Live,,"Mates, Corporate, Family",close,game_082,game_082,ace,male
+ACE,clubhouseRace,"Then you'd better start jogging, mate.",ace/new_134.wav,New trigger,,Mates,"A mate says ""last one to the clubhouse buys.""",new_134,new_134,ace,male
+ACE,collectBet,"I'll take that in cash, card, or a round of drinks with a sincere apology.",ace/new_024.wav,New trigger,,Mates,Collecting winnings,new_024,new_024,ace,male
+ACE,collectBet,Thanks for the donation. I'll invest it wisely—probably in the bar tab.,ace/new_126.wav,New trigger,,Mates,A mate pays up,new_126,new_126,ace,male
+ACE,courseComplaint,The course is fine. It's the golfer who needs a tune-up.,ace/new_032.wav,New trigger,,Mates,Someone complains about the course,new_032,new_032 new_072,ace,male
+ACE,declinePress,"I'd love to take your money twice, but I'm already busy spending it once.",ace/new_001.wav,New trigger,,Mates,Declining a press,new_001,new_001,ace,male
+ACE,fairway,Centre cut. Lovely.,ace/game_101.wav,Live,,"Mates, Corporate, Family",fairway,game_101,game_101,ace,male
+ACE,fairway,Straight down the middle.,ace/game_104.wav,Live,,"Mates, Corporate, Family",fairway,game_104,game_104,ace,male
+ACE,fairway,"That's not a drive, that's a statement.",ace/new_009.wav,New line • existing trigger,,Mates,A drive that finds the fairway,new_009,new_009 new_046,ace,male
+ACE,flopOverBunker,"High risk, high reward, medium embarrassment.",ace/new_100.wav,New trigger,,Mates,Hitting a flop shot over a bunker,new_100,new_100,ace,male
+ACE,great,That’s one for the highlight reel!,ace/game_095.wav,Live,,"Mates, Corporate, Family",great,game_095,game_095,ace,male
+ACE,intro,"Heads up! Big stick, tiny paws.",ace/intro_ace.wav,Fixed intro,,"Mates, Corporate, Family",First confirmed selection or Test voice,intro_ace,intro_ace,ace,male
+ACE,lip,Right round the rim!,ace/game_068.wav,Live,,"Mates, Corporate, Family",lip,game_068,game_068,ace,male
+ACE,long,Good luck beating that — bring a packed lunch if you’re walking past it.,ace/game_047.wav,Live,,Mates,Crushing a drive,game_047,game_047 new_045,ace,male
+ACE,long,That one needs a boarding pass!,ace/game_089.wav,Live,,"Mates, Corporate, Family",long,game_089,game_089,ace,male
+ACE,lost,"If anyone asks, it was a practice ball.",ace/game_077.wav,Live,,"Mates, Corporate, Family",lost,game_077,game_077,ace,male
+ACE,lucky,Member’s bounce!,ace/game_017.wav,Live,,"Mates, Family",Member’s bounce,game_017,game_017,ace,male
+ACE,opponentLosing,"Don't worry, mate. You're not losing—you're donating.",ace/new_115.wav,New trigger,,Mates,Someone's losing badly,new_115,new_115,ace,male
+ACE,opponentTop,Good to see you've brought your A-game. Shame it's the A for 'awful.',ace/new_106.wav,New trigger,,Mates,A mate tops it off the first tee,new_106,new_106,ace,male
+ACE,perfectSandShot,That's not luck. That's about ten years of embarrassing myself in sand.,ace/new_093.wav,New trigger,,Mates,A perfect bunker shot,new_093,new_093,ace,male
+ACE,riskyBet,You’re writing cheques your short game can’t cash.,ace/game_046.wav,Guide only,,Mates,Risky bet,game_046,game_046,ace,male
+ACE,riskyBet,"You're writing cheques your short game can't cash, mate.",ace/new_038.wav,New trigger,,Mates,Risky bet,new_038,new_038,ace,male
+ACE,roughShank,"That's called a 'strategic redirect.' It's a technique, mate.",ace/new_088.wav,New trigger,,Mates,After a shank out of the rough,new_088,new_088,ace,male
+ACE,save,Saved it like a true professional.,ace/game_012.wav,Live,,"Mates, Corporate, Family",Good recovery,game_012,game_012,ace,male
+ACE,short,You’re still away.,ace/game_006.wav,Live,,Mates,Short putt missed,game_006,game_006,ace,male
+ACE,short,Did you hit it with your purse?,ace/game_039.wav,Live,,Mates,Left it short,game_039,game_039,ace,male
+ACE,short,Someone left the handbrake on.,ace/game_064.wav,Live,,"Mates, Corporate, Family",short,game_064,game_064,ace,male
+ACE,slow,"Take one more practice swing, I don’t think the grass heard you.",ace/game_027.wav,Live,,Mates,Long pre-shot routine,game_027,game_027,ace,male
+ACE,swingSpeed,Flat out like a lizard drinking—and that's just my swing speed.,ace/new_077.wav,New trigger,,Mates,Swing speed,new_077,new_077,ace,male
+ACE,winLongestDrive,Write my name down. In pen. The kind that doesn't erase.,ace/new_013.wav,New trigger,,Mates,Nailing the longest drive,new_013,new_013,ace,male
+ACE,winLongestDrive,Write my name down. In pen. The kind that doesn't rub out.,ace/new_050.wav,New trigger,,Mates,Win longest drive,new_050,new_050,ace,male

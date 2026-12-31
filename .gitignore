@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+build/
+local.properties
+*.jks
+*.keystore
+*.iml
+*.apk
+*.aab
+app/src/main/res/raw/clubhouse.mp3
+app/src/main/assets/voices/

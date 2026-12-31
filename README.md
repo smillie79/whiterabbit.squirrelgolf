@@ -1,21 +1,104 @@
-# Acorn Air • Squirrel Golf 0.1.0
+# Squirrel Golf — Acorn Air 3D
 
-A standalone, offline arcade game with the Secret Squirrel crew. The package au.com.whiterabbit.acornair has its own local save. No messenger install or login needed.
+Three holes. Six golfers. One acorn air classic, rebuilt for the browser and native Android in 3D.
 
-## Play
+- **Website:** <https://games.white-rabbit.com.au/squirrel-golf/>
+- **Play in your browser:** <https://games.white-rabbit.com.au/squirrel-golf/play/>
+- **Google Play package:** `whiterabbit.squirrelgolf` (Play title: Squirrel Golf — release in preparation)
+- **Version:** 0.2.0 (version code 2) · Android 8.0+ · OpenGL ES 3 · landscape
+- **Games privacy & terms:** <https://games.white-rabbit.com.au/privacy/> · <https://games.white-rabbit.com.au/terms/>
 
-Open Acorn-Air.html in a modern browser, or install the debug-signed Acorn-Air.apk on Android 8 or later with an up-to-date Android System WebView. With USB debugging authorised, run `adb -s SERIAL install -r Acorn-Air.apk` using the phone serial from `adb devices`. Launch Acorn Air and turn the phone sideways.
+## What is in this repository
 
-Pick your flyer under Crew. Drag anywhere towards the flag, aiming upwards. More distance means more power. Release to launch. Tap once in flight to slow down and drop. Wind bends the path and mushrooms bounce you. Water costs the stroke and returns you to the last safe spot. Try a short backwards shot if you overshoot.
+| Path | What it is |
+|---|---|
+| `app/` | Native Android 0.2.0 game (Java, GLSurfaceView, OpenGL ES 3, Canvas controls, MediaPlayer, SoundPool). Application ID `whiterabbit.squirrelgolf`, namespace `au.com.whiterabbit.acornair`. |
+| `web/Acorn-Air-3D.html` | Standalone browser edition — one self-contained HTML file, no server needed. |
+| `web/source/` | Source for the browser edition (`course.js`, `main.js`, `page.html`, `build.sh`, `check.mjs`, `play.py`, Nunito + OFL). |
+| `voice/` | Voice recording list, casting map, trigger/source indexes and synthetic demo audio (`voice/audition/`). See `voice/README-KOKORO.txt`. |
+| `tests/` | Pure-Java logic tests (`Checks` covers voice allowlist/import, penalties and spin; `Play` simulates all 18 golfer/hole combinations). |
+| `tools/` | Optional desktop authoring helpers (`mesh-source/`, `rebuild-meshes.cjs`) and the voice metadata copies used by the Android module. |
+| `assets/` | App icon / promotional art (`Acorn-Air.png`). |
 
-Each acorn earns 40 points. Par earns 150, adjusted by 30 per stroke above or below par with a floor of 10 before acorns. Pause to save and exit. Leaving midair costs the shot. Browser storage depends on your browser settings.
+The previous 0.1.0 WebView prototype remains in git history; this tree is the 0.2.0 native rewrite.
+
+## The game
+
+- **Holes:** Barron Bend (par 4), Croc Creek (par 3), Cane Train (par 5).
+- **Golfers and voices:**
+
+| Golfer | Role | Perk | Base voice |
+|---|---|---|---|
+| ACE | Big Hitter | 20% more drive. Time it carefully. | male |
+| NUTWORTH | The Professor | Precise shots and slower timing. | male |
+| TANK | Powerhouse | Power out of sand and rough. | male |
+| PIP | Trickster | Extra curl for shaping shots. | female |
+| WILLOW | Putting Ace | Gentle drives and longer putts. | female |
+| RUSTY | Bush Explorer | 45% less wind. Stronger recoveries. | male |
+
+- **Play:** pick a golfer and drag to turn the model; press Play, slide to aim, change club with −/+, cycle Spin through nine options, drag down for power, release and tap with the marker centred. Putts launch on release.
+- **Persistent locally:** golfer selection, music/effects/voice settings, banter audience mode and best round. Music/effects/voice toggles and the voice-pack importer are in **Sound & voices**. An unfinished round is memory-only.
+- **Offline:** the Android manifest requests no network permission. `usesCleartextTraffic=false`, backup disabled.
+
+## Browser edition
+
+Open `web/Acorn-Air-3D.html` directly in a modern browser, or play it at <https://games.white-rabbit.com.au/squirrel-golf/play/>. It needs no internet and stores the best round in browser local storage. To edit it, see `web/source/README.md` (`npm install`, edit `course.js`/`main.js`, then `bash build.sh`; `node check.mjs` simulates rounds; `play.py` uses Python Playwright).
+
+## Voices
+
+The original voice pack is a recording/casting list (245 suggested lines, 1,440 all-voices option); it contains no recordings by default. The Android app supports:
+
+- importing a WAV ZIP via **Sound & voices → Import WAV ZIP** (folders such as `rusty/intro_rusty.wav`, `pip/game_018.wav`; up to 8 MB per file), or
+- putting WAVs in `app/src/main/assets/voices/` before building.
+
+Imported files take precedence; partial packs work; missing clips fall back to captions. The app never substitutes a system voice.
+
+**Synthetic demo voices in this repo:** `voice/audition/` contains 14 WAV clips — generic male/female squirrel announcers plus one intro and one live line for each of the six golfers, in raw and +8% pitch-shifted "squirrel-tinted" variants. They were generated locally with the open-source **Kokoro-82M** model (no cloud TTS). Casting and speeds are in `voice/voice-map-kokoro.csv` and `voice/README-KOKORO.txt`.
+
+**Downloadable packs:**
+
+- Audition ZIP (3.3 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Audition-0.2.0.zip>
+- 245-clip suggested WAV pack (27 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Pack-0.2.0-Kokoro-Suggested.zip>
+- Casting notes: <https://games.white-rabbit.com.au/squirrel-golf/voices/README-KOKORO.txt>
+
+The 245-clip pack follows the suggested list (each line assigned to one golfer). For every golfer to be able to say every shared line, use the 1,440-clip `all-voices.jsonl` list; the casting map makes that a larger export.
 
 ## Build
 
-Open Air in Android Studio with JDK 17 and Android SDK 36. Run ./gradlew :app:assembleDebug :app:lintDebug (gradlew.bat on Windows). The first build needs network access for Gradle and dependencies. Keep the same signing key for upgrades. This build uses a development key and is for testing. Use your own signing configuration for release.
+Requirements: JDK 17+ (JDK 21 works), Android SDK Platform 35, Build Tools 35.0.0. Gradle wrapper 8.13 is included.
 
-The Android WebView loads app/src/main/assets/index.html locally. Edit physics.js for course layouts and game.js for controls and visuals. Run node verify.cjs to check reachability and braking, and python3 browser.py to regenerate the standalone HTML. Nunito includes its OFL notice in assets.
+```bash
+export ANDROID_HOME=/path/to/android-sdk
+./gradlew :app:assembleDebug :app:lintDebug
+bash tests/run.sh
+```
 
-## Test notes
+The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
 
-All nine holes reached the scorecard in Chromium via scripted pointer input with accelerated physics stepping. Debug APK built and signature verified. Lint had zero errors and four warnings covering target SDK, landscape preference, JavaScript and backup rules. Physical Android testing is pending. Check drag and brake on a phone, background and resume mid-flight, then reopen after a completed hole and verify saved progress.
+Release signing reads environment variables so no key material is stored in the repo:
+
+```bash
+SQ_KEYSTORE=/path/to/upload.jks \
+SQ_KS_ALIAS=key0 \
+SQ_KS_PASS="$(cat /path/to/keystore-password)" \
+./gradlew :app:bundleRelease
+```
+
+The AAB is written under `app/build/outputs/bundle/release/`.
+
+### GitHub Actions
+
+`.github/workflows/debug.yml` is a manual workflow that runs `bash tests/run.sh`, builds and lints the debug APK, and uploads `Squirrel-Golf-debug` as an artifact.
+
+## Credits and asset notes
+
+- Mesh/browser code is derived from the project's three.js-based authoring sources; see `app/src/main/assets/three-license.txt` and `web/source/`.
+- **Nunito** is used under the SIL Open Font License; see `app/src/main/assets/OFL.txt`.
+- **Music:** the original 0.2.0 archive included `res/raw/clubhouse.mp3`, tagged in its metadata as “You Sexy Thing (Acorn Air Clubhouse Edit)” by Hot Chocolate. That commercial track is **not** included in this repository or in the Play build. The app handles a missing clubhouse track gracefully (sound effects and voices still work). To add music, supply an original, royalty-free or properly licensed track as `app/src/main/res/raw/clubhouse.mp3` locally; that path is gitignored.
+- Voice lines are the project's own script content. Synthetic demo audio uses the open-source Kokoro-82M voice model; verify the model/voice pack licence before commercial redistribution, or replace with human recordings.
+
+## Test status
+
+- `bash tests/run.sh`: PASS — voice allowlist/ZIP import, penalties, spin, and all 18 golfer/hole simulations.
+- `./gradlew :app:assembleDebug :app:lintDebug`: BUILD SUCCESSFUL (debug APK 0.2.0 with `applicationId whiterabbit.squirrelgolf`).
+- Physical-phone UI/audio/OpenGL checks and the Play release upload are still pending. On-device checklist: launch in airplane mode, rotate the model, start the tutorial, try a putt, trigger a water penalty, finish a round, resume after backgrounding, import a small voice ZIP and check music/effects/voice levels.

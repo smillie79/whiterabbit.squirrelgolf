@@ -1,0 +1,1459 @@
+﻿trigger,character,file,text,status,audience
+acceptBet,ACE,ace/new_040.wav,"I'll take your money, but I won't enjoy it. Actually, I will.",New trigger,Mates
+acceptBet,NUTWORTH,nutworth/new_040.wav,"I'll take your money, but I won't enjoy it. Actually, I will.",New trigger,Mates
+acceptBet,PIP,pip/new_040.wav,"I'll take your money, but I won't enjoy it. Actually, I will.",New trigger,Mates
+acceptBet,RUSTY,rusty/new_040.wav,"I'll take your money, but I won't enjoy it. Actually, I will.",New trigger,Mates
+acceptBet,TANK,tank/new_040.wav,"I'll take your money, but I won't enjoy it. Actually, I will.",New trigger,Mates
+acceptBet,WILLOW,willow/new_040.wav,"I'll take your money, but I won't enjoy it. Actually, I will.",New trigger,Mates
+ace,ACE,ace/game_121.wav,One swing. No witnesses. Typical.,Live,"Mates, Corporate, Family"
+ace,NUTWORTH,nutworth/game_121.wav,One swing. No witnesses. Typical.,Live,"Mates, Corporate, Family"
+ace,PIP,pip/game_121.wav,One swing. No witnesses. Typical.,Live,"Mates, Corporate, Family"
+ace,RUSTY,rusty/game_121.wav,One swing. No witnesses. Typical.,Live,"Mates, Corporate, Family"
+ace,TANK,tank/game_121.wav,One swing. No witnesses. Typical.,Live,"Mates, Corporate, Family"
+ace,WILLOW,willow/game_121.wav,One swing. No witnesses. Typical.,Live,"Mates, Corporate, Family"
+avoidPayment,ACE,ace/new_023.wav,"The scorecard doesn't lie, and neither does my memory.",New trigger,Mates
+avoidPayment,NUTWORTH,nutworth/new_023.wav,"The scorecard doesn't lie, and neither does my memory.",New trigger,Mates
+avoidPayment,PIP,pip/new_023.wav,"The scorecard doesn't lie, and neither does my memory.",New trigger,Mates
+avoidPayment,RUSTY,rusty/new_023.wav,"The scorecard doesn't lie, and neither does my memory.",New trigger,Mates
+avoidPayment,TANK,tank/new_023.wav,"The scorecard doesn't lie, and neither does my memory.",New trigger,Mates
+avoidPayment,WILLOW,willow/new_023.wav,"The scorecard doesn't lie, and neither does my memory.",New trigger,Mates
+bad,ACE,ace/game_008.wav,That’s why they call it ‘golf’ — all the other four-letter words were taken.,Live,Corporate
+bad,ACE,ace/game_018.wav,"I’m not saying I’m bad, but the course ranger just asked me to leave.",Live,"Mates, Family"
+bad,NUTWORTH,nutworth/game_008.wav,That’s why they call it ‘golf’ — all the other four-letter words were taken.,Live,Corporate
+bad,NUTWORTH,nutworth/game_018.wav,"I’m not saying I’m bad, but the course ranger just asked me to leave.",Live,"Mates, Family"
+bad,PIP,pip/game_008.wav,That’s why they call it ‘golf’ — all the other four-letter words were taken.,Live,Corporate
+bad,PIP,pip/game_018.wav,"I’m not saying I’m bad, but the course ranger just asked me to leave.",Live,"Mates, Family"
+bad,RUSTY,rusty/game_008.wav,That’s why they call it ‘golf’ — all the other four-letter words were taken.,Live,Corporate
+bad,RUSTY,rusty/game_018.wav,"I’m not saying I’m bad, but the course ranger just asked me to leave.",Live,"Mates, Family"
+bad,TANK,tank/game_008.wav,That’s why they call it ‘golf’ — all the other four-letter words were taken.,Live,Corporate
+bad,TANK,tank/game_018.wav,"I’m not saying I’m bad, but the course ranger just asked me to leave.",Live,"Mates, Family"
+bad,WILLOW,willow/game_008.wav,That’s why they call it ‘golf’ — all the other four-letter words were taken.,Live,Corporate
+bad,WILLOW,willow/game_018.wav,"I’m not saying I’m bad, but the course ranger just asked me to leave.",Live,"Mates, Family"
+badWeather,ACE,ace/new_031.wav,Perfect golf weather—for ducks and people who already lost their money.,New trigger,Mates
+badWeather,ACE,ace/new_071.wav,Perfect golf weather—for ducks and blokes who've already lost their money.,New trigger,Mates
+badWeather,NUTWORTH,nutworth/new_031.wav,Perfect golf weather—for ducks and people who already lost their money.,New trigger,Mates
+badWeather,NUTWORTH,nutworth/new_071.wav,Perfect golf weather—for ducks and blokes who've already lost their money.,New trigger,Mates
+badWeather,PIP,pip/new_031.wav,Perfect golf weather—for ducks and people who already lost their money.,New trigger,Mates
+badWeather,PIP,pip/new_071.wav,Perfect golf weather—for ducks and blokes who've already lost their money.,New trigger,Mates
+badWeather,RUSTY,rusty/new_031.wav,Perfect golf weather—for ducks and people who already lost their money.,New trigger,Mates
+badWeather,RUSTY,rusty/new_071.wav,Perfect golf weather—for ducks and blokes who've already lost their money.,New trigger,Mates
+badWeather,TANK,tank/new_031.wav,Perfect golf weather—for ducks and people who already lost their money.,New trigger,Mates
+badWeather,TANK,tank/new_071.wav,Perfect golf weather—for ducks and blokes who've already lost their money.,New trigger,Mates
+badWeather,WILLOW,willow/new_031.wav,Perfect golf weather—for ducks and people who already lost their money.,New trigger,Mates
+badWeather,WILLOW,willow/new_071.wav,Perfect golf weather—for ducks and blokes who've already lost their money.,New trigger,Mates
+beerExcuse,ACE,ace/new_118.wav,"Good, because your golf's not here at all.",New trigger,Mates
+beerExcuse,NUTWORTH,nutworth/new_118.wav,"Good, because your golf's not here at all.",New trigger,Mates
+beerExcuse,PIP,pip/new_118.wav,"Good, because your golf's not here at all.",New trigger,Mates
+beerExcuse,RUSTY,rusty/new_118.wav,"Good, because your golf's not here at all.",New trigger,Mates
+beerExcuse,TANK,tank/new_118.wav,"Good, because your golf's not here at all.",New trigger,Mates
+beerExcuse,WILLOW,willow/new_118.wav,"Good, because your golf's not here at all.",New trigger,Mates
+bigBet,ACE,ace/new_007.wav,I'll play for that—but only because my wife already knows I'm irresponsible.,New trigger,Mates
+bigBet,NUTWORTH,nutworth/new_007.wav,I'll play for that—but only because my wife already knows I'm irresponsible.,New trigger,Mates
+bigBet,PIP,pip/new_007.wav,I'll play for that—but only because my wife already knows I'm irresponsible.,New trigger,Mates
+bigBet,RUSTY,rusty/new_007.wav,I'll play for that—but only because my wife already knows I'm irresponsible.,New trigger,Mates
+bigBet,TANK,tank/new_007.wav,I'll play for that—but only because my wife already knows I'm irresponsible.,New trigger,Mates
+bigBet,WILLOW,willow/new_007.wav,I'll play for that—but only because my wife already knows I'm irresponsible.,New trigger,Mates
+blameClubs,ACE,ace/new_122.wav,"It's not the arrow, mate. It's the bloke holding it.",New trigger,Mates
+blameClubs,NUTWORTH,nutworth/new_122.wav,"It's not the arrow, mate. It's the bloke holding it.",New trigger,Mates
+blameClubs,PIP,pip/new_122.wav,"It's not the arrow, mate. It's the bloke holding it.",New trigger,Mates
+blameClubs,RUSTY,rusty/new_122.wav,"It's not the arrow, mate. It's the bloke holding it.",New trigger,Mates
+blameClubs,TANK,tank/new_122.wav,"It's not the arrow, mate. It's the bloke holding it.",New trigger,Mates
+blameClubs,WILLOW,willow/new_122.wav,"It's not the arrow, mate. It's the bloke holding it.",New trigger,Mates
+bogey,ACE,ace/game_108.wav,One over. We’ll get it back.,Live,"Mates, Corporate, Family"
+bogey,ACE,ace/game_109.wav,Nearly had par there.,Live,"Mates, Corporate, Family"
+bogey,NUTWORTH,nutworth/game_108.wav,One over. We’ll get it back.,Live,"Mates, Corporate, Family"
+bogey,NUTWORTH,nutworth/game_109.wav,Nearly had par there.,Live,"Mates, Corporate, Family"
+bogey,PIP,pip/game_108.wav,One over. We’ll get it back.,Live,"Mates, Corporate, Family"
+bogey,PIP,pip/game_109.wav,Nearly had par there.,Live,"Mates, Corporate, Family"
+bogey,RUSTY,rusty/game_108.wav,One over. We’ll get it back.,Live,"Mates, Corporate, Family"
+bogey,RUSTY,rusty/game_109.wav,Nearly had par there.,Live,"Mates, Corporate, Family"
+bogey,TANK,tank/game_108.wav,One over. We’ll get it back.,Live,"Mates, Corporate, Family"
+bogey,TANK,tank/game_109.wav,Nearly had par there.,Live,"Mates, Corporate, Family"
+bogey,WILLOW,willow/game_108.wav,One over. We’ll get it back.,Live,"Mates, Corporate, Family"
+bogey,WILLOW,willow/game_109.wav,Nearly had par there.,Live,"Mates, Corporate, Family"
+bunkerDepth,ACE,ace/new_081.wav,Deep enough to lose a small child and your sense of humour.,New trigger,Mates
+bunkerDepth,NUTWORTH,nutworth/new_081.wav,Deep enough to lose a small child and your sense of humour.,New trigger,Mates
+bunkerDepth,PIP,pip/new_081.wav,Deep enough to lose a small child and your sense of humour.,New trigger,Mates
+bunkerDepth,RUSTY,rusty/new_081.wav,Deep enough to lose a small child and your sense of humour.,New trigger,Mates
+bunkerDepth,TANK,tank/new_081.wav,Deep enough to lose a small child and your sense of humour.,New trigger,Mates
+bunkerDepth,WILLOW,willow/new_081.wav,Deep enough to lose a small child and your sense of humour.,New trigger,Mates
+bunkerToBunker,ACE,ace/new_091.wav,I'll have what I ordered—just not where I ordered it.,New trigger,Mates
+bunkerToBunker,NUTWORTH,nutworth/new_091.wav,I'll have what I ordered—just not where I ordered it.,New trigger,Mates
+bunkerToBunker,PIP,pip/new_091.wav,I'll have what I ordered—just not where I ordered it.,New trigger,Mates
+bunkerToBunker,RUSTY,rusty/new_091.wav,I'll have what I ordered—just not where I ordered it.,New trigger,Mates
+bunkerToBunker,TANK,tank/new_091.wav,I'll have what I ordered—just not where I ordered it.,New trigger,Mates
+bunkerToBunker,WILLOW,willow/new_091.wav,I'll have what I ordered—just not where I ordered it.,New trigger,Mates
+bush,ACE,ace/game_020.wav,I’m not looking for my ball anymore — I’m just harvesting whatever’s in here.,Live,"Mates, Family"
+bush,ACE,ace/game_037.wav,"I’m not lost, I’m just exploring parts of the course the architect forgot about.",Live,"Mates, Corporate, Family"
+bush,ACE,ace/game_075.wav,Anyone see where I parked the ball?,Live,"Mates, Corporate, Family"
+bush,ACE,ace/game_076.wav,I know a shortcut through these bushes.,Live,"Mates, Corporate, Family"
+bush,ACE,ace/new_079.wav,"That went bush. Not to worry, the kangaroos'll kick it back.",New line • existing trigger,Mates
+bush,NUTWORTH,nutworth/game_020.wav,I’m not looking for my ball anymore — I’m just harvesting whatever’s in here.,Live,"Mates, Family"
+bush,NUTWORTH,nutworth/game_037.wav,"I’m not lost, I’m just exploring parts of the course the architect forgot about.",Live,"Mates, Corporate, Family"
+bush,NUTWORTH,nutworth/game_075.wav,Anyone see where I parked the ball?,Live,"Mates, Corporate, Family"
+bush,NUTWORTH,nutworth/game_076.wav,I know a shortcut through these bushes.,Live,"Mates, Corporate, Family"
+bush,NUTWORTH,nutworth/new_079.wav,"That went bush. Not to worry, the kangaroos'll kick it back.",New line • existing trigger,Mates
+bush,PIP,pip/game_020.wav,I’m not looking for my ball anymore — I’m just harvesting whatever’s in here.,Live,"Mates, Family"
+bush,PIP,pip/game_037.wav,"I’m not lost, I’m just exploring parts of the course the architect forgot about.",Live,"Mates, Corporate, Family"
+bush,PIP,pip/game_075.wav,Anyone see where I parked the ball?,Live,"Mates, Corporate, Family"
+bush,PIP,pip/game_076.wav,I know a shortcut through these bushes.,Live,"Mates, Corporate, Family"
+bush,PIP,pip/new_079.wav,"That went bush. Not to worry, the kangaroos'll kick it back.",New line • existing trigger,Mates
+bush,RUSTY,rusty/game_020.wav,I’m not looking for my ball anymore — I’m just harvesting whatever’s in here.,Live,"Mates, Family"
+bush,RUSTY,rusty/game_037.wav,"I’m not lost, I’m just exploring parts of the course the architect forgot about.",Live,"Mates, Corporate, Family"
+bush,RUSTY,rusty/game_075.wav,Anyone see where I parked the ball?,Live,"Mates, Corporate, Family"
+bush,RUSTY,rusty/game_076.wav,I know a shortcut through these bushes.,Live,"Mates, Corporate, Family"
+bush,RUSTY,rusty/new_079.wav,"That went bush. Not to worry, the kangaroos'll kick it back.",New line • existing trigger,Mates
+bush,TANK,tank/game_020.wav,I’m not looking for my ball anymore — I’m just harvesting whatever’s in here.,Live,"Mates, Family"
+bush,TANK,tank/game_037.wav,"I’m not lost, I’m just exploring parts of the course the architect forgot about.",Live,"Mates, Corporate, Family"
+bush,TANK,tank/game_075.wav,Anyone see where I parked the ball?,Live,"Mates, Corporate, Family"
+bush,TANK,tank/game_076.wav,I know a shortcut through these bushes.,Live,"Mates, Corporate, Family"
+bush,TANK,tank/new_079.wav,"That went bush. Not to worry, the kangaroos'll kick it back.",New line • existing trigger,Mates
+bush,WILLOW,willow/game_020.wav,I’m not looking for my ball anymore — I’m just harvesting whatever’s in here.,Live,"Mates, Family"
+bush,WILLOW,willow/game_037.wav,"I’m not lost, I’m just exploring parts of the course the architect forgot about.",Live,"Mates, Corporate, Family"
+bush,WILLOW,willow/game_075.wav,Anyone see where I parked the ball?,Live,"Mates, Corporate, Family"
+bush,WILLOW,willow/game_076.wav,I know a shortcut through these bushes.,Live,"Mates, Corporate, Family"
+bush,WILLOW,willow/new_079.wav,"That went bush. Not to worry, the kangaroos'll kick it back.",New line • existing trigger,Mates
+buyDrinks,ACE,ace/game_029.wav,"I played terrible, so I’m drinking to forget. You played great, so you’re drinking to celebrate.",Guide only,Mates
+buyDrinks,NUTWORTH,nutworth/game_029.wav,"I played terrible, so I’m drinking to forget. You played great, so you’re drinking to celebrate.",Guide only,Mates
+buyDrinks,PIP,pip/game_029.wav,"I played terrible, so I’m drinking to forget. You played great, so you’re drinking to celebrate.",Guide only,Mates
+buyDrinks,RUSTY,rusty/game_029.wav,"I played terrible, so I’m drinking to forget. You played great, so you’re drinking to celebrate.",Guide only,Mates
+buyDrinks,TANK,tank/game_029.wav,"I played terrible, so I’m drinking to forget. You played great, so you’re drinking to celebrate.",Guide only,Mates
+buyDrinks,WILLOW,willow/game_029.wav,"I played terrible, so I’m drinking to forget. You played great, so you’re drinking to celebrate.",Guide only,Mates
+chunk,ACE,ace/game_002.wav,Still your turn.,Live,Mates
+chunk,ACE,ace/game_033.wav,Great worm-burner — no birds were harmed in that shot.,Live,"Mates, Family"
+chunk,ACE,ace/game_048.wav,Just setting a realistic benchmark for everyone else.,Live,Mates
+chunk,ACE,ace/game_087.wav,Good news. I can still see it.,Live,"Mates, Corporate, Family"
+chunk,ACE,ace/game_088.wav,"A very short walk, then.",Live,"Mates, Corporate, Family"
+chunk,ACE,ace/new_010.wav,I was aiming for the senior tees—mission accomplished.,New line • existing trigger,Mates
+chunk,ACE,ace/new_014.wav,That's what we call a 'gentleman's start.',New line • existing trigger,Mates
+chunk,ACE,ace/new_047.wav,I was aiming for the seniors' tees—mission accomplished.,New line • existing trigger,Mates
+chunk,ACE,ace/new_051.wav,That's what we call a gentle start—very gentle.,New line • existing trigger,Mates
+chunk,NUTWORTH,nutworth/game_002.wav,Still your turn.,Live,Mates
+chunk,NUTWORTH,nutworth/game_033.wav,Great worm-burner — no birds were harmed in that shot.,Live,"Mates, Family"
+chunk,NUTWORTH,nutworth/game_048.wav,Just setting a realistic benchmark for everyone else.,Live,Mates
+chunk,NUTWORTH,nutworth/game_087.wav,Good news. I can still see it.,Live,"Mates, Corporate, Family"
+chunk,NUTWORTH,nutworth/game_088.wav,"A very short walk, then.",Live,"Mates, Corporate, Family"
+chunk,NUTWORTH,nutworth/new_010.wav,I was aiming for the senior tees—mission accomplished.,New line • existing trigger,Mates
+chunk,NUTWORTH,nutworth/new_014.wav,That's what we call a 'gentleman's start.',New line • existing trigger,Mates
+chunk,NUTWORTH,nutworth/new_047.wav,I was aiming for the seniors' tees—mission accomplished.,New line • existing trigger,Mates
+chunk,NUTWORTH,nutworth/new_051.wav,That's what we call a gentle start—very gentle.,New line • existing trigger,Mates
+chunk,PIP,pip/game_002.wav,Still your turn.,Live,Mates
+chunk,PIP,pip/game_033.wav,Great worm-burner — no birds were harmed in that shot.,Live,"Mates, Family"
+chunk,PIP,pip/game_048.wav,Just setting a realistic benchmark for everyone else.,Live,Mates
+chunk,PIP,pip/game_087.wav,Good news. I can still see it.,Live,"Mates, Corporate, Family"
+chunk,PIP,pip/game_088.wav,"A very short walk, then.",Live,"Mates, Corporate, Family"
+chunk,PIP,pip/new_010.wav,I was aiming for the senior tees—mission accomplished.,New line • existing trigger,Mates
+chunk,PIP,pip/new_014.wav,That's what we call a 'gentleman's start.',New line • existing trigger,Mates
+chunk,PIP,pip/new_047.wav,I was aiming for the seniors' tees—mission accomplished.,New line • existing trigger,Mates
+chunk,PIP,pip/new_051.wav,That's what we call a gentle start—very gentle.,New line • existing trigger,Mates
+chunk,RUSTY,rusty/game_002.wav,Still your turn.,Live,Mates
+chunk,RUSTY,rusty/game_033.wav,Great worm-burner — no birds were harmed in that shot.,Live,"Mates, Family"
+chunk,RUSTY,rusty/game_048.wav,Just setting a realistic benchmark for everyone else.,Live,Mates
+chunk,RUSTY,rusty/game_087.wav,Good news. I can still see it.,Live,"Mates, Corporate, Family"
+chunk,RUSTY,rusty/game_088.wav,"A very short walk, then.",Live,"Mates, Corporate, Family"
+chunk,RUSTY,rusty/new_010.wav,I was aiming for the senior tees—mission accomplished.,New line • existing trigger,Mates
+chunk,RUSTY,rusty/new_014.wav,That's what we call a 'gentleman's start.',New line • existing trigger,Mates
+chunk,RUSTY,rusty/new_047.wav,I was aiming for the seniors' tees—mission accomplished.,New line • existing trigger,Mates
+chunk,RUSTY,rusty/new_051.wav,That's what we call a gentle start—very gentle.,New line • existing trigger,Mates
+chunk,TANK,tank/game_002.wav,Still your turn.,Live,Mates
+chunk,TANK,tank/game_033.wav,Great worm-burner — no birds were harmed in that shot.,Live,"Mates, Family"
+chunk,TANK,tank/game_048.wav,Just setting a realistic benchmark for everyone else.,Live,Mates
+chunk,TANK,tank/game_087.wav,Good news. I can still see it.,Live,"Mates, Corporate, Family"
+chunk,TANK,tank/game_088.wav,"A very short walk, then.",Live,"Mates, Corporate, Family"
+chunk,TANK,tank/new_010.wav,I was aiming for the senior tees—mission accomplished.,New line • existing trigger,Mates
+chunk,TANK,tank/new_014.wav,That's what we call a 'gentleman's start.',New line • existing trigger,Mates
+chunk,TANK,tank/new_047.wav,I was aiming for the seniors' tees—mission accomplished.,New line • existing trigger,Mates
+chunk,TANK,tank/new_051.wav,That's what we call a gentle start—very gentle.,New line • existing trigger,Mates
+chunk,WILLOW,willow/game_002.wav,Still your turn.,Live,Mates
+chunk,WILLOW,willow/game_033.wav,Great worm-burner — no birds were harmed in that shot.,Live,"Mates, Family"
+chunk,WILLOW,willow/game_048.wav,Just setting a realistic benchmark for everyone else.,Live,Mates
+chunk,WILLOW,willow/game_087.wav,Good news. I can still see it.,Live,"Mates, Corporate, Family"
+chunk,WILLOW,willow/game_088.wav,"A very short walk, then.",Live,"Mates, Corporate, Family"
+chunk,WILLOW,willow/new_010.wav,I was aiming for the senior tees—mission accomplished.,New line • existing trigger,Mates
+chunk,WILLOW,willow/new_014.wav,That's what we call a 'gentleman's start.',New line • existing trigger,Mates
+chunk,WILLOW,willow/new_047.wav,I was aiming for the seniors' tees—mission accomplished.,New line • existing trigger,Mates
+chunk,WILLOW,willow/new_051.wav,That's what we call a gentle start—very gentle.,New line • existing trigger,Mates
+close,ACE,ace/game_049.wav,"Put your wallets away, boys, the tape measure stays in the bag.",Live,Mates
+close,ACE,ace/game_081.wav,I could tap that in with my tail.,Live,"Mates, Corporate, Family"
+close,ACE,ace/game_082.wav,Almost in the tin!,Live,"Mates, Corporate, Family"
+close,ACE,ace/game_118.wav,Almost saved us a putt!,Live,"Corporate, Family"
+close,NUTWORTH,nutworth/game_049.wav,"Put your wallets away, boys, the tape measure stays in the bag.",Live,Mates
+close,NUTWORTH,nutworth/game_081.wav,I could tap that in with my tail.,Live,"Mates, Corporate, Family"
+close,NUTWORTH,nutworth/game_082.wav,Almost in the tin!,Live,"Mates, Corporate, Family"
+close,NUTWORTH,nutworth/game_118.wav,Almost saved us a putt!,Live,"Corporate, Family"
+close,PIP,pip/game_049.wav,"Put your wallets away, boys, the tape measure stays in the bag.",Live,Mates
+close,PIP,pip/game_081.wav,I could tap that in with my tail.,Live,"Mates, Corporate, Family"
+close,PIP,pip/game_082.wav,Almost in the tin!,Live,"Mates, Corporate, Family"
+close,PIP,pip/game_118.wav,Almost saved us a putt!,Live,"Corporate, Family"
+close,RUSTY,rusty/game_049.wav,"Put your wallets away, boys, the tape measure stays in the bag.",Live,Mates
+close,RUSTY,rusty/game_081.wav,I could tap that in with my tail.,Live,"Mates, Corporate, Family"
+close,RUSTY,rusty/game_082.wav,Almost in the tin!,Live,"Mates, Corporate, Family"
+close,RUSTY,rusty/game_118.wav,Almost saved us a putt!,Live,"Corporate, Family"
+close,TANK,tank/game_049.wav,"Put your wallets away, boys, the tape measure stays in the bag.",Live,Mates
+close,TANK,tank/game_081.wav,I could tap that in with my tail.,Live,"Mates, Corporate, Family"
+close,TANK,tank/game_082.wav,Almost in the tin!,Live,"Mates, Corporate, Family"
+close,TANK,tank/game_118.wav,Almost saved us a putt!,Live,"Corporate, Family"
+close,WILLOW,willow/game_049.wav,"Put your wallets away, boys, the tape measure stays in the bag.",Live,Mates
+close,WILLOW,willow/game_081.wav,I could tap that in with my tail.,Live,"Mates, Corporate, Family"
+close,WILLOW,willow/game_082.wav,Almost in the tin!,Live,"Mates, Corporate, Family"
+close,WILLOW,willow/game_118.wav,Almost saved us a putt!,Live,"Corporate, Family"
+clubhouseRace,ACE,ace/new_134.wav,"Then you'd better start jogging, mate.",New trigger,Mates
+clubhouseRace,NUTWORTH,nutworth/new_134.wav,"Then you'd better start jogging, mate.",New trigger,Mates
+clubhouseRace,PIP,pip/new_134.wav,"Then you'd better start jogging, mate.",New trigger,Mates
+clubhouseRace,RUSTY,rusty/new_134.wav,"Then you'd better start jogging, mate.",New trigger,Mates
+clubhouseRace,TANK,tank/new_134.wav,"Then you'd better start jogging, mate.",New trigger,Mates
+clubhouseRace,WILLOW,willow/new_134.wav,"Then you'd better start jogging, mate.",New trigger,Mates
+collectBet,ACE,ace/new_005.wav,Hand it over slow—I want to feel the regret.,New trigger,Mates
+collectBet,ACE,ace/new_024.wav,"I'll take that in cash, card, or a round of drinks with a sincere apology.",New trigger,Mates
+collectBet,ACE,ace/new_043.wav,Settle up slow—I want to savour the look on your face.,New trigger,Mates
+collectBet,ACE,ace/new_126.wav,Thanks for the donation. I'll invest it wisely—probably in the bar tab.,New trigger,Mates
+collectBet,NUTWORTH,nutworth/new_005.wav,Hand it over slow—I want to feel the regret.,New trigger,Mates
+collectBet,NUTWORTH,nutworth/new_024.wav,"I'll take that in cash, card, or a round of drinks with a sincere apology.",New trigger,Mates
+collectBet,NUTWORTH,nutworth/new_043.wav,Settle up slow—I want to savour the look on your face.,New trigger,Mates
+collectBet,NUTWORTH,nutworth/new_126.wav,Thanks for the donation. I'll invest it wisely—probably in the bar tab.,New trigger,Mates
+collectBet,PIP,pip/new_005.wav,Hand it over slow—I want to feel the regret.,New trigger,Mates
+collectBet,PIP,pip/new_024.wav,"I'll take that in cash, card, or a round of drinks with a sincere apology.",New trigger,Mates
+collectBet,PIP,pip/new_043.wav,Settle up slow—I want to savour the look on your face.,New trigger,Mates
+collectBet,PIP,pip/new_126.wav,Thanks for the donation. I'll invest it wisely—probably in the bar tab.,New trigger,Mates
+collectBet,RUSTY,rusty/new_005.wav,Hand it over slow—I want to feel the regret.,New trigger,Mates
+collectBet,RUSTY,rusty/new_024.wav,"I'll take that in cash, card, or a round of drinks with a sincere apology.",New trigger,Mates
+collectBet,RUSTY,rusty/new_043.wav,Settle up slow—I want to savour the look on your face.,New trigger,Mates
+collectBet,RUSTY,rusty/new_126.wav,Thanks for the donation. I'll invest it wisely—probably in the bar tab.,New trigger,Mates
+collectBet,TANK,tank/new_005.wav,Hand it over slow—I want to feel the regret.,New trigger,Mates
+collectBet,TANK,tank/new_024.wav,"I'll take that in cash, card, or a round of drinks with a sincere apology.",New trigger,Mates
+collectBet,TANK,tank/new_043.wav,Settle up slow—I want to savour the look on your face.,New trigger,Mates
+collectBet,TANK,tank/new_126.wav,Thanks for the donation. I'll invest it wisely—probably in the bar tab.,New trigger,Mates
+collectBet,WILLOW,willow/new_005.wav,Hand it over slow—I want to feel the regret.,New trigger,Mates
+collectBet,WILLOW,willow/new_024.wav,"I'll take that in cash, card, or a round of drinks with a sincere apology.",New trigger,Mates
+collectBet,WILLOW,willow/new_043.wav,Settle up slow—I want to savour the look on your face.,New trigger,Mates
+collectBet,WILLOW,willow/new_126.wav,Thanks for the donation. I'll invest it wisely—probably in the bar tab.,New trigger,Mates
+collectDrinks,ACE,ace/game_054.wav,Thanks for sponsoring today’s beers — same handicaps next week?,Guide only,Mates
+collectDrinks,NUTWORTH,nutworth/game_054.wav,Thanks for sponsoring today’s beers — same handicaps next week?,Guide only,Mates
+collectDrinks,PIP,pip/game_054.wav,Thanks for sponsoring today’s beers — same handicaps next week?,Guide only,Mates
+collectDrinks,RUSTY,rusty/game_054.wav,Thanks for sponsoring today’s beers — same handicaps next week?,Guide only,Mates
+collectDrinks,TANK,tank/game_054.wav,Thanks for sponsoring today’s beers — same handicaps next week?,Guide only,Mates
+collectDrinks,WILLOW,willow/game_054.wav,Thanks for sponsoring today’s beers — same handicaps next week?,Guide only,Mates
+courseComplaint,ACE,ace/new_032.wav,The course is fine. It's the golfer who needs a tune-up.,New trigger,Mates
+courseComplaint,NUTWORTH,nutworth/new_032.wav,The course is fine. It's the golfer who needs a tune-up.,New trigger,Mates
+courseComplaint,PIP,pip/new_032.wav,The course is fine. It's the golfer who needs a tune-up.,New trigger,Mates
+courseComplaint,RUSTY,rusty/new_032.wav,The course is fine. It's the golfer who needs a tune-up.,New trigger,Mates
+courseComplaint,TANK,tank/new_032.wav,The course is fine. It's the golfer who needs a tune-up.,New trigger,Mates
+courseComplaint,WILLOW,willow/new_032.wav,The course is fine. It's the golfer who needs a tune-up.,New trigger,Mates
+declineGimme,ACE,ace/new_132.wav,Don't. I want to miss it and earn the banter.,New trigger,Mates
+declineGimme,NUTWORTH,nutworth/new_132.wav,Don't. I want to miss it and earn the banter.,New trigger,Mates
+declineGimme,PIP,pip/new_132.wav,Don't. I want to miss it and earn the banter.,New trigger,Mates
+declineGimme,RUSTY,rusty/new_132.wav,Don't. I want to miss it and earn the banter.,New trigger,Mates
+declineGimme,TANK,tank/new_132.wav,Don't. I want to miss it and earn the banter.,New trigger,Mates
+declineGimme,WILLOW,willow/new_132.wav,Don't. I want to miss it and earn the banter.,New trigger,Mates
+declinePress,ACE,ace/new_001.wav,"I'd love to take your money twice, but I'm already busy spending it once.",New trigger,Mates
+declinePress,NUTWORTH,nutworth/new_001.wav,"I'd love to take your money twice, but I'm already busy spending it once.",New trigger,Mates
+declinePress,PIP,pip/new_001.wav,"I'd love to take your money twice, but I'm already busy spending it once.",New trigger,Mates
+declinePress,RUSTY,rusty/new_001.wav,"I'd love to take your money twice, but I'm already busy spending it once.",New trigger,Mates
+declinePress,TANK,tank/new_001.wav,"I'd love to take your money twice, but I'm already busy spending it once.",New trigger,Mates
+declinePress,WILLOW,willow/new_001.wav,"I'd love to take your money twice, but I'm already busy spending it once.",New trigger,Mates
+driveDistance,ACE,ace/new_015.wav,Far enough that you should stop asking questions.,New trigger,Mates
+driveDistance,NUTWORTH,nutworth/new_015.wav,Far enough that you should stop asking questions.,New trigger,Mates
+driveDistance,PIP,pip/new_015.wav,Far enough that you should stop asking questions.,New trigger,Mates
+driveDistance,RUSTY,rusty/new_015.wav,Far enough that you should stop asking questions.,New trigger,Mates
+driveDistance,TANK,tank/new_015.wav,Far enough that you should stop asking questions.,New trigger,Mates
+driveDistance,WILLOW,willow/new_015.wav,Far enough that you should stop asking questions.,New trigger,Mates
+eight,ACE,ace/game_007.wav,Put me down for a snowman.,Live,Mates
+eight,NUTWORTH,nutworth/game_007.wav,Put me down for a snowman.,Live,Mates
+eight,PIP,pip/game_007.wav,Put me down for a snowman.,Live,Mates
+eight,RUSTY,rusty/game_007.wav,Put me down for a snowman.,Live,Mates
+eight,TANK,tank/game_007.wav,Put me down for a snowman.,Live,Mates
+eight,WILLOW,willow/game_007.wav,Put me down for a snowman.,Live,Mates
+fairway,ACE,ace/game_101.wav,Centre cut. Lovely.,Live,"Mates, Corporate, Family"
+fairway,ACE,ace/game_102.wav,Short grass. Happy days.,Live,"Mates, Corporate, Family"
+fairway,ACE,ace/game_103.wav,That’ll do nicely.,Live,"Mates, Corporate, Family"
+fairway,ACE,ace/game_104.wav,Straight down the middle.,Live,"Mates, Corporate, Family"
+fairway,ACE,ace/new_009.wav,"That's not a drive, that's a statement.",New line • existing trigger,Mates
+fairway,NUTWORTH,nutworth/game_101.wav,Centre cut. Lovely.,Live,"Mates, Corporate, Family"
+fairway,NUTWORTH,nutworth/game_102.wav,Short grass. Happy days.,Live,"Mates, Corporate, Family"
+fairway,NUTWORTH,nutworth/game_103.wav,That’ll do nicely.,Live,"Mates, Corporate, Family"
+fairway,NUTWORTH,nutworth/game_104.wav,Straight down the middle.,Live,"Mates, Corporate, Family"
+fairway,NUTWORTH,nutworth/new_009.wav,"That's not a drive, that's a statement.",New line • existing trigger,Mates
+fairway,PIP,pip/game_101.wav,Centre cut. Lovely.,Live,"Mates, Corporate, Family"
+fairway,PIP,pip/game_102.wav,Short grass. Happy days.,Live,"Mates, Corporate, Family"
+fairway,PIP,pip/game_103.wav,That’ll do nicely.,Live,"Mates, Corporate, Family"
+fairway,PIP,pip/game_104.wav,Straight down the middle.,Live,"Mates, Corporate, Family"
+fairway,PIP,pip/new_009.wav,"That's not a drive, that's a statement.",New line • existing trigger,Mates
+fairway,RUSTY,rusty/game_101.wav,Centre cut. Lovely.,Live,"Mates, Corporate, Family"
+fairway,RUSTY,rusty/game_102.wav,Short grass. Happy days.,Live,"Mates, Corporate, Family"
+fairway,RUSTY,rusty/game_103.wav,That’ll do nicely.,Live,"Mates, Corporate, Family"
+fairway,RUSTY,rusty/game_104.wav,Straight down the middle.,Live,"Mates, Corporate, Family"
+fairway,RUSTY,rusty/new_009.wav,"That's not a drive, that's a statement.",New line • existing trigger,Mates
+fairway,TANK,tank/game_101.wav,Centre cut. Lovely.,Live,"Mates, Corporate, Family"
+fairway,TANK,tank/game_102.wav,Short grass. Happy days.,Live,"Mates, Corporate, Family"
+fairway,TANK,tank/game_103.wav,That’ll do nicely.,Live,"Mates, Corporate, Family"
+fairway,TANK,tank/game_104.wav,Straight down the middle.,Live,"Mates, Corporate, Family"
+fairway,TANK,tank/new_009.wav,"That's not a drive, that's a statement.",New line • existing trigger,Mates
+fairway,WILLOW,willow/game_101.wav,Centre cut. Lovely.,Live,"Mates, Corporate, Family"
+fairway,WILLOW,willow/game_102.wav,Short grass. Happy days.,Live,"Mates, Corporate, Family"
+fairway,WILLOW,willow/game_103.wav,That’ll do nicely.,Live,"Mates, Corporate, Family"
+fairway,WILLOW,willow/game_104.wav,Straight down the middle.,Live,"Mates, Corporate, Family"
+fairway,WILLOW,willow/new_009.wav,"That's not a drive, that's a statement.",New line • existing trigger,Mates
+first,ACE,ace/game_014.wav,That was just a practice swing with a ball.,Live,"Mates, Family"
+first,ACE,ace/game_032.wav,Just warming up the turf for everyone behind us.,Live,"Mates, Family"
+first,NUTWORTH,nutworth/game_014.wav,That was just a practice swing with a ball.,Live,"Mates, Family"
+first,NUTWORTH,nutworth/game_032.wav,Just warming up the turf for everyone behind us.,Live,"Mates, Family"
+first,PIP,pip/game_014.wav,That was just a practice swing with a ball.,Live,"Mates, Family"
+first,PIP,pip/game_032.wav,Just warming up the turf for everyone behind us.,Live,"Mates, Family"
+first,RUSTY,rusty/game_014.wav,That was just a practice swing with a ball.,Live,"Mates, Family"
+first,RUSTY,rusty/game_032.wav,Just warming up the turf for everyone behind us.,Live,"Mates, Family"
+first,TANK,tank/game_014.wav,That was just a practice swing with a ball.,Live,"Mates, Family"
+first,TANK,tank/game_032.wav,Just warming up the turf for everyone behind us.,Live,"Mates, Family"
+first,WILLOW,willow/game_014.wav,That was just a practice swing with a ball.,Live,"Mates, Family"
+first,WILLOW,willow/game_032.wav,Just warming up the turf for everyone behind us.,Live,"Mates, Family"
+firstTee,ACE,ace/new_025.wav,My handicap is 18. My confidence is scratch. My anxiety is off the charts.,New trigger,Mates
+firstTee,ACE,ace/new_065.wav,My handicap's 18. My confidence is scratch. My anxiety's off the charts.,New trigger,Mates
+firstTee,ACE,ace/new_075.wav,"No worries, she'll be right—famous last words on the first tee.",New trigger,Mates
+firstTee,ACE,ace/new_076.wav,I'm not here to win. I'm here to make everyone else feel better about themselves.,New trigger,Mates
+firstTee,ACE,ace/new_105.wav,"Righto, let's get this over with before I sober up.",New trigger,Mates
+firstTee,NUTWORTH,nutworth/new_025.wav,My handicap is 18. My confidence is scratch. My anxiety is off the charts.,New trigger,Mates
+firstTee,NUTWORTH,nutworth/new_065.wav,My handicap's 18. My confidence is scratch. My anxiety's off the charts.,New trigger,Mates
+firstTee,NUTWORTH,nutworth/new_075.wav,"No worries, she'll be right—famous last words on the first tee.",New trigger,Mates
+firstTee,NUTWORTH,nutworth/new_076.wav,I'm not here to win. I'm here to make everyone else feel better about themselves.,New trigger,Mates
+firstTee,NUTWORTH,nutworth/new_105.wav,"Righto, let's get this over with before I sober up.",New trigger,Mates
+firstTee,PIP,pip/new_025.wav,My handicap is 18. My confidence is scratch. My anxiety is off the charts.,New trigger,Mates
+firstTee,PIP,pip/new_065.wav,My handicap's 18. My confidence is scratch. My anxiety's off the charts.,New trigger,Mates
+firstTee,PIP,pip/new_075.wav,"No worries, she'll be right—famous last words on the first tee.",New trigger,Mates
+firstTee,PIP,pip/new_076.wav,I'm not here to win. I'm here to make everyone else feel better about themselves.,New trigger,Mates
+firstTee,PIP,pip/new_105.wav,"Righto, let's get this over with before I sober up.",New trigger,Mates
+firstTee,RUSTY,rusty/new_025.wav,My handicap is 18. My confidence is scratch. My anxiety is off the charts.,New trigger,Mates
+firstTee,RUSTY,rusty/new_065.wav,My handicap's 18. My confidence is scratch. My anxiety's off the charts.,New trigger,Mates
+firstTee,RUSTY,rusty/new_075.wav,"No worries, she'll be right—famous last words on the first tee.",New trigger,Mates
+firstTee,RUSTY,rusty/new_076.wav,I'm not here to win. I'm here to make everyone else feel better about themselves.,New trigger,Mates
+firstTee,RUSTY,rusty/new_105.wav,"Righto, let's get this over with before I sober up.",New trigger,Mates
+firstTee,TANK,tank/new_025.wav,My handicap is 18. My confidence is scratch. My anxiety is off the charts.,New trigger,Mates
+firstTee,TANK,tank/new_065.wav,My handicap's 18. My confidence is scratch. My anxiety's off the charts.,New trigger,Mates
+firstTee,TANK,tank/new_075.wav,"No worries, she'll be right—famous last words on the first tee.",New trigger,Mates
+firstTee,TANK,tank/new_076.wav,I'm not here to win. I'm here to make everyone else feel better about themselves.,New trigger,Mates
+firstTee,TANK,tank/new_105.wav,"Righto, let's get this over with before I sober up.",New trigger,Mates
+firstTee,WILLOW,willow/new_025.wav,My handicap is 18. My confidence is scratch. My anxiety is off the charts.,New trigger,Mates
+firstTee,WILLOW,willow/new_065.wav,My handicap's 18. My confidence is scratch. My anxiety's off the charts.,New trigger,Mates
+firstTee,WILLOW,willow/new_075.wav,"No worries, she'll be right—famous last words on the first tee.",New trigger,Mates
+firstTee,WILLOW,willow/new_076.wav,I'm not here to win. I'm here to make everyone else feel better about themselves.,New trigger,Mates
+firstTee,WILLOW,willow/new_105.wav,"Righto, let's get this over with before I sober up.",New trigger,Mates
+flopOverBunker,ACE,ace/new_100.wav,"High risk, high reward, medium embarrassment.",New trigger,Mates
+flopOverBunker,NUTWORTH,nutworth/new_100.wav,"High risk, high reward, medium embarrassment.",New trigger,Mates
+flopOverBunker,PIP,pip/new_100.wav,"High risk, high reward, medium embarrassment.",New trigger,Mates
+flopOverBunker,RUSTY,rusty/new_100.wav,"High risk, high reward, medium embarrassment.",New trigger,Mates
+flopOverBunker,TANK,tank/new_100.wav,"High risk, high reward, medium embarrassment.",New trigger,Mates
+flopOverBunker,WILLOW,willow/new_100.wav,"High risk, high reward, medium embarrassment.",New trigger,Mates
+foundOtherBall,ACE,ace/game_022.wav,"Good news, I found a brand new ball. Bad news, it’s not mine.",Guide only,Mates
+foundOtherBall,NUTWORTH,nutworth/game_022.wav,"Good news, I found a brand new ball. Bad news, it’s not mine.",Guide only,Mates
+foundOtherBall,PIP,pip/game_022.wav,"Good news, I found a brand new ball. Bad news, it’s not mine.",Guide only,Mates
+foundOtherBall,RUSTY,rusty/game_022.wav,"Good news, I found a brand new ball. Bad news, it’s not mine.",Guide only,Mates
+foundOtherBall,TANK,tank/game_022.wav,"Good news, I found a brand new ball. Bad news, it’s not mine.",Guide only,Mates
+foundOtherBall,WILLOW,willow/game_022.wav,"Good news, I found a brand new ball. Bad news, it’s not mine.",Guide only,Mates
+frontNine,ACE,ace/game_030.wav,The first nine holes were just a warm-up for the back nine.,Guide only,Mates
+frontNine,NUTWORTH,nutworth/game_030.wav,The first nine holes were just a warm-up for the back nine.,Guide only,Mates
+frontNine,PIP,pip/game_030.wav,The first nine holes were just a warm-up for the back nine.,Guide only,Mates
+frontNine,RUSTY,rusty/game_030.wav,The first nine holes were just a warm-up for the back nine.,Guide only,Mates
+frontNine,TANK,tank/game_030.wav,The first nine holes were just a warm-up for the back nine.,Guide only,Mates
+frontNine,WILLOW,willow/game_030.wav,The first nine holes were just a warm-up for the back nine.,Guide only,Mates
+gimme,ACE,ace/game_051.wav,That’s inside the leather — if we’re using a broomstick.,Live,Mates
+gimme,ACE,ace/game_052.wav,"I’d love to give you that, mate, but I really want to see you earn it.",Live,Mates
+gimme,ACE,ace/game_093.wav,Nearly home.,Live,"Mates, Corporate, Family"
+gimme,ACE,ace/game_094.wav,Just a little nudge now.,Live,"Mates, Corporate, Family"
+gimme,ACE,ace/new_057.wav,"I'd love to give you that, but I really want to see you earn it.",New line • existing trigger,Mates
+gimme,NUTWORTH,nutworth/game_051.wav,That’s inside the leather — if we’re using a broomstick.,Live,Mates
+gimme,NUTWORTH,nutworth/game_052.wav,"I’d love to give you that, mate, but I really want to see you earn it.",Live,Mates
+gimme,NUTWORTH,nutworth/game_093.wav,Nearly home.,Live,"Mates, Corporate, Family"
+gimme,NUTWORTH,nutworth/game_094.wav,Just a little nudge now.,Live,"Mates, Corporate, Family"
+gimme,NUTWORTH,nutworth/new_057.wav,"I'd love to give you that, but I really want to see you earn it.",New line • existing trigger,Mates
+gimme,PIP,pip/game_051.wav,That’s inside the leather — if we’re using a broomstick.,Live,Mates
+gimme,PIP,pip/game_052.wav,"I’d love to give you that, mate, but I really want to see you earn it.",Live,Mates
+gimme,PIP,pip/game_093.wav,Nearly home.,Live,"Mates, Corporate, Family"
+gimme,PIP,pip/game_094.wav,Just a little nudge now.,Live,"Mates, Corporate, Family"
+gimme,PIP,pip/new_057.wav,"I'd love to give you that, but I really want to see you earn it.",New line • existing trigger,Mates
+gimme,RUSTY,rusty/game_051.wav,That’s inside the leather — if we’re using a broomstick.,Live,Mates
+gimme,RUSTY,rusty/game_052.wav,"I’d love to give you that, mate, but I really want to see you earn it.",Live,Mates
+gimme,RUSTY,rusty/game_093.wav,Nearly home.,Live,"Mates, Corporate, Family"
+gimme,RUSTY,rusty/game_094.wav,Just a little nudge now.,Live,"Mates, Corporate, Family"
+gimme,RUSTY,rusty/new_057.wav,"I'd love to give you that, but I really want to see you earn it.",New line • existing trigger,Mates
+gimme,TANK,tank/game_051.wav,That’s inside the leather — if we’re using a broomstick.,Live,Mates
+gimme,TANK,tank/game_052.wav,"I’d love to give you that, mate, but I really want to see you earn it.",Live,Mates
+gimme,TANK,tank/game_093.wav,Nearly home.,Live,"Mates, Corporate, Family"
+gimme,TANK,tank/game_094.wav,Just a little nudge now.,Live,"Mates, Corporate, Family"
+gimme,TANK,tank/new_057.wav,"I'd love to give you that, but I really want to see you earn it.",New line • existing trigger,Mates
+gimme,WILLOW,willow/game_051.wav,That’s inside the leather — if we’re using a broomstick.,Live,Mates
+gimme,WILLOW,willow/game_052.wav,"I’d love to give you that, mate, but I really want to see you earn it.",Live,Mates
+gimme,WILLOW,willow/game_093.wav,Nearly home.,Live,"Mates, Corporate, Family"
+gimme,WILLOW,willow/game_094.wav,Just a little nudge now.,Live,"Mates, Corporate, Family"
+gimme,WILLOW,willow/new_057.wav,"I'd love to give you that, but I really want to see you earn it.",New line • existing trigger,Mates
+goodRound,ACE,ace/new_027.wav,Don't tell anyone. I have a reputation for mediocrity to protect.,New trigger,Mates
+goodRound,ACE,ace/new_067.wav,Don't tell anyone I played well. I've got a reputation for mediocrity to protect.,New trigger,Mates
+goodRound,NUTWORTH,nutworth/new_027.wav,Don't tell anyone. I have a reputation for mediocrity to protect.,New trigger,Mates
+goodRound,NUTWORTH,nutworth/new_067.wav,Don't tell anyone I played well. I've got a reputation for mediocrity to protect.,New trigger,Mates
+goodRound,PIP,pip/new_027.wav,Don't tell anyone. I have a reputation for mediocrity to protect.,New trigger,Mates
+goodRound,PIP,pip/new_067.wav,Don't tell anyone I played well. I've got a reputation for mediocrity to protect.,New trigger,Mates
+goodRound,RUSTY,rusty/new_027.wav,Don't tell anyone. I have a reputation for mediocrity to protect.,New trigger,Mates
+goodRound,RUSTY,rusty/new_067.wav,Don't tell anyone I played well. I've got a reputation for mediocrity to protect.,New trigger,Mates
+goodRound,TANK,tank/new_027.wav,Don't tell anyone. I have a reputation for mediocrity to protect.,New trigger,Mates
+goodRound,TANK,tank/new_067.wav,Don't tell anyone I played well. I've got a reputation for mediocrity to protect.,New trigger,Mates
+goodRound,WILLOW,willow/new_027.wav,Don't tell anyone. I have a reputation for mediocrity to protect.,New trigger,Mates
+goodRound,WILLOW,willow/new_067.wav,Don't tell anyone I played well. I've got a reputation for mediocrity to protect.,New trigger,Mates
+great,ACE,ace/game_095.wav,That’s one for the highlight reel!,Live,"Mates, Corporate, Family"
+great,ACE,ace/game_096.wav,How good was that?,Live,"Mates, Corporate, Family"
+great,ACE,ace/game_122.wav,That one’s going on the fridge.,Live,"Mates, Corporate, Family"
+great,NUTWORTH,nutworth/game_095.wav,That’s one for the highlight reel!,Live,"Mates, Corporate, Family"
+great,NUTWORTH,nutworth/game_096.wav,How good was that?,Live,"Mates, Corporate, Family"
+great,NUTWORTH,nutworth/game_122.wav,That one’s going on the fridge.,Live,"Mates, Corporate, Family"
+great,PIP,pip/game_095.wav,That’s one for the highlight reel!,Live,"Mates, Corporate, Family"
+great,PIP,pip/game_096.wav,How good was that?,Live,"Mates, Corporate, Family"
+great,PIP,pip/game_122.wav,That one’s going on the fridge.,Live,"Mates, Corporate, Family"
+great,RUSTY,rusty/game_095.wav,That’s one for the highlight reel!,Live,"Mates, Corporate, Family"
+great,RUSTY,rusty/game_096.wav,How good was that?,Live,"Mates, Corporate, Family"
+great,RUSTY,rusty/game_122.wav,That one’s going on the fridge.,Live,"Mates, Corporate, Family"
+great,TANK,tank/game_095.wav,That’s one for the highlight reel!,Live,"Mates, Corporate, Family"
+great,TANK,tank/game_096.wav,How good was that?,Live,"Mates, Corporate, Family"
+great,TANK,tank/game_122.wav,That one’s going on the fridge.,Live,"Mates, Corporate, Family"
+great,WILLOW,willow/game_095.wav,That’s one for the highlight reel!,Live,"Mates, Corporate, Family"
+great,WILLOW,willow/game_096.wav,How good was that?,Live,"Mates, Corporate, Family"
+great,WILLOW,willow/game_122.wav,That one’s going on the fridge.,Live,"Mates, Corporate, Family"
+green,ACE,ace/game_105.wav,We’re on the dance floor.,Live,"Mates, Corporate, Family"
+green,ACE,ace/game_106.wav,Time to bring out the putter.,Live,"Mates, Corporate, Family"
+green,ACE,ace/game_107.wav,Now for the delicate bit.,Live,"Mates, Corporate, Family"
+green,NUTWORTH,nutworth/game_105.wav,We’re on the dance floor.,Live,"Mates, Corporate, Family"
+green,NUTWORTH,nutworth/game_106.wav,Time to bring out the putter.,Live,"Mates, Corporate, Family"
+green,NUTWORTH,nutworth/game_107.wav,Now for the delicate bit.,Live,"Mates, Corporate, Family"
+green,PIP,pip/game_105.wav,We’re on the dance floor.,Live,"Mates, Corporate, Family"
+green,PIP,pip/game_106.wav,Time to bring out the putter.,Live,"Mates, Corporate, Family"
+green,PIP,pip/game_107.wav,Now for the delicate bit.,Live,"Mates, Corporate, Family"
+green,RUSTY,rusty/game_105.wav,We’re on the dance floor.,Live,"Mates, Corporate, Family"
+green,RUSTY,rusty/game_106.wav,Time to bring out the putter.,Live,"Mates, Corporate, Family"
+green,RUSTY,rusty/game_107.wav,Now for the delicate bit.,Live,"Mates, Corporate, Family"
+green,TANK,tank/game_105.wav,We’re on the dance floor.,Live,"Mates, Corporate, Family"
+green,TANK,tank/game_106.wav,Time to bring out the putter.,Live,"Mates, Corporate, Family"
+green,TANK,tank/game_107.wav,Now for the delicate bit.,Live,"Mates, Corporate, Family"
+green,WILLOW,willow/game_105.wav,We’re on the dance floor.,Live,"Mates, Corporate, Family"
+green,WILLOW,willow/game_106.wav,Time to bring out the putter.,Live,"Mates, Corporate, Family"
+green,WILLOW,willow/game_107.wav,Now for the delicate bit.,Live,"Mates, Corporate, Family"
+handicapAsked,ACE,ace/new_028.wav,"Golf, mostly.",New trigger,Mates
+handicapAsked,NUTWORTH,nutworth/new_028.wav,"Golf, mostly.",New trigger,Mates
+handicapAsked,PIP,pip/new_028.wav,"Golf, mostly.",New trigger,Mates
+handicapAsked,RUSTY,rusty/new_028.wav,"Golf, mostly.",New trigger,Mates
+handicapAsked,TANK,tank/new_028.wav,"Golf, mostly.",New trigger,Mates
+handicapAsked,WILLOW,willow/new_028.wav,"Golf, mostly.",New trigger,Mates
+handicapBoast,ACE,ace/new_109.wav,"Handicap's a number, mate. Yours is a cry for help.",New trigger,Mates
+handicapBoast,NUTWORTH,nutworth/new_109.wav,"Handicap's a number, mate. Yours is a cry for help.",New trigger,Mates
+handicapBoast,PIP,pip/new_109.wav,"Handicap's a number, mate. Yours is a cry for help.",New trigger,Mates
+handicapBoast,RUSTY,rusty/new_109.wav,"Handicap's a number, mate. Yours is a cry for help.",New trigger,Mates
+handicapBoast,TANK,tank/new_109.wav,"Handicap's a number, mate. Yours is a cry for help.",New trigger,Mates
+handicapBoast,WILLOW,willow/new_109.wav,"Handicap's a number, mate. Yours is a cry for help.",New trigger,Mates
+high,ACE,ace/game_003.wav,Did that come down with ice on it?,Live,Mates
+high,ACE,ace/game_091.wav,That cleared the treetops!,Live,"Mates, Corporate, Family"
+high,ACE,ace/game_092.wav,Tell the clouds I said hello.,Live,"Mates, Corporate, Family"
+high,ACE,ace/game_124.wav,Wave to the birds for me!,Live,"Mates, Family"
+high,NUTWORTH,nutworth/game_003.wav,Did that come down with ice on it?,Live,Mates
+high,NUTWORTH,nutworth/game_091.wav,That cleared the treetops!,Live,"Mates, Corporate, Family"
+high,NUTWORTH,nutworth/game_092.wav,Tell the clouds I said hello.,Live,"Mates, Corporate, Family"
+high,NUTWORTH,nutworth/game_124.wav,Wave to the birds for me!,Live,"Mates, Family"
+high,PIP,pip/game_003.wav,Did that come down with ice on it?,Live,Mates
+high,PIP,pip/game_091.wav,That cleared the treetops!,Live,"Mates, Corporate, Family"
+high,PIP,pip/game_092.wav,Tell the clouds I said hello.,Live,"Mates, Corporate, Family"
+high,PIP,pip/game_124.wav,Wave to the birds for me!,Live,"Mates, Family"
+high,RUSTY,rusty/game_003.wav,Did that come down with ice on it?,Live,Mates
+high,RUSTY,rusty/game_091.wav,That cleared the treetops!,Live,"Mates, Corporate, Family"
+high,RUSTY,rusty/game_092.wav,Tell the clouds I said hello.,Live,"Mates, Corporate, Family"
+high,RUSTY,rusty/game_124.wav,Wave to the birds for me!,Live,"Mates, Family"
+high,TANK,tank/game_003.wav,Did that come down with ice on it?,Live,Mates
+high,TANK,tank/game_091.wav,That cleared the treetops!,Live,"Mates, Corporate, Family"
+high,TANK,tank/game_092.wav,Tell the clouds I said hello.,Live,"Mates, Corporate, Family"
+high,TANK,tank/game_124.wav,Wave to the birds for me!,Live,"Mates, Family"
+high,WILLOW,willow/game_003.wav,Did that come down with ice on it?,Live,Mates
+high,WILLOW,willow/game_091.wav,That cleared the treetops!,Live,"Mates, Corporate, Family"
+high,WILLOW,willow/game_092.wav,Tell the clouds I said hello.,Live,"Mates, Corporate, Family"
+high,WILLOW,willow/game_124.wav,Wave to the birds for me!,Live,"Mates, Family"
+hitInto,ACE,ace/new_124.wav,"Oi! I'm right here! You want to lose your money, not my teeth.",New trigger,Mates
+hitInto,NUTWORTH,nutworth/new_124.wav,"Oi! I'm right here! You want to lose your money, not my teeth.",New trigger,Mates
+hitInto,PIP,pip/new_124.wav,"Oi! I'm right here! You want to lose your money, not my teeth.",New trigger,Mates
+hitInto,RUSTY,rusty/new_124.wav,"Oi! I'm right here! You want to lose your money, not my teeth.",New trigger,Mates
+hitInto,TANK,tank/new_124.wav,"Oi! I'm right here! You want to lose your money, not my teeth.",New trigger,Mates
+hitInto,WILLOW,willow/new_124.wav,"Oi! I'm right here! You want to lose your money, not my teeth.",New trigger,Mates
+holiday,ACE,ace/game_013.wav,I spent most of the day in the sand — felt like a holiday.,Live,"Corporate, Family"
+holiday,NUTWORTH,nutworth/game_013.wav,I spent most of the day in the sand — felt like a holiday.,Live,"Corporate, Family"
+holiday,PIP,pip/game_013.wav,I spent most of the day in the sand — felt like a holiday.,Live,"Corporate, Family"
+holiday,RUSTY,rusty/game_013.wav,I spent most of the day in the sand — felt like a holiday.,Live,"Corporate, Family"
+holiday,TANK,tank/game_013.wav,I spent most of the day in the sand — felt like a holiday.,Live,"Corporate, Family"
+holiday,WILLOW,willow/game_013.wav,I spent most of the day in the sand — felt like a holiday.,Live,"Corporate, Family"
+intro,ACE,ace/intro_ace.wav,"Heads up! Big stick, tiny paws.",Fixed intro,"Mates, Corporate, Family"
+intro,NUTWORTH,nutworth/intro_nutworth.wav,"Hmm. Wind, slope… yes. Definitely a tree.",Fixed intro,"Mates, Corporate, Family"
+intro,PIP,pip/intro_pip.wav,"Quick, quick! Last one there’s a pine cone!",Fixed intro,"Mates, Corporate, Family"
+intro,RUSTY,rusty/intro_rusty.wav,"Oi, mate! Watch this little ripper.",Fixed intro,"Mates, Corporate, Family"
+intro,TANK,tank/intro_tank.wav,"Right! Stand back, little nuts.",Fixed intro,"Mates, Corporate, Family"
+intro,WILLOW,willow/intro_willow.wav,"Easy, now. A little flick of the tail.",Fixed intro,"Mates, Corporate, Family"
+latePlayer,ACE,ace/new_107.wav,Nice of you to join us. We'd already started mourning your absence.,New trigger,Mates
+latePlayer,NUTWORTH,nutworth/new_107.wav,Nice of you to join us. We'd already started mourning your absence.,New trigger,Mates
+latePlayer,PIP,pip/new_107.wav,Nice of you to join us. We'd already started mourning your absence.,New trigger,Mates
+latePlayer,RUSTY,rusty/new_107.wav,Nice of you to join us. We'd already started mourning your absence.,New trigger,Mates
+latePlayer,TANK,tank/new_107.wav,Nice of you to join us. We'd already started mourning your absence.,New trigger,Mates
+latePlayer,WILLOW,willow/new_107.wav,Nice of you to join us. We'd already started mourning your absence.,New trigger,Mates
+lip,ACE,ace/game_010.wav,That took a tour of the facilities and decided not to stay.,Live,"Mates, Corporate, Family"
+lip,ACE,ace/game_067.wav,It had a look. Didn’t like the rent.,Live,"Mates, Corporate, Family"
+lip,ACE,ace/game_068.wav,Right round the rim!,Live,"Mates, Corporate, Family"
+lip,NUTWORTH,nutworth/game_010.wav,That took a tour of the facilities and decided not to stay.,Live,"Mates, Corporate, Family"
+lip,NUTWORTH,nutworth/game_067.wav,It had a look. Didn’t like the rent.,Live,"Mates, Corporate, Family"
+lip,NUTWORTH,nutworth/game_068.wav,Right round the rim!,Live,"Mates, Corporate, Family"
+lip,PIP,pip/game_010.wav,That took a tour of the facilities and decided not to stay.,Live,"Mates, Corporate, Family"
+lip,PIP,pip/game_067.wav,It had a look. Didn’t like the rent.,Live,"Mates, Corporate, Family"
+lip,PIP,pip/game_068.wav,Right round the rim!,Live,"Mates, Corporate, Family"
+lip,RUSTY,rusty/game_010.wav,That took a tour of the facilities and decided not to stay.,Live,"Mates, Corporate, Family"
+lip,RUSTY,rusty/game_067.wav,It had a look. Didn’t like the rent.,Live,"Mates, Corporate, Family"
+lip,RUSTY,rusty/game_068.wav,Right round the rim!,Live,"Mates, Corporate, Family"
+lip,TANK,tank/game_010.wav,That took a tour of the facilities and decided not to stay.,Live,"Mates, Corporate, Family"
+lip,TANK,tank/game_067.wav,It had a look. Didn’t like the rent.,Live,"Mates, Corporate, Family"
+lip,TANK,tank/game_068.wav,Right round the rim!,Live,"Mates, Corporate, Family"
+lip,WILLOW,willow/game_010.wav,That took a tour of the facilities and decided not to stay.,Live,"Mates, Corporate, Family"
+lip,WILLOW,willow/game_067.wav,It had a look. Didn’t like the rent.,Live,"Mates, Corporate, Family"
+lip,WILLOW,willow/game_068.wav,Right round the rim!,Live,"Mates, Corporate, Family"
+long,ACE,ace/game_011.wav,At least we’re getting our steps in.,Live,"Corporate, Family"
+long,ACE,ace/game_047.wav,Good luck beating that — bring a packed lunch if you’re walking past it.,Live,Mates
+long,ACE,ace/game_089.wav,That one needs a boarding pass!,Live,"Mates, Corporate, Family"
+long,ACE,ace/game_090.wav,Send me a postcard when you land.,Live,"Mates, Corporate, Family"
+long,NUTWORTH,nutworth/game_011.wav,At least we’re getting our steps in.,Live,"Corporate, Family"
+long,NUTWORTH,nutworth/game_047.wav,Good luck beating that — bring a packed lunch if you’re walking past it.,Live,Mates
+long,NUTWORTH,nutworth/game_089.wav,That one needs a boarding pass!,Live,"Mates, Corporate, Family"
+long,NUTWORTH,nutworth/game_090.wav,Send me a postcard when you land.,Live,"Mates, Corporate, Family"
+long,PIP,pip/game_011.wav,At least we’re getting our steps in.,Live,"Corporate, Family"
+long,PIP,pip/game_047.wav,Good luck beating that — bring a packed lunch if you’re walking past it.,Live,Mates
+long,PIP,pip/game_089.wav,That one needs a boarding pass!,Live,"Mates, Corporate, Family"
+long,PIP,pip/game_090.wav,Send me a postcard when you land.,Live,"Mates, Corporate, Family"
+long,RUSTY,rusty/game_011.wav,At least we’re getting our steps in.,Live,"Corporate, Family"
+long,RUSTY,rusty/game_047.wav,Good luck beating that — bring a packed lunch if you’re walking past it.,Live,Mates
+long,RUSTY,rusty/game_089.wav,That one needs a boarding pass!,Live,"Mates, Corporate, Family"
+long,RUSTY,rusty/game_090.wav,Send me a postcard when you land.,Live,"Mates, Corporate, Family"
+long,TANK,tank/game_011.wav,At least we’re getting our steps in.,Live,"Corporate, Family"
+long,TANK,tank/game_047.wav,Good luck beating that — bring a packed lunch if you’re walking past it.,Live,Mates
+long,TANK,tank/game_089.wav,That one needs a boarding pass!,Live,"Mates, Corporate, Family"
+long,TANK,tank/game_090.wav,Send me a postcard when you land.,Live,"Mates, Corporate, Family"
+long,WILLOW,willow/game_011.wav,At least we’re getting our steps in.,Live,"Corporate, Family"
+long,WILLOW,willow/game_047.wav,Good luck beating that — bring a packed lunch if you’re walking past it.,Live,Mates
+long,WILLOW,willow/game_089.wav,That one needs a boarding pass!,Live,"Mates, Corporate, Family"
+long,WILLOW,willow/game_090.wav,Send me a postcard when you land.,Live,"Mates, Corporate, Family"
+longGimme,ACE,ace/new_017.wav,That's not inside the leather—that's inside the parking lot.,New trigger,Mates
+longGimme,ACE,ace/new_060.wav,That's not inside the leather—that's inside the car park.,New trigger,Mates
+longGimme,NUTWORTH,nutworth/new_017.wav,That's not inside the leather—that's inside the parking lot.,New trigger,Mates
+longGimme,NUTWORTH,nutworth/new_060.wav,That's not inside the leather—that's inside the car park.,New trigger,Mates
+longGimme,PIP,pip/new_017.wav,That's not inside the leather—that's inside the parking lot.,New trigger,Mates
+longGimme,PIP,pip/new_060.wav,That's not inside the leather—that's inside the car park.,New trigger,Mates
+longGimme,RUSTY,rusty/new_017.wav,That's not inside the leather—that's inside the parking lot.,New trigger,Mates
+longGimme,RUSTY,rusty/new_060.wav,That's not inside the leather—that's inside the car park.,New trigger,Mates
+longGimme,TANK,tank/new_017.wav,That's not inside the leather—that's inside the parking lot.,New trigger,Mates
+longGimme,TANK,tank/new_060.wav,That's not inside the leather—that's inside the car park.,New trigger,Mates
+longGimme,WILLOW,willow/new_017.wav,That's not inside the leather—that's inside the parking lot.,New trigger,Mates
+longGimme,WILLOW,willow/new_060.wav,That's not inside the leather—that's inside the car park.,New trigger,Mates
+longSandShot,ACE,ace/new_102.wav,I've got a good feeling about this. Ignore the last four holes.,New trigger,Mates
+longSandShot,NUTWORTH,nutworth/new_102.wav,I've got a good feeling about this. Ignore the last four holes.,New trigger,Mates
+longSandShot,PIP,pip/new_102.wav,I've got a good feeling about this. Ignore the last four holes.,New trigger,Mates
+longSandShot,RUSTY,rusty/new_102.wav,I've got a good feeling about this. Ignore the last four holes.,New trigger,Mates
+longSandShot,TANK,tank/new_102.wav,I've got a good feeling about this. Ignore the last four holes.,New trigger,Mates
+longSandShot,WILLOW,willow/new_102.wav,I've got a good feeling about this. Ignore the last four holes.,New trigger,Mates
+lost,ACE,ace/game_021.wav,"Forget it, that ball belongs to the course now.",Live,"Mates, Corporate, Family"
+lost,ACE,ace/game_023.wav,This one has a better personality anyway.,Live,"Mates, Corporate, Family"
+lost,ACE,ace/game_038.wav,That one’s officially a donation to the local wildlife.,Live,"Mates, Corporate, Family"
+lost,ACE,ace/game_077.wav,"If anyone asks, it was a practice ball.",Live,"Mates, Corporate, Family"
+lost,ACE,ace/game_078.wav,Last seen heading for the coast.,Live,"Mates, Corporate, Family"
+lost,NUTWORTH,nutworth/game_021.wav,"Forget it, that ball belongs to the course now.",Live,"Mates, Corporate, Family"
+lost,NUTWORTH,nutworth/game_023.wav,This one has a better personality anyway.,Live,"Mates, Corporate, Family"
+lost,NUTWORTH,nutworth/game_038.wav,That one’s officially a donation to the local wildlife.,Live,"Mates, Corporate, Family"
+lost,NUTWORTH,nutworth/game_077.wav,"If anyone asks, it was a practice ball.",Live,"Mates, Corporate, Family"
+lost,NUTWORTH,nutworth/game_078.wav,Last seen heading for the coast.,Live,"Mates, Corporate, Family"
+lost,PIP,pip/game_021.wav,"Forget it, that ball belongs to the course now.",Live,"Mates, Corporate, Family"
+lost,PIP,pip/game_023.wav,This one has a better personality anyway.,Live,"Mates, Corporate, Family"
+lost,PIP,pip/game_038.wav,That one’s officially a donation to the local wildlife.,Live,"Mates, Corporate, Family"
+lost,PIP,pip/game_077.wav,"If anyone asks, it was a practice ball.",Live,"Mates, Corporate, Family"
+lost,PIP,pip/game_078.wav,Last seen heading for the coast.,Live,"Mates, Corporate, Family"
+lost,RUSTY,rusty/game_021.wav,"Forget it, that ball belongs to the course now.",Live,"Mates, Corporate, Family"
+lost,RUSTY,rusty/game_023.wav,This one has a better personality anyway.,Live,"Mates, Corporate, Family"
+lost,RUSTY,rusty/game_038.wav,That one’s officially a donation to the local wildlife.,Live,"Mates, Corporate, Family"
+lost,RUSTY,rusty/game_077.wav,"If anyone asks, it was a practice ball.",Live,"Mates, Corporate, Family"
+lost,RUSTY,rusty/game_078.wav,Last seen heading for the coast.,Live,"Mates, Corporate, Family"
+lost,TANK,tank/game_021.wav,"Forget it, that ball belongs to the course now.",Live,"Mates, Corporate, Family"
+lost,TANK,tank/game_023.wav,This one has a better personality anyway.,Live,"Mates, Corporate, Family"
+lost,TANK,tank/game_038.wav,That one’s officially a donation to the local wildlife.,Live,"Mates, Corporate, Family"
+lost,TANK,tank/game_077.wav,"If anyone asks, it was a practice ball.",Live,"Mates, Corporate, Family"
+lost,TANK,tank/game_078.wav,Last seen heading for the coast.,Live,"Mates, Corporate, Family"
+lost,WILLOW,willow/game_021.wav,"Forget it, that ball belongs to the course now.",Live,"Mates, Corporate, Family"
+lost,WILLOW,willow/game_023.wav,This one has a better personality anyway.,Live,"Mates, Corporate, Family"
+lost,WILLOW,willow/game_038.wav,That one’s officially a donation to the local wildlife.,Live,"Mates, Corporate, Family"
+lost,WILLOW,willow/game_077.wav,"If anyone asks, it was a practice ball.",Live,"Mates, Corporate, Family"
+lost,WILLOW,willow/game_078.wav,Last seen heading for the coast.,Live,"Mates, Corporate, Family"
+lucky,ACE,ace/game_017.wav,Member’s bounce!,Live,"Mates, Family"
+lucky,ACE,ace/game_019.wav,Better to be lucky than good.,Live,"Mates, Corporate, Family"
+lucky,ACE,ace/game_083.wav,We’ll take that.,Live,"Mates, Corporate, Family"
+lucky,ACE,ace/game_084.wav,A little luck never hurt.,Live,"Mates, Corporate, Family"
+lucky,ACE,ace/new_033.wav,I'd like to thank the tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+lucky,ACE,ace/new_073.wav,I'd like to thank that tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+lucky,ACE,ace/new_078.wav,You beauty! Even a blind chook finds a grain now and then.,New line • existing trigger,Mates
+lucky,NUTWORTH,nutworth/game_017.wav,Member’s bounce!,Live,"Mates, Family"
+lucky,NUTWORTH,nutworth/game_019.wav,Better to be lucky than good.,Live,"Mates, Corporate, Family"
+lucky,NUTWORTH,nutworth/game_083.wav,We’ll take that.,Live,"Mates, Corporate, Family"
+lucky,NUTWORTH,nutworth/game_084.wav,A little luck never hurt.,Live,"Mates, Corporate, Family"
+lucky,NUTWORTH,nutworth/new_033.wav,I'd like to thank the tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+lucky,NUTWORTH,nutworth/new_073.wav,I'd like to thank that tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+lucky,NUTWORTH,nutworth/new_078.wav,You beauty! Even a blind chook finds a grain now and then.,New line • existing trigger,Mates
+lucky,PIP,pip/game_017.wav,Member’s bounce!,Live,"Mates, Family"
+lucky,PIP,pip/game_019.wav,Better to be lucky than good.,Live,"Mates, Corporate, Family"
+lucky,PIP,pip/game_083.wav,We’ll take that.,Live,"Mates, Corporate, Family"
+lucky,PIP,pip/game_084.wav,A little luck never hurt.,Live,"Mates, Corporate, Family"
+lucky,PIP,pip/new_033.wav,I'd like to thank the tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+lucky,PIP,pip/new_073.wav,I'd like to thank that tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+lucky,PIP,pip/new_078.wav,You beauty! Even a blind chook finds a grain now and then.,New line • existing trigger,Mates
+lucky,RUSTY,rusty/game_017.wav,Member’s bounce!,Live,"Mates, Family"
+lucky,RUSTY,rusty/game_019.wav,Better to be lucky than good.,Live,"Mates, Corporate, Family"
+lucky,RUSTY,rusty/game_083.wav,We’ll take that.,Live,"Mates, Corporate, Family"
+lucky,RUSTY,rusty/game_084.wav,A little luck never hurt.,Live,"Mates, Corporate, Family"
+lucky,RUSTY,rusty/new_033.wav,I'd like to thank the tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+lucky,RUSTY,rusty/new_073.wav,I'd like to thank that tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+lucky,RUSTY,rusty/new_078.wav,You beauty! Even a blind chook finds a grain now and then.,New line • existing trigger,Mates
+lucky,TANK,tank/game_017.wav,Member’s bounce!,Live,"Mates, Family"
+lucky,TANK,tank/game_019.wav,Better to be lucky than good.,Live,"Mates, Corporate, Family"
+lucky,TANK,tank/game_083.wav,We’ll take that.,Live,"Mates, Corporate, Family"
+lucky,TANK,tank/game_084.wav,A little luck never hurt.,Live,"Mates, Corporate, Family"
+lucky,TANK,tank/new_033.wav,I'd like to thank the tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+lucky,TANK,tank/new_073.wav,I'd like to thank that tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+lucky,TANK,tank/new_078.wav,You beauty! Even a blind chook finds a grain now and then.,New line • existing trigger,Mates
+lucky,WILLOW,willow/game_017.wav,Member’s bounce!,Live,"Mates, Family"
+lucky,WILLOW,willow/game_019.wav,Better to be lucky than good.,Live,"Mates, Corporate, Family"
+lucky,WILLOW,willow/game_083.wav,We’ll take that.,Live,"Mates, Corporate, Family"
+lucky,WILLOW,willow/game_084.wav,A little luck never hurt.,Live,"Mates, Corporate, Family"
+lucky,WILLOW,willow/new_033.wav,I'd like to thank the tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+lucky,WILLOW,willow/new_073.wav,I'd like to thank that tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+lucky,WILLOW,willow/new_078.wav,You beauty! Even a blind chook finds a grain now and then.,New line • existing trigger,Mates
+missFairwayWide,ACE,ace/new_016.wav,I'm playing a different hole—one with better scenery.,New trigger,Mates
+missFairwayWide,NUTWORTH,nutworth/new_016.wav,I'm playing a different hole—one with better scenery.,New trigger,Mates
+missFairwayWide,PIP,pip/new_016.wav,I'm playing a different hole—one with better scenery.,New trigger,Mates
+missFairwayWide,RUSTY,rusty/new_016.wav,I'm playing a different hole—one with better scenery.,New trigger,Mates
+missFairwayWide,TANK,tank/new_016.wav,I'm playing a different hole—one with better scenery.,New trigger,Mates
+missFairwayWide,WILLOW,willow/new_016.wav,I'm playing a different hole—one with better scenery.,New trigger,Mates
+missGreen,ACE,ace/game_050.wav,"Technically, I’m still nearest the pin on the next hole over.",Live,Mates
+missGreen,NUTWORTH,nutworth/game_050.wav,"Technically, I’m still nearest the pin on the next hole over.",Live,Mates
+missGreen,PIP,pip/game_050.wav,"Technically, I’m still nearest the pin on the next hole over.",Live,Mates
+missGreen,RUSTY,rusty/game_050.wav,"Technically, I’m still nearest the pin on the next hole over.",Live,Mates
+missGreen,TANK,tank/game_050.wav,"Technically, I’m still nearest the pin on the next hole over.",Live,Mates
+missGreen,WILLOW,willow/game_050.wav,"Technically, I’m still nearest the pin on the next hole over.",Live,Mates
+negotiateStrokes,ACE,ace/game_045.wav,"I’ll give you two strokes a side, plus emotional support.",Guide only,Mates
+negotiateStrokes,ACE,ace/new_003.wav,"Let's be honest, you need shots and I need therapy.",New trigger,Mates
+negotiateStrokes,ACE,ace/new_037.wav,"You want strokes? Fair dinkum, I'll give you two a side and a shoulder to cry on.",New trigger,Mates
+negotiateStrokes,NUTWORTH,nutworth/game_045.wav,"I’ll give you two strokes a side, plus emotional support.",Guide only,Mates
+negotiateStrokes,NUTWORTH,nutworth/new_003.wav,"Let's be honest, you need shots and I need therapy.",New trigger,Mates
+negotiateStrokes,NUTWORTH,nutworth/new_037.wav,"You want strokes? Fair dinkum, I'll give you two a side and a shoulder to cry on.",New trigger,Mates
+negotiateStrokes,PIP,pip/game_045.wav,"I’ll give you two strokes a side, plus emotional support.",Guide only,Mates
+negotiateStrokes,PIP,pip/new_003.wav,"Let's be honest, you need shots and I need therapy.",New trigger,Mates
+negotiateStrokes,PIP,pip/new_037.wav,"You want strokes? Fair dinkum, I'll give you two a side and a shoulder to cry on.",New trigger,Mates
+negotiateStrokes,RUSTY,rusty/game_045.wav,"I’ll give you two strokes a side, plus emotional support.",Guide only,Mates
+negotiateStrokes,RUSTY,rusty/new_003.wav,"Let's be honest, you need shots and I need therapy.",New trigger,Mates
+negotiateStrokes,RUSTY,rusty/new_037.wav,"You want strokes? Fair dinkum, I'll give you two a side and a shoulder to cry on.",New trigger,Mates
+negotiateStrokes,TANK,tank/game_045.wav,"I’ll give you two strokes a side, plus emotional support.",Guide only,Mates
+negotiateStrokes,TANK,tank/new_003.wav,"Let's be honest, you need shots and I need therapy.",New trigger,Mates
+negotiateStrokes,TANK,tank/new_037.wav,"You want strokes? Fair dinkum, I'll give you two a side and a shoulder to cry on.",New trigger,Mates
+negotiateStrokes,WILLOW,willow/game_045.wav,"I’ll give you two strokes a side, plus emotional support.",Guide only,Mates
+negotiateStrokes,WILLOW,willow/new_003.wav,"Let's be honest, you need shots and I need therapy.",New trigger,Mates
+negotiateStrokes,WILLOW,willow/new_037.wav,"You want strokes? Fair dinkum, I'll give you two a side and a shoulder to cry on.",New trigger,Mates
+nextHandicaps,ACE,ace/new_044.wav,"Same handicaps next week? Yeah, righto.",New trigger,Mates
+nextHandicaps,NUTWORTH,nutworth/new_044.wav,"Same handicaps next week? Yeah, righto.",New trigger,Mates
+nextHandicaps,PIP,pip/new_044.wav,"Same handicaps next week? Yeah, righto.",New trigger,Mates
+nextHandicaps,RUSTY,rusty/new_044.wav,"Same handicaps next week? Yeah, righto.",New trigger,Mates
+nextHandicaps,TANK,tank/new_044.wav,"Same handicaps next week? Yeah, righto.",New trigger,Mates
+nextHandicaps,WILLOW,willow/new_044.wav,"Same handicaps next week? Yeah, righto.",New trigger,Mates
+offerGimme,ACE,ace/new_018.wav,Pick it up. I'm feeling generous and you're looking fragile.,New trigger,Mates
+offerGimme,ACE,ace/new_056.wav,"Pick it up, mate, I'm feeling generous and you're looking fragile.",New trigger,Mates
+offerGimme,NUTWORTH,nutworth/new_018.wav,Pick it up. I'm feeling generous and you're looking fragile.,New trigger,Mates
+offerGimme,NUTWORTH,nutworth/new_056.wav,"Pick it up, mate, I'm feeling generous and you're looking fragile.",New trigger,Mates
+offerGimme,PIP,pip/new_018.wav,Pick it up. I'm feeling generous and you're looking fragile.,New trigger,Mates
+offerGimme,PIP,pip/new_056.wav,"Pick it up, mate, I'm feeling generous and you're looking fragile.",New trigger,Mates
+offerGimme,RUSTY,rusty/new_018.wav,Pick it up. I'm feeling generous and you're looking fragile.,New trigger,Mates
+offerGimme,RUSTY,rusty/new_056.wav,"Pick it up, mate, I'm feeling generous and you're looking fragile.",New trigger,Mates
+offerGimme,TANK,tank/new_018.wav,Pick it up. I'm feeling generous and you're looking fragile.,New trigger,Mates
+offerGimme,TANK,tank/new_056.wav,"Pick it up, mate, I'm feeling generous and you're looking fragile.",New trigger,Mates
+offerGimme,WILLOW,willow/new_018.wav,Pick it up. I'm feeling generous and you're looking fragile.,New trigger,Mates
+offerGimme,WILLOW,willow/new_056.wav,"Pick it up, mate, I'm feeling generous and you're looking fragile.",New trigger,Mates
+opener,ACE,ace/game_001.wav,Mind if I play through? Looks like you’re camping here.,Live,Mates
+opener,ACE,ace/game_024.wav,Should we order lunch while they line up that six-footer?,Live,Mates
+opener,NUTWORTH,nutworth/game_001.wav,Mind if I play through? Looks like you’re camping here.,Live,Mates
+opener,NUTWORTH,nutworth/game_024.wav,Should we order lunch while they line up that six-footer?,Live,Mates
+opener,PIP,pip/game_001.wav,Mind if I play through? Looks like you’re camping here.,Live,Mates
+opener,PIP,pip/game_024.wav,Should we order lunch while they line up that six-footer?,Live,Mates
+opener,RUSTY,rusty/game_001.wav,Mind if I play through? Looks like you’re camping here.,Live,Mates
+opener,RUSTY,rusty/game_024.wav,Should we order lunch while they line up that six-footer?,Live,Mates
+opener,TANK,tank/game_001.wav,Mind if I play through? Looks like you’re camping here.,Live,Mates
+opener,TANK,tank/game_024.wav,Should we order lunch while they line up that six-footer?,Live,Mates
+opener,WILLOW,willow/game_001.wav,Mind if I play through? Looks like you’re camping here.,Live,Mates
+opener,WILLOW,willow/game_024.wav,Should we order lunch while they line up that six-footer?,Live,Mates
+opponentBoasts,ACE,ace/new_004.wav,I've seen your swing. Confidence is a hell of a drug.,New trigger,Mates
+opponentBoasts,NUTWORTH,nutworth/new_004.wav,I've seen your swing. Confidence is a hell of a drug.,New trigger,Mates
+opponentBoasts,PIP,pip/new_004.wav,I've seen your swing. Confidence is a hell of a drug.,New trigger,Mates
+opponentBoasts,RUSTY,rusty/new_004.wav,I've seen your swing. Confidence is a hell of a drug.,New trigger,Mates
+opponentBoasts,TANK,tank/new_004.wav,I've seen your swing. Confidence is a hell of a drug.,New trigger,Mates
+opponentBoasts,WILLOW,willow/new_004.wav,I've seen your swing. Confidence is a hell of a drug.,New trigger,Mates
+opponentBrags,ACE,ace/new_119.wav,"Easy, tiger. One good shot doesn't make you a pro. It makes you lucky.",New trigger,Mates
+opponentBrags,NUTWORTH,nutworth/new_119.wav,"Easy, tiger. One good shot doesn't make you a pro. It makes you lucky.",New trigger,Mates
+opponentBrags,PIP,pip/new_119.wav,"Easy, tiger. One good shot doesn't make you a pro. It makes you lucky.",New trigger,Mates
+opponentBrags,RUSTY,rusty/new_119.wav,"Easy, tiger. One good shot doesn't make you a pro. It makes you lucky.",New trigger,Mates
+opponentBrags,TANK,tank/new_119.wav,"Easy, tiger. One good shot doesn't make you a pro. It makes you lucky.",New trigger,Mates
+opponentBrags,WILLOW,willow/new_119.wav,"Easy, tiger. One good shot doesn't make you a pro. It makes you lucky.",New trigger,Mates
+opponentLosing,ACE,ace/new_115.wav,"Don't worry, mate. You're not losing—you're donating.",New trigger,Mates
+opponentLosing,NUTWORTH,nutworth/new_115.wav,"Don't worry, mate. You're not losing—you're donating.",New trigger,Mates
+opponentLosing,PIP,pip/new_115.wav,"Don't worry, mate. You're not losing—you're donating.",New trigger,Mates
+opponentLosing,RUSTY,rusty/new_115.wav,"Don't worry, mate. You're not losing—you're donating.",New trigger,Mates
+opponentLosing,TANK,tank/new_115.wav,"Don't worry, mate. You're not losing—you're donating.",New trigger,Mates
+opponentLosing,WILLOW,willow/new_115.wav,"Don't worry, mate. You're not losing—you're donating.",New trigger,Mates
+opponentLucky,ACE,ace/new_127.wav,That's not skill. That's the course feeling sorry for you.,New trigger,Mates
+opponentLucky,NUTWORTH,nutworth/new_127.wav,That's not skill. That's the course feeling sorry for you.,New trigger,Mates
+opponentLucky,PIP,pip/new_127.wav,That's not skill. That's the course feeling sorry for you.,New trigger,Mates
+opponentLucky,RUSTY,rusty/new_127.wav,That's not skill. That's the course feeling sorry for you.,New trigger,Mates
+opponentLucky,TANK,tank/new_127.wav,That's not skill. That's the course feeling sorry for you.,New trigger,Mates
+opponentLucky,WILLOW,willow/new_127.wav,That's not skill. That's the course feeling sorry for you.,New trigger,Mates
+opponentMissFairway,ACE,ace/new_049.wav,"Fairway's over there, mate—just thought I'd mention it.",New trigger,Mates
+opponentMissFairway,NUTWORTH,nutworth/new_049.wav,"Fairway's over there, mate—just thought I'd mention it.",New trigger,Mates
+opponentMissFairway,PIP,pip/new_049.wav,"Fairway's over there, mate—just thought I'd mention it.",New trigger,Mates
+opponentMissFairway,RUSTY,rusty/new_049.wav,"Fairway's over there, mate—just thought I'd mention it.",New trigger,Mates
+opponentMissFairway,TANK,tank/new_049.wav,"Fairway's over there, mate—just thought I'd mention it.",New trigger,Mates
+opponentMissFairway,WILLOW,willow/new_049.wav,"Fairway's over there, mate—just thought I'd mention it.",New trigger,Mates
+opponentRecovery,ACE,ace/new_130.wav,See? There's a golfer in there somewhere. Lock the door before he escapes.,New trigger,Mates
+opponentRecovery,NUTWORTH,nutworth/new_130.wav,See? There's a golfer in there somewhere. Lock the door before he escapes.,New trigger,Mates
+opponentRecovery,PIP,pip/new_130.wav,See? There's a golfer in there somewhere. Lock the door before he escapes.,New trigger,Mates
+opponentRecovery,RUSTY,rusty/new_130.wav,See? There's a golfer in there somewhere. Lock the door before he escapes.,New trigger,Mates
+opponentRecovery,TANK,tank/new_130.wav,See? There's a golfer in there somewhere. Lock the door before he escapes.,New trigger,Mates
+opponentRecovery,WILLOW,willow/new_130.wav,See? There's a golfer in there somewhere. Lock the door before he escapes.,New trigger,Mates
+opponentShank,ACE,ace/new_108.wav,"That's going in the highlight reel. The blooper reel, but still a reel.",New trigger,Mates
+opponentShank,NUTWORTH,nutworth/new_108.wav,"That's going in the highlight reel. The blooper reel, but still a reel.",New trigger,Mates
+opponentShank,PIP,pip/new_108.wav,"That's going in the highlight reel. The blooper reel, but still a reel.",New trigger,Mates
+opponentShank,RUSTY,rusty/new_108.wav,"That's going in the highlight reel. The blooper reel, but still a reel.",New trigger,Mates
+opponentShank,TANK,tank/new_108.wav,"That's going in the highlight reel. The blooper reel, but still a reel.",New trigger,Mates
+opponentShank,WILLOW,willow/new_108.wav,"That's going in the highlight reel. The blooper reel, but still a reel.",New trigger,Mates
+opponentShortMiss,ACE,ace/new_021.wav,That's why we don't give gimmes—character building.,New trigger,Mates
+opponentShortMiss,ACE,ace/new_110.wav,"That's why we don't give gimmes. Character building, isn't it?",New trigger,Mates
+opponentShortMiss,NUTWORTH,nutworth/new_021.wav,That's why we don't give gimmes—character building.,New trigger,Mates
+opponentShortMiss,NUTWORTH,nutworth/new_110.wav,"That's why we don't give gimmes. Character building, isn't it?",New trigger,Mates
+opponentShortMiss,PIP,pip/new_021.wav,That's why we don't give gimmes—character building.,New trigger,Mates
+opponentShortMiss,PIP,pip/new_110.wav,"That's why we don't give gimmes. Character building, isn't it?",New trigger,Mates
+opponentShortMiss,RUSTY,rusty/new_021.wav,That's why we don't give gimmes—character building.,New trigger,Mates
+opponentShortMiss,RUSTY,rusty/new_110.wav,"That's why we don't give gimmes. Character building, isn't it?",New trigger,Mates
+opponentShortMiss,TANK,tank/new_021.wav,That's why we don't give gimmes—character building.,New trigger,Mates
+opponentShortMiss,TANK,tank/new_110.wav,"That's why we don't give gimmes. Character building, isn't it?",New trigger,Mates
+opponentShortMiss,WILLOW,willow/new_021.wav,That's why we don't give gimmes—character building.,New trigger,Mates
+opponentShortMiss,WILLOW,willow/new_110.wav,"That's why we don't give gimmes. Character building, isn't it?",New trigger,Mates
+opponentStruggling,ACE,ace/new_123.wav,Chin up. You're not playing badly—you're just exploring new ways to be terrible.,New trigger,Mates
+opponentStruggling,NUTWORTH,nutworth/new_123.wav,Chin up. You're not playing badly—you're just exploring new ways to be terrible.,New trigger,Mates
+opponentStruggling,PIP,pip/new_123.wav,Chin up. You're not playing badly—you're just exploring new ways to be terrible.,New trigger,Mates
+opponentStruggling,RUSTY,rusty/new_123.wav,Chin up. You're not playing badly—you're just exploring new ways to be terrible.,New trigger,Mates
+opponentStruggling,TANK,tank/new_123.wav,Chin up. You're not playing badly—you're just exploring new ways to be terrible.,New trigger,Mates
+opponentStruggling,WILLOW,willow/new_123.wav,Chin up. You're not playing badly—you're just exploring new ways to be terrible.,New trigger,Mates
+opponentSulks,ACE,ace/new_131.wav,"Don't sulk. It's not a good look on anyone, and it's a terrible look on you.",New trigger,Mates
+opponentSulks,NUTWORTH,nutworth/new_131.wav,"Don't sulk. It's not a good look on anyone, and it's a terrible look on you.",New trigger,Mates
+opponentSulks,PIP,pip/new_131.wav,"Don't sulk. It's not a good look on anyone, and it's a terrible look on you.",New trigger,Mates
+opponentSulks,RUSTY,rusty/new_131.wav,"Don't sulk. It's not a good look on anyone, and it's a terrible look on you.",New trigger,Mates
+opponentSulks,TANK,tank/new_131.wav,"Don't sulk. It's not a good look on anyone, and it's a terrible look on you.",New trigger,Mates
+opponentSulks,WILLOW,willow/new_131.wav,"Don't sulk. It's not a good look on anyone, and it's a terrible look on you.",New trigger,Mates
+opponentThreePutt,ACE,ace/new_120.wav,You're not putting. You're conducting a survey of the green.,New trigger,Mates
+opponentThreePutt,NUTWORTH,nutworth/new_120.wav,You're not putting. You're conducting a survey of the green.,New trigger,Mates
+opponentThreePutt,PIP,pip/new_120.wav,You're not putting. You're conducting a survey of the green.,New trigger,Mates
+opponentThreePutt,RUSTY,rusty/new_120.wav,You're not putting. You're conducting a survey of the green.,New trigger,Mates
+opponentThreePutt,TANK,tank/new_120.wav,You're not putting. You're conducting a survey of the green.,New trigger,Mates
+opponentThreePutt,WILLOW,willow/new_120.wav,You're not putting. You're conducting a survey of the green.,New trigger,Mates
+opponentTop,ACE,ace/new_106.wav,Good to see you've brought your A-game. Shame it's the A for 'awful.',New trigger,Mates
+opponentTop,NUTWORTH,nutworth/new_106.wav,Good to see you've brought your A-game. Shame it's the A for 'awful.',New trigger,Mates
+opponentTop,PIP,pip/new_106.wav,Good to see you've brought your A-game. Shame it's the A for 'awful.',New trigger,Mates
+opponentTop,RUSTY,rusty/new_106.wav,Good to see you've brought your A-game. Shame it's the A for 'awful.',New trigger,Mates
+opponentTop,TANK,tank/new_106.wav,Good to see you've brought your A-game. Shame it's the A for 'awful.',New trigger,Mates
+opponentTop,WILLOW,willow/new_106.wav,Good to see you've brought your A-game. Shame it's the A for 'awful.',New trigger,Mates
+opponentWinsHole,ACE,ace/new_116.wav,Enjoy it. Frame it. Put it on the fridge. It won't happen again.,New trigger,Mates
+opponentWinsHole,NUTWORTH,nutworth/new_116.wav,Enjoy it. Frame it. Put it on the fridge. It won't happen again.,New trigger,Mates
+opponentWinsHole,PIP,pip/new_116.wav,Enjoy it. Frame it. Put it on the fridge. It won't happen again.,New trigger,Mates
+opponentWinsHole,RUSTY,rusty/new_116.wav,Enjoy it. Frame it. Put it on the fridge. It won't happen again.,New trigger,Mates
+opponentWinsHole,TANK,tank/new_116.wav,Enjoy it. Frame it. Put it on the fridge. It won't happen again.,New trigger,Mates
+opponentWinsHole,WILLOW,willow/new_116.wav,Enjoy it. Frame it. Put it on the fridge. It won't happen again.,New trigger,Mates
+outdriven,ACE,ace/new_011.wav,"Enjoy it. That's the highlight of your round, and we both know it.",New trigger,Mates
+outdriven,NUTWORTH,nutworth/new_011.wav,"Enjoy it. That's the highlight of your round, and we both know it.",New trigger,Mates
+outdriven,PIP,pip/new_011.wav,"Enjoy it. That's the highlight of your round, and we both know it.",New trigger,Mates
+outdriven,RUSTY,rusty/new_011.wav,"Enjoy it. That's the highlight of your round, and we both know it.",New trigger,Mates
+outdriven,TANK,tank/new_011.wav,"Enjoy it. That's the highlight of your round, and we both know it.",New trigger,Mates
+outdriven,WILLOW,willow/new_011.wav,"Enjoy it. That's the highlight of your round, and we both know it.",New trigger,Mates
+paidMulligan,ACE,ace/game_053.wav,Consider that a small donation to the clubhouse bar tab.,Guide only,Mates
+paidMulligan,NUTWORTH,nutworth/game_053.wav,Consider that a small donation to the clubhouse bar tab.,Guide only,Mates
+paidMulligan,PIP,pip/game_053.wav,Consider that a small donation to the clubhouse bar tab.,Guide only,Mates
+paidMulligan,RUSTY,rusty/game_053.wav,Consider that a small donation to the clubhouse bar tab.,Guide only,Mates
+paidMulligan,TANK,tank/game_053.wav,Consider that a small donation to the clubhouse bar tab.,Guide only,Mates
+paidMulligan,WILLOW,willow/game_053.wav,Consider that a small donation to the clubhouse bar tab.,Guide only,Mates
+par,ACE,ace/game_097.wav,All square on that one.,Live,"Mates, Corporate, Family"
+par,ACE,ace/game_098.wav,Right on the money.,Live,"Mates, Corporate, Family"
+par,ACE,ace/game_123.wav,Right on the nut.,Live,"Mates, Corporate, Family"
+par,NUTWORTH,nutworth/game_097.wav,All square on that one.,Live,"Mates, Corporate, Family"
+par,NUTWORTH,nutworth/game_098.wav,Right on the money.,Live,"Mates, Corporate, Family"
+par,NUTWORTH,nutworth/game_123.wav,Right on the nut.,Live,"Mates, Corporate, Family"
+par,PIP,pip/game_097.wav,All square on that one.,Live,"Mates, Corporate, Family"
+par,PIP,pip/game_098.wav,Right on the money.,Live,"Mates, Corporate, Family"
+par,PIP,pip/game_123.wav,Right on the nut.,Live,"Mates, Corporate, Family"
+par,RUSTY,rusty/game_097.wav,All square on that one.,Live,"Mates, Corporate, Family"
+par,RUSTY,rusty/game_098.wav,Right on the money.,Live,"Mates, Corporate, Family"
+par,RUSTY,rusty/game_123.wav,Right on the nut.,Live,"Mates, Corporate, Family"
+par,TANK,tank/game_097.wav,All square on that one.,Live,"Mates, Corporate, Family"
+par,TANK,tank/game_098.wav,Right on the money.,Live,"Mates, Corporate, Family"
+par,TANK,tank/game_123.wav,Right on the nut.,Live,"Mates, Corporate, Family"
+par,WILLOW,willow/game_097.wav,All square on that one.,Live,"Mates, Corporate, Family"
+par,WILLOW,willow/game_098.wav,Right on the money.,Live,"Mates, Corporate, Family"
+par,WILLOW,willow/game_123.wav,Right on the nut.,Live,"Mates, Corporate, Family"
+past,ACE,ace/game_040.wav,"Good speed, wrong country.",Live,"Mates, Family"
+past,ACE,ace/game_065.wav,Save that pace for the next tee.,Live,"Mates, Corporate, Family"
+past,ACE,ace/game_066.wav,That one’s got a train to catch.,Live,"Mates, Corporate, Family"
+past,NUTWORTH,nutworth/game_040.wav,"Good speed, wrong country.",Live,"Mates, Family"
+past,NUTWORTH,nutworth/game_065.wav,Save that pace for the next tee.,Live,"Mates, Corporate, Family"
+past,NUTWORTH,nutworth/game_066.wav,That one’s got a train to catch.,Live,"Mates, Corporate, Family"
+past,PIP,pip/game_040.wav,"Good speed, wrong country.",Live,"Mates, Family"
+past,PIP,pip/game_065.wav,Save that pace for the next tee.,Live,"Mates, Corporate, Family"
+past,PIP,pip/game_066.wav,That one’s got a train to catch.,Live,"Mates, Corporate, Family"
+past,RUSTY,rusty/game_040.wav,"Good speed, wrong country.",Live,"Mates, Family"
+past,RUSTY,rusty/game_065.wav,Save that pace for the next tee.,Live,"Mates, Corporate, Family"
+past,RUSTY,rusty/game_066.wav,That one’s got a train to catch.,Live,"Mates, Corporate, Family"
+past,TANK,tank/game_040.wav,"Good speed, wrong country.",Live,"Mates, Family"
+past,TANK,tank/game_065.wav,Save that pace for the next tee.,Live,"Mates, Corporate, Family"
+past,TANK,tank/game_066.wav,That one’s got a train to catch.,Live,"Mates, Corporate, Family"
+past,WILLOW,willow/game_040.wav,"Good speed, wrong country.",Live,"Mates, Family"
+past,WILLOW,willow/game_065.wav,Save that pace for the next tee.,Live,"Mates, Corporate, Family"
+past,WILLOW,willow/game_066.wav,That one’s got a train to catch.,Live,"Mates, Corporate, Family"
+payBet,ACE,ace/new_022.wav,Here's your money. Now I know how it feels to fund someone's retirement.,New trigger,Mates
+payBet,NUTWORTH,nutworth/new_022.wav,Here's your money. Now I know how it feels to fund someone's retirement.,New trigger,Mates
+payBet,PIP,pip/new_022.wav,Here's your money. Now I know how it feels to fund someone's retirement.,New trigger,Mates
+payBet,RUSTY,rusty/new_022.wav,Here's your money. Now I know how it feels to fund someone's retirement.,New trigger,Mates
+payBet,TANK,tank/new_022.wav,Here's your money. Now I know how it feels to fund someone's retirement.,New trigger,Mates
+payBet,WILLOW,willow/new_022.wav,Here's your money. Now I know how it feels to fund someone's retirement.,New trigger,Mates
+perfectSandShot,ACE,ace/new_093.wav,That's not luck. That's about ten years of embarrassing myself in sand.,New trigger,Mates
+perfectSandShot,NUTWORTH,nutworth/new_093.wav,That's not luck. That's about ten years of embarrassing myself in sand.,New trigger,Mates
+perfectSandShot,PIP,pip/new_093.wav,That's not luck. That's about ten years of embarrassing myself in sand.,New trigger,Mates
+perfectSandShot,RUSTY,rusty/new_093.wav,That's not luck. That's about ten years of embarrassing myself in sand.,New trigger,Mates
+perfectSandShot,TANK,tank/new_093.wav,That's not luck. That's about ten years of embarrassing myself in sand.,New trigger,Mates
+perfectSandShot,WILLOW,willow/new_093.wav,That's not luck. That's about ten years of embarrassing myself in sand.,New trigger,Mates
+phoneRings,ACE,ace/new_113.wav,That's a one-shot penalty and a lifetime of grief from me.,New trigger,Mates
+phoneRings,NUTWORTH,nutworth/new_113.wav,That's a one-shot penalty and a lifetime of grief from me.,New trigger,Mates
+phoneRings,PIP,pip/new_113.wav,That's a one-shot penalty and a lifetime of grief from me.,New trigger,Mates
+phoneRings,RUSTY,rusty/new_113.wav,That's a one-shot penalty and a lifetime of grief from me.,New trigger,Mates
+phoneRings,TANK,tank/new_113.wav,That's a one-shot penalty and a lifetime of grief from me.,New trigger,Mates
+phoneRings,WILLOW,willow/new_113.wav,That's a one-shot penalty and a lifetime of grief from me.,New trigger,Mates
+pluggedLie,ACE,ace/new_082.wav,Great. My ball's found the one spot in this bunker with a mortgage.,New trigger,Mates
+pluggedLie,ACE,ace/new_095.wav,It's buried deeper than my chances of winning today.,New trigger,Mates
+pluggedLie,NUTWORTH,nutworth/new_082.wav,Great. My ball's found the one spot in this bunker with a mortgage.,New trigger,Mates
+pluggedLie,NUTWORTH,nutworth/new_095.wav,It's buried deeper than my chances of winning today.,New trigger,Mates
+pluggedLie,PIP,pip/new_082.wav,Great. My ball's found the one spot in this bunker with a mortgage.,New trigger,Mates
+pluggedLie,PIP,pip/new_095.wav,It's buried deeper than my chances of winning today.,New trigger,Mates
+pluggedLie,RUSTY,rusty/new_082.wav,Great. My ball's found the one spot in this bunker with a mortgage.,New trigger,Mates
+pluggedLie,RUSTY,rusty/new_095.wav,It's buried deeper than my chances of winning today.,New trigger,Mates
+pluggedLie,TANK,tank/new_082.wav,Great. My ball's found the one spot in this bunker with a mortgage.,New trigger,Mates
+pluggedLie,TANK,tank/new_095.wav,It's buried deeper than my chances of winning today.,New trigger,Mates
+pluggedLie,WILLOW,willow/new_082.wav,Great. My ball's found the one spot in this bunker with a mortgage.,New trigger,Mates
+pluggedLie,WILLOW,willow/new_095.wav,It's buried deeper than my chances of winning today.,New trigger,Mates
+press,ACE,ace/game_044.wav,Double or nothing on the back nine? My game only wakes up after lunch.,Guide only,Mates
+press,ACE,ace/new_036.wav,Double or nothing on the back nine? I'm a slow starter and a fast liar.,New trigger,Mates
+press,NUTWORTH,nutworth/game_044.wav,Double or nothing on the back nine? My game only wakes up after lunch.,Guide only,Mates
+press,NUTWORTH,nutworth/new_036.wav,Double or nothing on the back nine? I'm a slow starter and a fast liar.,New trigger,Mates
+press,PIP,pip/game_044.wav,Double or nothing on the back nine? My game only wakes up after lunch.,Guide only,Mates
+press,PIP,pip/new_036.wav,Double or nothing on the back nine? I'm a slow starter and a fast liar.,New trigger,Mates
+press,RUSTY,rusty/game_044.wav,Double or nothing on the back nine? My game only wakes up after lunch.,Guide only,Mates
+press,RUSTY,rusty/new_036.wav,Double or nothing on the back nine? I'm a slow starter and a fast liar.,New trigger,Mates
+press,TANK,tank/game_044.wav,Double or nothing on the back nine? My game only wakes up after lunch.,Guide only,Mates
+press,TANK,tank/new_036.wav,Double or nothing on the back nine? I'm a slow starter and a fast liar.,New trigger,Mates
+press,WILLOW,willow/game_044.wav,Double or nothing on the back nine? My game only wakes up after lunch.,Guide only,Mates
+press,WILLOW,willow/new_036.wav,Double or nothing on the back nine? I'm a slow starter and a fast liar.,New trigger,Mates
+pressAfterBirdie,ACE,ace/new_002.wav,Easy there—one good hole doesn't make you a bookie.,New trigger,Mates
+pressAfterBirdie,NUTWORTH,nutworth/new_002.wav,Easy there—one good hole doesn't make you a bookie.,New trigger,Mates
+pressAfterBirdie,PIP,pip/new_002.wav,Easy there—one good hole doesn't make you a bookie.,New trigger,Mates
+pressAfterBirdie,RUSTY,rusty/new_002.wav,Easy there—one good hole doesn't make you a bookie.,New trigger,Mates
+pressAfterBirdie,TANK,tank/new_002.wav,Easy there—one good hole doesn't make you a bookie.,New trigger,Mates
+pressAfterBirdie,WILLOW,willow/new_002.wav,Easy there—one good hole doesn't make you a bookie.,New trigger,Mates
+pressAfterPar,ACE,ace/new_039.wav,Easy on the press—one lucky par doesn't make you a bookie.,New trigger,Mates
+pressAfterPar,NUTWORTH,nutworth/new_039.wav,Easy on the press—one lucky par doesn't make you a bookie.,New trigger,Mates
+pressAfterPar,PIP,pip/new_039.wav,Easy on the press—one lucky par doesn't make you a bookie.,New trigger,Mates
+pressAfterPar,RUSTY,rusty/new_039.wav,Easy on the press—one lucky par doesn't make you a bookie.,New trigger,Mates
+pressAfterPar,TANK,tank/new_039.wav,Easy on the press—one lucky par doesn't make you a bookie.,New trigger,Mates
+pressAfterPar,WILLOW,willow/new_039.wav,Easy on the press—one lucky par doesn't make you a bookie.,New trigger,Mates
+punchOut,ACE,ace/new_087.wav,"Not pretty, but neither's your scorecard.",New trigger,Mates
+punchOut,NUTWORTH,nutworth/new_087.wav,"Not pretty, but neither's your scorecard.",New trigger,Mates
+punchOut,PIP,pip/new_087.wav,"Not pretty, but neither's your scorecard.",New trigger,Mates
+punchOut,RUSTY,rusty/new_087.wav,"Not pretty, but neither's your scorecard.",New trigger,Mates
+punchOut,TANK,tank/new_087.wav,"Not pretty, but neither's your scorecard.",New trigger,Mates
+punchOut,WILLOW,willow/new_087.wav,"Not pretty, but neither's your scorecard.",New trigger,Mates
+rakeIn,ACE,ace/new_096.wav,"Time to smooth things over. The sand, not my round.",New trigger,Mates
+rakeIn,NUTWORTH,nutworth/new_096.wav,"Time to smooth things over. The sand, not my round.",New trigger,Mates
+rakeIn,PIP,pip/new_096.wav,"Time to smooth things over. The sand, not my round.",New trigger,Mates
+rakeIn,RUSTY,rusty/new_096.wav,"Time to smooth things over. The sand, not my round.",New trigger,Mates
+rakeIn,TANK,tank/new_096.wav,"Time to smooth things over. The sand, not my round.",New trigger,Mates
+rakeIn,WILLOW,willow/new_096.wav,"Time to smooth things over. The sand, not my round.",New trigger,Mates
+rakeOut,ACE,ace/new_097.wav,That's not a penalty—that's just me being tidy.,New trigger,Mates
+rakeOut,NUTWORTH,nutworth/new_097.wav,That's not a penalty—that's just me being tidy.,New trigger,Mates
+rakeOut,PIP,pip/new_097.wav,That's not a penalty—that's just me being tidy.,New trigger,Mates
+rakeOut,RUSTY,rusty/new_097.wav,That's not a penalty—that's just me being tidy.,New trigger,Mates
+rakeOut,TANK,tank/new_097.wav,That's not a penalty—that's just me being tidy.,New trigger,Mates
+rakeOut,WILLOW,willow/new_097.wav,That's not a penalty—that's just me being tidy.,New trigger,Mates
+recoveryCompliment,ACE,ace/new_099.wav,"Yeah, shame about the shot before it. And the one before that.",New trigger,Mates
+recoveryCompliment,NUTWORTH,nutworth/new_099.wav,"Yeah, shame about the shot before it. And the one before that.",New trigger,Mates
+recoveryCompliment,PIP,pip/new_099.wav,"Yeah, shame about the shot before it. And the one before that.",New trigger,Mates
+recoveryCompliment,RUSTY,rusty/new_099.wav,"Yeah, shame about the shot before it. And the one before that.",New trigger,Mates
+recoveryCompliment,TANK,tank/new_099.wav,"Yeah, shame about the shot before it. And the one before that.",New trigger,Mates
+recoveryCompliment,WILLOW,willow/new_099.wav,"Yeah, shame about the shot before it. And the one before that.",New trigger,Mates
+recoveryHoleOut,ACE,ace/new_101.wav,Even a blind chook finds a grain now and then. Don't tell anyone.,New trigger,Mates
+recoveryHoleOut,NUTWORTH,nutworth/new_101.wav,Even a blind chook finds a grain now and then. Don't tell anyone.,New trigger,Mates
+recoveryHoleOut,PIP,pip/new_101.wav,Even a blind chook finds a grain now and then. Don't tell anyone.,New trigger,Mates
+recoveryHoleOut,RUSTY,rusty/new_101.wav,Even a blind chook finds a grain now and then. Don't tell anyone.,New trigger,Mates
+recoveryHoleOut,TANK,tank/new_101.wav,Even a blind chook finds a grain now and then. Don't tell anyone.,New trigger,Mates
+recoveryHoleOut,WILLOW,willow/new_101.wav,Even a blind chook finds a grain now and then. Don't tell anyone.,New trigger,Mates
+recoveryTree,ACE,ace/new_073.wav,I'd like to thank that tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+recoveryTree,ACE,ace/new_086.wav,I'll take that as a sign the trees wanted some company.,New trigger,Mates
+recoveryTree,NUTWORTH,nutworth/new_073.wav,I'd like to thank that tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+recoveryTree,NUTWORTH,nutworth/new_086.wav,I'll take that as a sign the trees wanted some company.,New trigger,Mates
+recoveryTree,PIP,pip/new_073.wav,I'd like to thank that tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+recoveryTree,PIP,pip/new_086.wav,I'll take that as a sign the trees wanted some company.,New trigger,Mates
+recoveryTree,RUSTY,rusty/new_073.wav,I'd like to thank that tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+recoveryTree,RUSTY,rusty/new_086.wav,I'll take that as a sign the trees wanted some company.,New trigger,Mates
+recoveryTree,TANK,tank/new_073.wav,I'd like to thank that tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+recoveryTree,TANK,tank/new_086.wav,I'll take that as a sign the trees wanted some company.,New trigger,Mates
+recoveryTree,WILLOW,willow/new_073.wav,I'd like to thank that tree for its assistance and my opponent for his silence.,New line • existing trigger,Mates
+recoveryTree,WILLOW,willow/new_086.wav,I'll take that as a sign the trees wanted some company.,New trigger,Mates
+refuseBet,ACE,ace/new_008.wav,I don't gamble on golf. I just take donations.,New trigger,Mates
+refuseBet,ACE,ace/new_042.wav,I don't gamble on golf. I just accept donations.,New trigger,Mates
+refuseBet,NUTWORTH,nutworth/new_008.wav,I don't gamble on golf. I just take donations.,New trigger,Mates
+refuseBet,NUTWORTH,nutworth/new_042.wav,I don't gamble on golf. I just accept donations.,New trigger,Mates
+refuseBet,PIP,pip/new_008.wav,I don't gamble on golf. I just take donations.,New trigger,Mates
+refuseBet,PIP,pip/new_042.wav,I don't gamble on golf. I just accept donations.,New trigger,Mates
+refuseBet,RUSTY,rusty/new_008.wav,I don't gamble on golf. I just take donations.,New trigger,Mates
+refuseBet,RUSTY,rusty/new_042.wav,I don't gamble on golf. I just accept donations.,New trigger,Mates
+refuseBet,TANK,tank/new_008.wav,I don't gamble on golf. I just take donations.,New trigger,Mates
+refuseBet,TANK,tank/new_042.wav,I don't gamble on golf. I just accept donations.,New trigger,Mates
+refuseBet,WILLOW,willow/new_008.wav,I don't gamble on golf. I just take donations.,New trigger,Mates
+refuseBet,WILLOW,willow/new_042.wav,I don't gamble on golf. I just accept donations.,New trigger,Mates
+refuseMulligan,ACE,ace/new_019.wav,Mulligans are for practice rounds and broken promises.,New trigger,Mates
+refuseMulligan,NUTWORTH,nutworth/new_019.wav,Mulligans are for practice rounds and broken promises.,New trigger,Mates
+refuseMulligan,PIP,pip/new_019.wav,Mulligans are for practice rounds and broken promises.,New trigger,Mates
+refuseMulligan,RUSTY,rusty/new_019.wav,Mulligans are for practice rounds and broken promises.,New trigger,Mates
+refuseMulligan,TANK,tank/new_019.wav,Mulligans are for practice rounds and broken promises.,New trigger,Mates
+refuseMulligan,WILLOW,willow/new_019.wav,Mulligans are for practice rounds and broken promises.,New trigger,Mates
+rematchThreat,ACE,ace/new_125.wav,I've heard that before. I've got the receipts.,New trigger,Mates
+rematchThreat,NUTWORTH,nutworth/new_125.wav,I've heard that before. I've got the receipts.,New trigger,Mates
+rematchThreat,PIP,pip/new_125.wav,I've heard that before. I've got the receipts.,New trigger,Mates
+rematchThreat,RUSTY,rusty/new_125.wav,I've heard that before. I've got the receipts.,New trigger,Mates
+rematchThreat,TANK,tank/new_125.wav,I've heard that before. I've got the receipts.,New trigger,Mates
+rematchThreat,WILLOW,willow/new_125.wav,I've heard that before. I've got the receipts.,New trigger,Mates
+renegotiateBet,ACE,ace/new_006.wav,"The bet was locked on the first tee, not in your imagination.",New trigger,Mates
+renegotiateBet,NUTWORTH,nutworth/new_006.wav,"The bet was locked on the first tee, not in your imagination.",New trigger,Mates
+renegotiateBet,PIP,pip/new_006.wav,"The bet was locked on the first tee, not in your imagination.",New trigger,Mates
+renegotiateBet,RUSTY,rusty/new_006.wav,"The bet was locked on the first tee, not in your imagination.",New trigger,Mates
+renegotiateBet,TANK,tank/new_006.wav,"The bet was locked on the first tee, not in your imagination.",New trigger,Mates
+renegotiateBet,WILLOW,willow/new_006.wav,"The bet was locked on the first tee, not in your imagination.",New trigger,Mates
+riskyBet,ACE,ace/game_046.wav,You’re writing cheques your short game can’t cash.,Guide only,Mates
+riskyBet,ACE,ace/new_038.wav,"You're writing cheques your short game can't cash, mate.",New trigger,Mates
+riskyBet,NUTWORTH,nutworth/game_046.wav,You’re writing cheques your short game can’t cash.,Guide only,Mates
+riskyBet,NUTWORTH,nutworth/new_038.wav,"You're writing cheques your short game can't cash, mate.",New trigger,Mates
+riskyBet,PIP,pip/game_046.wav,You’re writing cheques your short game can’t cash.,Guide only,Mates
+riskyBet,PIP,pip/new_038.wav,"You're writing cheques your short game can't cash, mate.",New trigger,Mates
+riskyBet,RUSTY,rusty/game_046.wav,You’re writing cheques your short game can’t cash.,Guide only,Mates
+riskyBet,RUSTY,rusty/new_038.wav,"You're writing cheques your short game can't cash, mate.",New trigger,Mates
+riskyBet,TANK,tank/game_046.wav,You’re writing cheques your short game can’t cash.,Guide only,Mates
+riskyBet,TANK,tank/new_038.wav,"You're writing cheques your short game can't cash, mate.",New trigger,Mates
+riskyBet,WILLOW,willow/game_046.wav,You’re writing cheques your short game can’t cash.,Guide only,Mates
+riskyBet,WILLOW,willow/new_038.wav,"You're writing cheques your short game can't cash, mate.",New trigger,Mates
+rough,ACE,ace/game_009.wav,Looks like you’re playing from the cheap seats.,Live,"Mates, Corporate"
+rough,ACE,ace/game_073.wav,We’re going cross-country.,Live,"Mates, Corporate, Family"
+rough,ACE,ace/game_074.wav,That grass is taller than I am.,Live,"Mates, Corporate, Family"
+rough,ACE,ace/game_115.wav,Who planted a forest in my fairway?,Live,Family
+rough,NUTWORTH,nutworth/game_009.wav,Looks like you’re playing from the cheap seats.,Live,"Mates, Corporate"
+rough,NUTWORTH,nutworth/game_073.wav,We’re going cross-country.,Live,"Mates, Corporate, Family"
+rough,NUTWORTH,nutworth/game_074.wav,That grass is taller than I am.,Live,"Mates, Corporate, Family"
+rough,NUTWORTH,nutworth/game_115.wav,Who planted a forest in my fairway?,Live,Family
+rough,PIP,pip/game_009.wav,Looks like you’re playing from the cheap seats.,Live,"Mates, Corporate"
+rough,PIP,pip/game_073.wav,We’re going cross-country.,Live,"Mates, Corporate, Family"
+rough,PIP,pip/game_074.wav,That grass is taller than I am.,Live,"Mates, Corporate, Family"
+rough,PIP,pip/game_115.wav,Who planted a forest in my fairway?,Live,Family
+rough,RUSTY,rusty/game_009.wav,Looks like you’re playing from the cheap seats.,Live,"Mates, Corporate"
+rough,RUSTY,rusty/game_073.wav,We’re going cross-country.,Live,"Mates, Corporate, Family"
+rough,RUSTY,rusty/game_074.wav,That grass is taller than I am.,Live,"Mates, Corporate, Family"
+rough,RUSTY,rusty/game_115.wav,Who planted a forest in my fairway?,Live,Family
+rough,TANK,tank/game_009.wav,Looks like you’re playing from the cheap seats.,Live,"Mates, Corporate"
+rough,TANK,tank/game_073.wav,We’re going cross-country.,Live,"Mates, Corporate, Family"
+rough,TANK,tank/game_074.wav,That grass is taller than I am.,Live,"Mates, Corporate, Family"
+rough,TANK,tank/game_115.wav,Who planted a forest in my fairway?,Live,Family
+rough,WILLOW,willow/game_009.wav,Looks like you’re playing from the cheap seats.,Live,"Mates, Corporate"
+rough,WILLOW,willow/game_073.wav,We’re going cross-country.,Live,"Mates, Corporate, Family"
+rough,WILLOW,willow/game_074.wav,That grass is taller than I am.,Live,"Mates, Corporate, Family"
+rough,WILLOW,willow/game_115.wav,Who planted a forest in my fairway?,Live,Family
+roughRound,ACE,ace/game_028.wav,"My handicap isn’t a number, it’s a cry for help.",Live,Mates
+roughRound,ACE,ace/game_041.wav,I didn’t play golf today — I went for a long walk and occasionally swung a stick in anger.,Live,Mates
+roughRound,ACE,ace/game_042.wav,First round’s on whoever had the most fun — which by stroke count was definitely me.,Live,Mates
+roughRound,ACE,ace/new_026.wav,I'm not playing badly—I'm just exploring the course's hidden features.,New line • existing trigger,Mates
+roughRound,ACE,ace/new_066.wav,I'm not playing badly—I'm exploring the course's hidden features.,New line • existing trigger,Mates
+roughRound,NUTWORTH,nutworth/game_028.wav,"My handicap isn’t a number, it’s a cry for help.",Live,Mates
+roughRound,NUTWORTH,nutworth/game_041.wav,I didn’t play golf today — I went for a long walk and occasionally swung a stick in anger.,Live,Mates
+roughRound,NUTWORTH,nutworth/game_042.wav,First round’s on whoever had the most fun — which by stroke count was definitely me.,Live,Mates
+roughRound,NUTWORTH,nutworth/new_026.wav,I'm not playing badly—I'm just exploring the course's hidden features.,New line • existing trigger,Mates
+roughRound,NUTWORTH,nutworth/new_066.wav,I'm not playing badly—I'm exploring the course's hidden features.,New line • existing trigger,Mates
+roughRound,PIP,pip/game_028.wav,"My handicap isn’t a number, it’s a cry for help.",Live,Mates
+roughRound,PIP,pip/game_041.wav,I didn’t play golf today — I went for a long walk and occasionally swung a stick in anger.,Live,Mates
+roughRound,PIP,pip/game_042.wav,First round’s on whoever had the most fun — which by stroke count was definitely me.,Live,Mates
+roughRound,PIP,pip/new_026.wav,I'm not playing badly—I'm just exploring the course's hidden features.,New line • existing trigger,Mates
+roughRound,PIP,pip/new_066.wav,I'm not playing badly—I'm exploring the course's hidden features.,New line • existing trigger,Mates
+roughRound,RUSTY,rusty/game_028.wav,"My handicap isn’t a number, it’s a cry for help.",Live,Mates
+roughRound,RUSTY,rusty/game_041.wav,I didn’t play golf today — I went for a long walk and occasionally swung a stick in anger.,Live,Mates
+roughRound,RUSTY,rusty/game_042.wav,First round’s on whoever had the most fun — which by stroke count was definitely me.,Live,Mates
+roughRound,RUSTY,rusty/new_026.wav,I'm not playing badly—I'm just exploring the course's hidden features.,New line • existing trigger,Mates
+roughRound,RUSTY,rusty/new_066.wav,I'm not playing badly—I'm exploring the course's hidden features.,New line • existing trigger,Mates
+roughRound,TANK,tank/game_028.wav,"My handicap isn’t a number, it’s a cry for help.",Live,Mates
+roughRound,TANK,tank/game_041.wav,I didn’t play golf today — I went for a long walk and occasionally swung a stick in anger.,Live,Mates
+roughRound,TANK,tank/game_042.wav,First round’s on whoever had the most fun — which by stroke count was definitely me.,Live,Mates
+roughRound,TANK,tank/new_026.wav,I'm not playing badly—I'm just exploring the course's hidden features.,New line • existing trigger,Mates
+roughRound,TANK,tank/new_066.wav,I'm not playing badly—I'm exploring the course's hidden features.,New line • existing trigger,Mates
+roughRound,WILLOW,willow/game_028.wav,"My handicap isn’t a number, it’s a cry for help.",Live,Mates
+roughRound,WILLOW,willow/game_041.wav,I didn’t play golf today — I went for a long walk and occasionally swung a stick in anger.,Live,Mates
+roughRound,WILLOW,willow/game_042.wav,First round’s on whoever had the most fun — which by stroke count was definitely me.,Live,Mates
+roughRound,WILLOW,willow/new_026.wav,I'm not playing badly—I'm just exploring the course's hidden features.,New line • existing trigger,Mates
+roughRound,WILLOW,willow/new_066.wav,I'm not playing badly—I'm exploring the course's hidden features.,New line • existing trigger,Mates
+roughShank,ACE,ace/new_088.wav,"That's called a 'strategic redirect.' It's a technique, mate.",New trigger,Mates
+roughShank,NUTWORTH,nutworth/new_088.wav,"That's called a 'strategic redirect.' It's a technique, mate.",New trigger,Mates
+roughShank,PIP,pip/new_088.wav,"That's called a 'strategic redirect.' It's a technique, mate.",New trigger,Mates
+roughShank,RUSTY,rusty/new_088.wav,"That's called a 'strategic redirect.' It's a technique, mate.",New trigger,Mates
+roughShank,TANK,tank/new_088.wav,"That's called a 'strategic redirect.' It's a technique, mate.",New trigger,Mates
+roughShank,WILLOW,willow/new_088.wav,"That's called a 'strategic redirect.' It's a technique, mate.",New trigger,Mates
+round,ACE,ace/game_031.wav,Same time next week? I’ve got more balls to donate.,Live,"Mates, Corporate, Family"
+round,ACE,ace/game_099.wav,Clubs away. Time for a snack.,Live,"Mates, Corporate, Family"
+round,ACE,ace/game_100.wav,See you at the first tee tomorrow!,Live,"Mates, Corporate, Family"
+round,ACE,ace/game_116.wav,That’s a wrap. Who packed the acorns?,Live,Family
+round,ACE,ace/game_117.wav,Meeting adjourned. Same time next week?,Live,Corporate
+round,ACE,ace/new_034.wav,Same time next week? I'll bring my A-game and you bring your wallet.,New line • existing trigger,Mates
+round,NUTWORTH,nutworth/game_031.wav,Same time next week? I’ve got more balls to donate.,Live,"Mates, Corporate, Family"
+round,NUTWORTH,nutworth/game_099.wav,Clubs away. Time for a snack.,Live,"Mates, Corporate, Family"
+round,NUTWORTH,nutworth/game_100.wav,See you at the first tee tomorrow!,Live,"Mates, Corporate, Family"
+round,NUTWORTH,nutworth/game_116.wav,That’s a wrap. Who packed the acorns?,Live,Family
+round,NUTWORTH,nutworth/game_117.wav,Meeting adjourned. Same time next week?,Live,Corporate
+round,NUTWORTH,nutworth/new_034.wav,Same time next week? I'll bring my A-game and you bring your wallet.,New line • existing trigger,Mates
+round,PIP,pip/game_031.wav,Same time next week? I’ve got more balls to donate.,Live,"Mates, Corporate, Family"
+round,PIP,pip/game_099.wav,Clubs away. Time for a snack.,Live,"Mates, Corporate, Family"
+round,PIP,pip/game_100.wav,See you at the first tee tomorrow!,Live,"Mates, Corporate, Family"
+round,PIP,pip/game_116.wav,That’s a wrap. Who packed the acorns?,Live,Family
+round,PIP,pip/game_117.wav,Meeting adjourned. Same time next week?,Live,Corporate
+round,PIP,pip/new_034.wav,Same time next week? I'll bring my A-game and you bring your wallet.,New line • existing trigger,Mates
+round,RUSTY,rusty/game_031.wav,Same time next week? I’ve got more balls to donate.,Live,"Mates, Corporate, Family"
+round,RUSTY,rusty/game_099.wav,Clubs away. Time for a snack.,Live,"Mates, Corporate, Family"
+round,RUSTY,rusty/game_100.wav,See you at the first tee tomorrow!,Live,"Mates, Corporate, Family"
+round,RUSTY,rusty/game_116.wav,That’s a wrap. Who packed the acorns?,Live,Family
+round,RUSTY,rusty/game_117.wav,Meeting adjourned. Same time next week?,Live,Corporate
+round,RUSTY,rusty/new_034.wav,Same time next week? I'll bring my A-game and you bring your wallet.,New line • existing trigger,Mates
+round,TANK,tank/game_031.wav,Same time next week? I’ve got more balls to donate.,Live,"Mates, Corporate, Family"
+round,TANK,tank/game_099.wav,Clubs away. Time for a snack.,Live,"Mates, Corporate, Family"
+round,TANK,tank/game_100.wav,See you at the first tee tomorrow!,Live,"Mates, Corporate, Family"
+round,TANK,tank/game_116.wav,That’s a wrap. Who packed the acorns?,Live,Family
+round,TANK,tank/game_117.wav,Meeting adjourned. Same time next week?,Live,Corporate
+round,TANK,tank/new_034.wav,Same time next week? I'll bring my A-game and you bring your wallet.,New line • existing trigger,Mates
+round,WILLOW,willow/game_031.wav,Same time next week? I’ve got more balls to donate.,Live,"Mates, Corporate, Family"
+round,WILLOW,willow/game_099.wav,Clubs away. Time for a snack.,Live,"Mates, Corporate, Family"
+round,WILLOW,willow/game_100.wav,See you at the first tee tomorrow!,Live,"Mates, Corporate, Family"
+round,WILLOW,willow/game_116.wav,That’s a wrap. Who packed the acorns?,Live,Family
+round,WILLOW,willow/game_117.wav,Meeting adjourned. Same time next week?,Live,Corporate
+round,WILLOW,willow/new_034.wav,Same time next week? I'll bring my A-game and you bring your wallet.,New line • existing trigger,Mates
+roundAsked,ACE,ace/new_133.wav,I'm having a memorable one. That's different.,New trigger,Mates
+roundAsked,NUTWORTH,nutworth/new_133.wav,I'm having a memorable one. That's different.,New trigger,Mates
+roundAsked,PIP,pip/new_133.wav,I'm having a memorable one. That's different.,New trigger,Mates
+roundAsked,RUSTY,rusty/new_133.wav,I'm having a memorable one. That's different.,New trigger,Mates
+roundAsked,TANK,tank/new_133.wav,I'm having a memorable one. That's different.,New trigger,Mates
+roundAsked,WILLOW,willow/new_133.wav,I'm having a memorable one. That's different.,New trigger,Mates
+sand,ACE,ace/game_036.wav,At least I’m getting my beach time in today.,Live,"Mates, Corporate, Family"
+sand,ACE,ace/game_058.wav,I should’ve packed a bucket and spade.,Live,"Mates, Corporate, Family"
+sand,ACE,ace/game_059.wav,Anyone bring a beach towel?,Live,"Mates, Corporate, Family"
+sand,ACE,ace/new_080.wav,That's not a sand trap—that's a beach holiday I didn't book.,New line • existing trigger,Mates
+sand,NUTWORTH,nutworth/game_036.wav,At least I’m getting my beach time in today.,Live,"Mates, Corporate, Family"
+sand,NUTWORTH,nutworth/game_058.wav,I should’ve packed a bucket and spade.,Live,"Mates, Corporate, Family"
+sand,NUTWORTH,nutworth/game_059.wav,Anyone bring a beach towel?,Live,"Mates, Corporate, Family"
+sand,NUTWORTH,nutworth/new_080.wav,That's not a sand trap—that's a beach holiday I didn't book.,New line • existing trigger,Mates
+sand,PIP,pip/game_036.wav,At least I’m getting my beach time in today.,Live,"Mates, Corporate, Family"
+sand,PIP,pip/game_058.wav,I should’ve packed a bucket and spade.,Live,"Mates, Corporate, Family"
+sand,PIP,pip/game_059.wav,Anyone bring a beach towel?,Live,"Mates, Corporate, Family"
+sand,PIP,pip/new_080.wav,That's not a sand trap—that's a beach holiday I didn't book.,New line • existing trigger,Mates
+sand,RUSTY,rusty/game_036.wav,At least I’m getting my beach time in today.,Live,"Mates, Corporate, Family"
+sand,RUSTY,rusty/game_058.wav,I should’ve packed a bucket and spade.,Live,"Mates, Corporate, Family"
+sand,RUSTY,rusty/game_059.wav,Anyone bring a beach towel?,Live,"Mates, Corporate, Family"
+sand,RUSTY,rusty/new_080.wav,That's not a sand trap—that's a beach holiday I didn't book.,New line • existing trigger,Mates
+sand,TANK,tank/game_036.wav,At least I’m getting my beach time in today.,Live,"Mates, Corporate, Family"
+sand,TANK,tank/game_058.wav,I should’ve packed a bucket and spade.,Live,"Mates, Corporate, Family"
+sand,TANK,tank/game_059.wav,Anyone bring a beach towel?,Live,"Mates, Corporate, Family"
+sand,TANK,tank/new_080.wav,That's not a sand trap—that's a beach holiday I didn't book.,New line • existing trigger,Mates
+sand,WILLOW,willow/game_036.wav,At least I’m getting my beach time in today.,Live,"Mates, Corporate, Family"
+sand,WILLOW,willow/game_058.wav,I should’ve packed a bucket and spade.,Live,"Mates, Corporate, Family"
+sand,WILLOW,willow/game_059.wav,Anyone bring a beach towel?,Live,"Mates, Corporate, Family"
+sand,WILLOW,willow/new_080.wav,That's not a sand trap—that's a beach holiday I didn't book.,New line • existing trigger,Mates
+sandClubAsked,ACE,ace/new_090.wav,The one that came with the most optimism.,New trigger,Mates
+sandClubAsked,NUTWORTH,nutworth/new_090.wav,The one that came with the most optimism.,New trigger,Mates
+sandClubAsked,PIP,pip/new_090.wav,The one that came with the most optimism.,New trigger,Mates
+sandClubAsked,RUSTY,rusty/new_090.wav,The one that came with the most optimism.,New trigger,Mates
+sandClubAsked,TANK,tank/new_090.wav,The one that came with the most optimism.,New trigger,Mates
+sandClubAsked,WILLOW,willow/new_090.wav,The one that came with the most optimism.,New trigger,Mates
+sandCompliment,ACE,ace/new_094.wav,"Don't—I've had plenty of practice. Too much, honestly.",New trigger,Mates
+sandCompliment,ACE,ace/new_104.wav,"That's not a compliment, mate. That's a diagnosis.",New trigger,Mates
+sandCompliment,NUTWORTH,nutworth/new_094.wav,"Don't—I've had plenty of practice. Too much, honestly.",New trigger,Mates
+sandCompliment,NUTWORTH,nutworth/new_104.wav,"That's not a compliment, mate. That's a diagnosis.",New trigger,Mates
+sandCompliment,PIP,pip/new_094.wav,"Don't—I've had plenty of practice. Too much, honestly.",New trigger,Mates
+sandCompliment,PIP,pip/new_104.wav,"That's not a compliment, mate. That's a diagnosis.",New trigger,Mates
+sandCompliment,RUSTY,rusty/new_094.wav,"Don't—I've had plenty of practice. Too much, honestly.",New trigger,Mates
+sandCompliment,RUSTY,rusty/new_104.wav,"That's not a compliment, mate. That's a diagnosis.",New trigger,Mates
+sandCompliment,TANK,tank/new_094.wav,"Don't—I've had plenty of practice. Too much, honestly.",New trigger,Mates
+sandCompliment,TANK,tank/new_104.wav,"That's not a compliment, mate. That's a diagnosis.",New trigger,Mates
+sandCompliment,WILLOW,willow/new_094.wav,"Don't—I've had plenty of practice. Too much, honestly.",New trigger,Mates
+sandCompliment,WILLOW,willow/new_104.wav,"That's not a compliment, mate. That's a diagnosis.",New trigger,Mates
+sandFirstEscape,ACE,ace/new_083.wav,Out in one—someone write that down before I ruin it.,New trigger,Mates
+sandFirstEscape,NUTWORTH,nutworth/new_083.wav,Out in one—someone write that down before I ruin it.,New trigger,Mates
+sandFirstEscape,PIP,pip/new_083.wav,Out in one—someone write that down before I ruin it.,New trigger,Mates
+sandFirstEscape,RUSTY,rusty/new_083.wav,Out in one—someone write that down before I ruin it.,New trigger,Mates
+sandFirstEscape,TANK,tank/new_083.wav,Out in one—someone write that down before I ruin it.,New trigger,Mates
+sandFirstEscape,WILLOW,willow/new_083.wav,Out in one—someone write that down before I ruin it.,New trigger,Mates
+sandLateEscape,ACE,ace/new_084.wav,"I wasn't stuck, I was doing sand art.",New trigger,Mates
+sandLateEscape,NUTWORTH,nutworth/new_084.wav,"I wasn't stuck, I was doing sand art.",New trigger,Mates
+sandLateEscape,PIP,pip/new_084.wav,"I wasn't stuck, I was doing sand art.",New trigger,Mates
+sandLateEscape,RUSTY,rusty/new_084.wav,"I wasn't stuck, I was doing sand art.",New trigger,Mates
+sandLateEscape,TANK,tank/new_084.wav,"I wasn't stuck, I was doing sand art.",New trigger,Mates
+sandLateEscape,WILLOW,willow/new_084.wav,"I wasn't stuck, I was doing sand art.",New trigger,Mates
+sandOvershoot,ACE,ace/new_103.wav,I was aiming for the next tee. Efficient golf.,New trigger,Mates
+sandOvershoot,NUTWORTH,nutworth/new_103.wav,I was aiming for the next tee. Efficient golf.,New trigger,Mates
+sandOvershoot,PIP,pip/new_103.wav,I was aiming for the next tee. Efficient golf.,New trigger,Mates
+sandOvershoot,RUSTY,rusty/new_103.wav,I was aiming for the next tee. Efficient golf.,New trigger,Mates
+sandOvershoot,TANK,tank/new_103.wav,I was aiming for the next tee. Efficient golf.,New trigger,Mates
+sandOvershoot,WILLOW,willow/new_103.wav,I was aiming for the next tee. Efficient golf.,New trigger,Mates
+sandThirdEscape,ACE,ace/new_098.wav,I'd like to thank the sand for its patience.,New trigger,Mates
+sandThirdEscape,NUTWORTH,nutworth/new_098.wav,I'd like to thank the sand for its patience.,New trigger,Mates
+sandThirdEscape,PIP,pip/new_098.wav,I'd like to thank the sand for its patience.,New trigger,Mates
+sandThirdEscape,RUSTY,rusty/new_098.wav,I'd like to thank the sand for its patience.,New trigger,Mates
+sandThirdEscape,TANK,tank/new_098.wav,I'd like to thank the sand for its patience.,New trigger,Mates
+sandThirdEscape,WILLOW,willow/new_098.wav,I'd like to thank the sand for its patience.,New trigger,Mates
+save,ACE,ace/game_012.wav,Saved it like a true professional.,Live,"Mates, Corporate, Family"
+save,ACE,ace/game_079.wav,Back in business!,Live,"Mates, Corporate, Family"
+save,ACE,ace/game_080.wav,Just like we drew it up.,Live,"Mates, Corporate, Family"
+save,NUTWORTH,nutworth/game_012.wav,Saved it like a true professional.,Live,"Mates, Corporate, Family"
+save,NUTWORTH,nutworth/game_079.wav,Back in business!,Live,"Mates, Corporate, Family"
+save,NUTWORTH,nutworth/game_080.wav,Just like we drew it up.,Live,"Mates, Corporate, Family"
+save,PIP,pip/game_012.wav,Saved it like a true professional.,Live,"Mates, Corporate, Family"
+save,PIP,pip/game_079.wav,Back in business!,Live,"Mates, Corporate, Family"
+save,PIP,pip/game_080.wav,Just like we drew it up.,Live,"Mates, Corporate, Family"
+save,RUSTY,rusty/game_012.wav,Saved it like a true professional.,Live,"Mates, Corporate, Family"
+save,RUSTY,rusty/game_079.wav,Back in business!,Live,"Mates, Corporate, Family"
+save,RUSTY,rusty/game_080.wav,Just like we drew it up.,Live,"Mates, Corporate, Family"
+save,TANK,tank/game_012.wav,Saved it like a true professional.,Live,"Mates, Corporate, Family"
+save,TANK,tank/game_079.wav,Back in business!,Live,"Mates, Corporate, Family"
+save,TANK,tank/game_080.wav,Just like we drew it up.,Live,"Mates, Corporate, Family"
+save,WILLOW,willow/game_012.wav,Saved it like a true professional.,Live,"Mates, Corporate, Family"
+save,WILLOW,willow/game_079.wav,Back in business!,Live,"Mates, Corporate, Family"
+save,WILLOW,willow/game_080.wav,Just like we drew it up.,Live,"Mates, Corporate, Family"
+scoreAsked,ACE,ace/new_129.wav,Depends. Are we counting the banter or just the golf?,New trigger,Mates
+scoreAsked,NUTWORTH,nutworth/new_129.wav,Depends. Are we counting the banter or just the golf?,New trigger,Mates
+scoreAsked,PIP,pip/new_129.wav,Depends. Are we counting the banter or just the golf?,New trigger,Mates
+scoreAsked,RUSTY,rusty/new_129.wav,Depends. Are we counting the banter or just the golf?,New trigger,Mates
+scoreAsked,TANK,tank/new_129.wav,Depends. Are we counting the banter or just the golf?,New trigger,Mates
+scoreAsked,WILLOW,willow/new_129.wav,Depends. Are we counting the banter or just the golf?,New trigger,Mates
+setStakes,ACE,ace/game_043.wav,Let’s play for something small — like your pride or a round of beers.,Guide only,Mates
+setStakes,ACE,ace/new_035.wav,"Let's keep it small—a slab or your dignity, dealer's choice.",New trigger,Mates
+setStakes,NUTWORTH,nutworth/game_043.wav,Let’s play for something small — like your pride or a round of beers.,Guide only,Mates
+setStakes,NUTWORTH,nutworth/new_035.wav,"Let's keep it small—a slab or your dignity, dealer's choice.",New trigger,Mates
+setStakes,PIP,pip/game_043.wav,Let’s play for something small — like your pride or a round of beers.,Guide only,Mates
+setStakes,PIP,pip/new_035.wav,"Let's keep it small—a slab or your dignity, dealer's choice.",New trigger,Mates
+setStakes,RUSTY,rusty/game_043.wav,Let’s play for something small — like your pride or a round of beers.,Guide only,Mates
+setStakes,RUSTY,rusty/new_035.wav,"Let's keep it small—a slab or your dignity, dealer's choice.",New trigger,Mates
+setStakes,TANK,tank/game_043.wav,Let’s play for something small — like your pride or a round of beers.,Guide only,Mates
+setStakes,TANK,tank/new_035.wav,"Let's keep it small—a slab or your dignity, dealer's choice.",New trigger,Mates
+setStakes,WILLOW,willow/game_043.wav,Let’s play for something small — like your pride or a round of beers.,Guide only,Mates
+setStakes,WILLOW,willow/new_035.wav,"Let's keep it small—a slab or your dignity, dealer's choice.",New trigger,Mates
+shank,ACE,ace/new_029.wav,That's called a 'strategic redirect.',New trigger,Mates
+shank,ACE,ace/new_069.wav,That's not a shank—it's a strategic redirect.,New trigger,Mates
+shank,NUTWORTH,nutworth/new_029.wav,That's called a 'strategic redirect.',New trigger,Mates
+shank,NUTWORTH,nutworth/new_069.wav,That's not a shank—it's a strategic redirect.,New trigger,Mates
+shank,PIP,pip/new_029.wav,That's called a 'strategic redirect.',New trigger,Mates
+shank,PIP,pip/new_069.wav,That's not a shank—it's a strategic redirect.,New trigger,Mates
+shank,RUSTY,rusty/new_029.wav,That's called a 'strategic redirect.',New trigger,Mates
+shank,RUSTY,rusty/new_069.wav,That's not a shank—it's a strategic redirect.,New trigger,Mates
+shank,TANK,tank/new_029.wav,That's called a 'strategic redirect.',New trigger,Mates
+shank,TANK,tank/new_069.wav,That's not a shank—it's a strategic redirect.,New trigger,Mates
+shank,WILLOW,willow/new_029.wav,That's called a 'strategic redirect.',New trigger,Mates
+shank,WILLOW,willow/new_069.wav,That's not a shank—it's a strategic redirect.,New trigger,Mates
+short,ACE,ace/game_006.wav,You’re still away.,Live,Mates
+short,ACE,ace/game_016.wav,Does your husband play?,Live,Mates
+short,ACE,ace/game_039.wav,Did you hit it with your purse?,Live,Mates
+short,ACE,ace/game_062.wav,Ran out of petrol.,Live,"Mates, Corporate, Family"
+short,ACE,ace/game_063.wav,Just needed one more revolution.,Live,"Mates, Corporate, Family"
+short,ACE,ace/game_064.wav,Someone left the handbrake on.,Live,"Mates, Corporate, Family"
+short,ACE,ace/game_112.wav,One acorn short of a picnic.,Live,Family
+short,ACE,ace/game_113.wav,Let’s pencil in a follow-up.,Live,Corporate
+short,NUTWORTH,nutworth/game_006.wav,You’re still away.,Live,Mates
+short,NUTWORTH,nutworth/game_016.wav,Does your husband play?,Live,Mates
+short,NUTWORTH,nutworth/game_039.wav,Did you hit it with your purse?,Live,Mates
+short,NUTWORTH,nutworth/game_062.wav,Ran out of petrol.,Live,"Mates, Corporate, Family"
+short,NUTWORTH,nutworth/game_063.wav,Just needed one more revolution.,Live,"Mates, Corporate, Family"
+short,NUTWORTH,nutworth/game_064.wav,Someone left the handbrake on.,Live,"Mates, Corporate, Family"
+short,NUTWORTH,nutworth/game_112.wav,One acorn short of a picnic.,Live,Family
+short,NUTWORTH,nutworth/game_113.wav,Let’s pencil in a follow-up.,Live,Corporate
+short,PIP,pip/game_006.wav,You’re still away.,Live,Mates
+short,PIP,pip/game_016.wav,Does your husband play?,Live,Mates
+short,PIP,pip/game_039.wav,Did you hit it with your purse?,Live,Mates
+short,PIP,pip/game_062.wav,Ran out of petrol.,Live,"Mates, Corporate, Family"
+short,PIP,pip/game_063.wav,Just needed one more revolution.,Live,"Mates, Corporate, Family"
+short,PIP,pip/game_064.wav,Someone left the handbrake on.,Live,"Mates, Corporate, Family"
+short,PIP,pip/game_112.wav,One acorn short of a picnic.,Live,Family
+short,PIP,pip/game_113.wav,Let’s pencil in a follow-up.,Live,Corporate
+short,RUSTY,rusty/game_006.wav,You’re still away.,Live,Mates
+short,RUSTY,rusty/game_016.wav,Does your husband play?,Live,Mates
+short,RUSTY,rusty/game_039.wav,Did you hit it with your purse?,Live,Mates
+short,RUSTY,rusty/game_062.wav,Ran out of petrol.,Live,"Mates, Corporate, Family"
+short,RUSTY,rusty/game_063.wav,Just needed one more revolution.,Live,"Mates, Corporate, Family"
+short,RUSTY,rusty/game_064.wav,Someone left the handbrake on.,Live,"Mates, Corporate, Family"
+short,RUSTY,rusty/game_112.wav,One acorn short of a picnic.,Live,Family
+short,RUSTY,rusty/game_113.wav,Let’s pencil in a follow-up.,Live,Corporate
+short,TANK,tank/game_006.wav,You’re still away.,Live,Mates
+short,TANK,tank/game_016.wav,Does your husband play?,Live,Mates
+short,TANK,tank/game_039.wav,Did you hit it with your purse?,Live,Mates
+short,TANK,tank/game_062.wav,Ran out of petrol.,Live,"Mates, Corporate, Family"
+short,TANK,tank/game_063.wav,Just needed one more revolution.,Live,"Mates, Corporate, Family"
+short,TANK,tank/game_064.wav,Someone left the handbrake on.,Live,"Mates, Corporate, Family"
+short,TANK,tank/game_112.wav,One acorn short of a picnic.,Live,Family
+short,TANK,tank/game_113.wav,Let’s pencil in a follow-up.,Live,Corporate
+short,WILLOW,willow/game_006.wav,You’re still away.,Live,Mates
+short,WILLOW,willow/game_016.wav,Does your husband play?,Live,Mates
+short,WILLOW,willow/game_039.wav,Did you hit it with your purse?,Live,Mates
+short,WILLOW,willow/game_062.wav,Ran out of petrol.,Live,"Mates, Corporate, Family"
+short,WILLOW,willow/game_063.wav,Just needed one more revolution.,Live,"Mates, Corporate, Family"
+short,WILLOW,willow/game_064.wav,Someone left the handbrake on.,Live,"Mates, Corporate, Family"
+short,WILLOW,willow/game_112.wav,One acorn short of a picnic.,Live,Family
+short,WILLOW,willow/game_113.wav,Let’s pencil in a follow-up.,Live,Corporate
+sidewaysRecovery,ACE,ace/new_092.wav,I'm not going backwards. I'm taking the scenic route to the green.,New trigger,Mates
+sidewaysRecovery,NUTWORTH,nutworth/new_092.wav,I'm not going backwards. I'm taking the scenic route to the green.,New trigger,Mates
+sidewaysRecovery,PIP,pip/new_092.wav,I'm not going backwards. I'm taking the scenic route to the green.,New trigger,Mates
+sidewaysRecovery,RUSTY,rusty/new_092.wav,I'm not going backwards. I'm taking the scenic route to the green.,New trigger,Mates
+sidewaysRecovery,TANK,tank/new_092.wav,I'm not going backwards. I'm taking the scenic route to the green.,New trigger,Mates
+sidewaysRecovery,WILLOW,willow/new_092.wav,I'm not going backwards. I'm taking the scenic route to the green.,New trigger,Mates
+slice,ACE,ace/game_034.wav,Just taking the scenic route to the pin.,Live,"Mates, Corporate, Family"
+slice,ACE,ace/game_085.wav,There’s a fairway over there somewhere.,Live,"Mates, Corporate, Family"
+slice,ACE,ace/game_086.wav,That’s a very wide right turn.,Live,"Mates, Corporate, Family"
+slice,NUTWORTH,nutworth/game_034.wav,Just taking the scenic route to the pin.,Live,"Mates, Corporate, Family"
+slice,NUTWORTH,nutworth/game_085.wav,There’s a fairway over there somewhere.,Live,"Mates, Corporate, Family"
+slice,NUTWORTH,nutworth/game_086.wav,That’s a very wide right turn.,Live,"Mates, Corporate, Family"
+slice,PIP,pip/game_034.wav,Just taking the scenic route to the pin.,Live,"Mates, Corporate, Family"
+slice,PIP,pip/game_085.wav,There’s a fairway over there somewhere.,Live,"Mates, Corporate, Family"
+slice,PIP,pip/game_086.wav,That’s a very wide right turn.,Live,"Mates, Corporate, Family"
+slice,RUSTY,rusty/game_034.wav,Just taking the scenic route to the pin.,Live,"Mates, Corporate, Family"
+slice,RUSTY,rusty/game_085.wav,There’s a fairway over there somewhere.,Live,"Mates, Corporate, Family"
+slice,RUSTY,rusty/game_086.wav,That’s a very wide right turn.,Live,"Mates, Corporate, Family"
+slice,TANK,tank/game_034.wav,Just taking the scenic route to the pin.,Live,"Mates, Corporate, Family"
+slice,TANK,tank/game_085.wav,There’s a fairway over there somewhere.,Live,"Mates, Corporate, Family"
+slice,TANK,tank/game_086.wav,That’s a very wide right turn.,Live,"Mates, Corporate, Family"
+slice,WILLOW,willow/game_034.wav,Just taking the scenic route to the pin.,Live,"Mates, Corporate, Family"
+slice,WILLOW,willow/game_085.wav,There’s a fairway over there somewhere.,Live,"Mates, Corporate, Family"
+slice,WILLOW,willow/game_086.wav,That’s a very wide right turn.,Live,"Mates, Corporate, Family"
+slow,ACE,ace/game_025.wav,"Any day now, mate — the greens are growing.",Live,"Mates, Family"
+slow,ACE,ace/game_027.wav,"Take one more practice swing, I don’t think the grass heard you.",Live,Mates
+slow,ACE,ace/game_119.wav,I could grow an oak tree in this time.,Live,Family
+slow,ACE,ace/game_120.wav,Shall we set up a meeting to discuss the swing?,Live,Corporate
+slow,NUTWORTH,nutworth/game_025.wav,"Any day now, mate — the greens are growing.",Live,"Mates, Family"
+slow,NUTWORTH,nutworth/game_027.wav,"Take one more practice swing, I don’t think the grass heard you.",Live,Mates
+slow,NUTWORTH,nutworth/game_119.wav,I could grow an oak tree in this time.,Live,Family
+slow,NUTWORTH,nutworth/game_120.wav,Shall we set up a meeting to discuss the swing?,Live,Corporate
+slow,PIP,pip/game_025.wav,"Any day now, mate — the greens are growing.",Live,"Mates, Family"
+slow,PIP,pip/game_027.wav,"Take one more practice swing, I don’t think the grass heard you.",Live,Mates
+slow,PIP,pip/game_119.wav,I could grow an oak tree in this time.,Live,Family
+slow,PIP,pip/game_120.wav,Shall we set up a meeting to discuss the swing?,Live,Corporate
+slow,RUSTY,rusty/game_025.wav,"Any day now, mate — the greens are growing.",Live,"Mates, Family"
+slow,RUSTY,rusty/game_027.wav,"Take one more practice swing, I don’t think the grass heard you.",Live,Mates
+slow,RUSTY,rusty/game_119.wav,I could grow an oak tree in this time.,Live,Family
+slow,RUSTY,rusty/game_120.wav,Shall we set up a meeting to discuss the swing?,Live,Corporate
+slow,TANK,tank/game_025.wav,"Any day now, mate — the greens are growing.",Live,"Mates, Family"
+slow,TANK,tank/game_027.wav,"Take one more practice swing, I don’t think the grass heard you.",Live,Mates
+slow,TANK,tank/game_119.wav,I could grow an oak tree in this time.,Live,Family
+slow,TANK,tank/game_120.wav,Shall we set up a meeting to discuss the swing?,Live,Corporate
+slow,WILLOW,willow/game_025.wav,"Any day now, mate — the greens are growing.",Live,"Mates, Family"
+slow,WILLOW,willow/game_027.wav,"Take one more practice swing, I don’t think the grass heard you.",Live,Mates
+slow,WILLOW,willow/game_119.wav,I could grow an oak tree in this time.,Live,Family
+slow,WILLOW,willow/game_120.wav,Shall we set up a meeting to discuss the swing?,Live,Corporate
+slowGroup,ACE,ace/game_026.wav,I think they’re reading the green in Braille.,Guide only,Mates
+slowGroup,NUTWORTH,nutworth/game_026.wav,I think they’re reading the green in Braille.,Guide only,Mates
+slowGroup,PIP,pip/game_026.wav,I think they’re reading the green in Braille.,Guide only,Mates
+slowGroup,RUSTY,rusty/game_026.wav,I think they’re reading the green in Braille.,Guide only,Mates
+slowGroup,TANK,tank/game_026.wav,I think they’re reading the green in Braille.,Guide only,Mates
+slowGroup,WILLOW,willow/game_026.wav,I think they’re reading the green in Braille.,Guide only,Mates
+slowOpponentPutt,ACE,ace/new_112.wav,Take your time. We've got all day. Literally. The sun's still up.,New trigger,Mates
+slowOpponentPutt,NUTWORTH,nutworth/new_112.wav,Take your time. We've got all day. Literally. The sun's still up.,New trigger,Mates
+slowOpponentPutt,PIP,pip/new_112.wav,Take your time. We've got all day. Literally. The sun's still up.,New trigger,Mates
+slowOpponentPutt,RUSTY,rusty/new_112.wav,Take your time. We've got all day. Literally. The sun's still up.,New trigger,Mates
+slowOpponentPutt,TANK,tank/new_112.wav,Take your time. We've got all day. Literally. The sun's still up.,New trigger,Mates
+slowOpponentPutt,WILLOW,willow/new_112.wav,Take your time. We've got all day. Literally. The sun's still up.,New trigger,Mates
+swingAdvice,ACE,ace/new_121.wav,My advice? Lower your expectations. Works for me.,New trigger,Mates
+swingAdvice,NUTWORTH,nutworth/new_121.wav,My advice? Lower your expectations. Works for me.,New trigger,Mates
+swingAdvice,PIP,pip/new_121.wav,My advice? Lower your expectations. Works for me.,New trigger,Mates
+swingAdvice,RUSTY,rusty/new_121.wav,My advice? Lower your expectations. Works for me.,New trigger,Mates
+swingAdvice,TANK,tank/new_121.wav,My advice? Lower your expectations. Works for me.,New trigger,Mates
+swingAdvice,WILLOW,willow/new_121.wav,My advice? Lower your expectations. Works for me.,New trigger,Mates
+swingSpeed,ACE,ace/new_077.wav,Flat out like a lizard drinking—and that's just my swing speed.,New trigger,Mates
+swingSpeed,NUTWORTH,nutworth/new_077.wav,Flat out like a lizard drinking—and that's just my swing speed.,New trigger,Mates
+swingSpeed,PIP,pip/new_077.wav,Flat out like a lizard drinking—and that's just my swing speed.,New trigger,Mates
+swingSpeed,RUSTY,rusty/new_077.wav,Flat out like a lizard drinking—and that's just my swing speed.,New trigger,Mates
+swingSpeed,TANK,tank/new_077.wav,Flat out like a lizard drinking—and that's just my swing speed.,New trigger,Mates
+swingSpeed,WILLOW,willow/new_077.wav,Flat out like a lizard drinking—and that's just my swing speed.,New trigger,Mates
+takeMulligan,ACE,ace/new_020.wav,I'm invoking the 'first one didn't count' clause. It's in the bylaws.,New trigger,Mates
+takeMulligan,NUTWORTH,nutworth/new_020.wav,I'm invoking the 'first one didn't count' clause. It's in the bylaws.,New trigger,Mates
+takeMulligan,PIP,pip/new_020.wav,I'm invoking the 'first one didn't count' clause. It's in the bylaws.,New trigger,Mates
+takeMulligan,RUSTY,rusty/new_020.wav,I'm invoking the 'first one didn't count' clause. It's in the bylaws.,New trigger,Mates
+takeMulligan,TANK,tank/new_020.wav,I'm invoking the 'first one didn't count' clause. It's in the bylaws.,New trigger,Mates
+takeMulligan,WILLOW,willow/new_020.wav,I'm invoking the 'first one didn't count' clause. It's in the bylaws.,New trigger,Mates
+teeThoughts,ACE,ace/new_111.wav,Usually nothing. Occasionally lunch.,New trigger,Mates
+teeThoughts,NUTWORTH,nutworth/new_111.wav,Usually nothing. Occasionally lunch.,New trigger,Mates
+teeThoughts,PIP,pip/new_111.wav,Usually nothing. Occasionally lunch.,New trigger,Mates
+teeThoughts,RUSTY,rusty/new_111.wav,Usually nothing. Occasionally lunch.,New trigger,Mates
+teeThoughts,TANK,tank/new_111.wav,Usually nothing. Occasionally lunch.,New trigger,Mates
+teeThoughts,WILLOW,willow/new_111.wav,Usually nothing. Occasionally lunch.,New trigger,Mates
+threePutt,ACE,ace/new_030.wav,I was just checking if the hole was still there. Twice.,New trigger,Mates
+threePutt,ACE,ace/new_070.wav,I was just checking the hole was still there. Twice.,New trigger,Mates
+threePutt,NUTWORTH,nutworth/new_030.wav,I was just checking if the hole was still there. Twice.,New trigger,Mates
+threePutt,NUTWORTH,nutworth/new_070.wav,I was just checking the hole was still there. Twice.,New trigger,Mates
+threePutt,PIP,pip/new_030.wav,I was just checking if the hole was still there. Twice.,New trigger,Mates
+threePutt,PIP,pip/new_070.wav,I was just checking the hole was still there. Twice.,New trigger,Mates
+threePutt,RUSTY,rusty/new_030.wav,I was just checking if the hole was still there. Twice.,New trigger,Mates
+threePutt,RUSTY,rusty/new_070.wav,I was just checking the hole was still there. Twice.,New trigger,Mates
+threePutt,TANK,tank/new_030.wav,I was just checking if the hole was still there. Twice.,New trigger,Mates
+threePutt,TANK,tank/new_070.wav,I was just checking the hole was still there. Twice.,New trigger,Mates
+threePutt,WILLOW,willow/new_030.wav,I was just checking if the hole was still there. Twice.,New trigger,Mates
+threePutt,WILLOW,willow/new_070.wav,I was just checking the hole was still there. Twice.,New trigger,Mates
+tough,ACE,ace/game_110.wav,Let’s turn the page on that one.,Live,"Mates, Corporate, Family"
+tough,ACE,ace/game_111.wav,We got there in the end.,Live,"Mates, Corporate, Family"
+tough,NUTWORTH,nutworth/game_110.wav,Let’s turn the page on that one.,Live,"Mates, Corporate, Family"
+tough,NUTWORTH,nutworth/game_111.wav,We got there in the end.,Live,"Mates, Corporate, Family"
+tough,PIP,pip/game_110.wav,Let’s turn the page on that one.,Live,"Mates, Corporate, Family"
+tough,PIP,pip/game_111.wav,We got there in the end.,Live,"Mates, Corporate, Family"
+tough,RUSTY,rusty/game_110.wav,Let’s turn the page on that one.,Live,"Mates, Corporate, Family"
+tough,RUSTY,rusty/game_111.wav,We got there in the end.,Live,"Mates, Corporate, Family"
+tough,TANK,tank/game_110.wav,Let’s turn the page on that one.,Live,"Mates, Corporate, Family"
+tough,TANK,tank/game_111.wav,We got there in the end.,Live,"Mates, Corporate, Family"
+tough,WILLOW,willow/game_110.wav,Let’s turn the page on that one.,Live,"Mates, Corporate, Family"
+tough,WILLOW,willow/game_111.wav,We got there in the end.,Live,"Mates, Corporate, Family"
+trapped,ACE,ace/game_005.wav,You building a castle in there or playing golf?,Live,Mates
+trapped,ACE,ace/game_036.wav,At least I’m getting my beach time in today.,Live,"Mates, Corporate, Family"
+trapped,ACE,ace/game_060.wav,Found the sand again. Very consistent.,Live,"Mates, Corporate, Family"
+trapped,ACE,ace/game_061.wav,I think I live here now.,Live,"Mates, Corporate, Family"
+trapped,ACE,ace/new_085.wav,Just checking the sand quality. Very gritty. Would not recommend.,New line • existing trigger,Mates
+trapped,NUTWORTH,nutworth/game_005.wav,You building a castle in there or playing golf?,Live,Mates
+trapped,NUTWORTH,nutworth/game_036.wav,At least I’m getting my beach time in today.,Live,"Mates, Corporate, Family"
+trapped,NUTWORTH,nutworth/game_060.wav,Found the sand again. Very consistent.,Live,"Mates, Corporate, Family"
+trapped,NUTWORTH,nutworth/game_061.wav,I think I live here now.,Live,"Mates, Corporate, Family"
+trapped,NUTWORTH,nutworth/new_085.wav,Just checking the sand quality. Very gritty. Would not recommend.,New line • existing trigger,Mates
+trapped,PIP,pip/game_005.wav,You building a castle in there or playing golf?,Live,Mates
+trapped,PIP,pip/game_036.wav,At least I’m getting my beach time in today.,Live,"Mates, Corporate, Family"
+trapped,PIP,pip/game_060.wav,Found the sand again. Very consistent.,Live,"Mates, Corporate, Family"
+trapped,PIP,pip/game_061.wav,I think I live here now.,Live,"Mates, Corporate, Family"
+trapped,PIP,pip/new_085.wav,Just checking the sand quality. Very gritty. Would not recommend.,New line • existing trigger,Mates
+trapped,RUSTY,rusty/game_005.wav,You building a castle in there or playing golf?,Live,Mates
+trapped,RUSTY,rusty/game_036.wav,At least I’m getting my beach time in today.,Live,"Mates, Corporate, Family"
+trapped,RUSTY,rusty/game_060.wav,Found the sand again. Very consistent.,Live,"Mates, Corporate, Family"
+trapped,RUSTY,rusty/game_061.wav,I think I live here now.,Live,"Mates, Corporate, Family"
+trapped,RUSTY,rusty/new_085.wav,Just checking the sand quality. Very gritty. Would not recommend.,New line • existing trigger,Mates
+trapped,TANK,tank/game_005.wav,You building a castle in there or playing golf?,Live,Mates
+trapped,TANK,tank/game_036.wav,At least I’m getting my beach time in today.,Live,"Mates, Corporate, Family"
+trapped,TANK,tank/game_060.wav,Found the sand again. Very consistent.,Live,"Mates, Corporate, Family"
+trapped,TANK,tank/game_061.wav,I think I live here now.,Live,"Mates, Corporate, Family"
+trapped,TANK,tank/new_085.wav,Just checking the sand quality. Very gritty. Would not recommend.,New line • existing trigger,Mates
+trapped,WILLOW,willow/game_005.wav,You building a castle in there or playing golf?,Live,Mates
+trapped,WILLOW,willow/game_036.wav,At least I’m getting my beach time in today.,Live,"Mates, Corporate, Family"
+trapped,WILLOW,willow/game_060.wav,Found the sand again. Very consistent.,Live,"Mates, Corporate, Family"
+trapped,WILLOW,willow/game_061.wav,I think I live here now.,Live,"Mates, Corporate, Family"
+trapped,WILLOW,willow/new_085.wav,Just checking the sand quality. Very gritty. Would not recommend.,New line • existing trigger,Mates
+tree,ACE,ace/game_015.wav,Just feeding the local koalas.,Live,"Mates, Family"
+tree,ACE,ace/game_069.wav,Found the family tree.,Live,"Mates, Corporate, Family"
+tree,ACE,ace/game_070.wav,Might leave that one for the cousins.,Live,"Mates, Corporate, Family"
+tree,ACE,ace/new_012.wav,I'm not lost—I'm exploring alternative routes.,New line • existing trigger,Mates
+tree,NUTWORTH,nutworth/game_015.wav,Just feeding the local koalas.,Live,"Mates, Family"
+tree,NUTWORTH,nutworth/game_069.wav,Found the family tree.,Live,"Mates, Corporate, Family"
+tree,NUTWORTH,nutworth/game_070.wav,Might leave that one for the cousins.,Live,"Mates, Corporate, Family"
+tree,NUTWORTH,nutworth/new_012.wav,I'm not lost—I'm exploring alternative routes.,New line • existing trigger,Mates
+tree,PIP,pip/game_015.wav,Just feeding the local koalas.,Live,"Mates, Family"
+tree,PIP,pip/game_069.wav,Found the family tree.,Live,"Mates, Corporate, Family"
+tree,PIP,pip/game_070.wav,Might leave that one for the cousins.,Live,"Mates, Corporate, Family"
+tree,PIP,pip/new_012.wav,I'm not lost—I'm exploring alternative routes.,New line • existing trigger,Mates
+tree,RUSTY,rusty/game_015.wav,Just feeding the local koalas.,Live,"Mates, Family"
+tree,RUSTY,rusty/game_069.wav,Found the family tree.,Live,"Mates, Corporate, Family"
+tree,RUSTY,rusty/game_070.wav,Might leave that one for the cousins.,Live,"Mates, Corporate, Family"
+tree,RUSTY,rusty/new_012.wav,I'm not lost—I'm exploring alternative routes.,New line • existing trigger,Mates
+tree,TANK,tank/game_015.wav,Just feeding the local koalas.,Live,"Mates, Family"
+tree,TANK,tank/game_069.wav,Found the family tree.,Live,"Mates, Corporate, Family"
+tree,TANK,tank/game_070.wav,Might leave that one for the cousins.,Live,"Mates, Corporate, Family"
+tree,TANK,tank/new_012.wav,I'm not lost—I'm exploring alternative routes.,New line • existing trigger,Mates
+tree,WILLOW,willow/game_015.wav,Just feeding the local koalas.,Live,"Mates, Family"
+tree,WILLOW,willow/game_069.wav,Found the family tree.,Live,"Mates, Corporate, Family"
+tree,WILLOW,willow/game_070.wav,Might leave that one for the cousins.,Live,"Mates, Corporate, Family"
+tree,WILLOW,willow/new_012.wav,I'm not lost—I'm exploring alternative routes.,New line • existing trigger,Mates
+warmupExcuse,ACE,ace/new_128.wav,"It's the eighth hole, mate. That's not a warm-up. That's a recovery mission.",New trigger,Mates
+warmupExcuse,NUTWORTH,nutworth/new_128.wav,"It's the eighth hole, mate. That's not a warm-up. That's a recovery mission.",New trigger,Mates
+warmupExcuse,PIP,pip/new_128.wav,"It's the eighth hole, mate. That's not a warm-up. That's a recovery mission.",New trigger,Mates
+warmupExcuse,RUSTY,rusty/new_128.wav,"It's the eighth hole, mate. That's not a warm-up. That's a recovery mission.",New trigger,Mates
+warmupExcuse,TANK,tank/new_128.wav,"It's the eighth hole, mate. That's not a warm-up. That's a recovery mission.",New trigger,Mates
+warmupExcuse,WILLOW,willow/new_128.wav,"It's the eighth hole, mate. That's not a warm-up. That's a recovery mission.",New trigger,Mates
+water,ACE,ace/game_004.wav,Looks like it took a crisp bounce off a fish.,Live,"Mates, Family"
+water,ACE,ace/game_023.wav,This one has a better personality anyway.,Live,"Mates, Corporate, Family"
+water,ACE,ace/game_055.wav,There goes my swimming lesson.,Live,"Mates, Corporate, Family"
+water,ACE,ace/game_056.wav,That pond owes me a sleeve of balls.,Live,"Mates, Corporate, Family"
+water,ACE,ace/game_057.wav,Good depth. Wrong sport.,Live,"Mates, Corporate, Family"
+water,ACE,ace/game_114.wav,I’ll file that under liquid assets.,Live,Corporate
+water,NUTWORTH,nutworth/game_004.wav,Looks like it took a crisp bounce off a fish.,Live,"Mates, Family"
+water,NUTWORTH,nutworth/game_023.wav,This one has a better personality anyway.,Live,"Mates, Corporate, Family"
+water,NUTWORTH,nutworth/game_055.wav,There goes my swimming lesson.,Live,"Mates, Corporate, Family"
+water,NUTWORTH,nutworth/game_056.wav,That pond owes me a sleeve of balls.,Live,"Mates, Corporate, Family"
+water,NUTWORTH,nutworth/game_057.wav,Good depth. Wrong sport.,Live,"Mates, Corporate, Family"
+water,NUTWORTH,nutworth/game_114.wav,I’ll file that under liquid assets.,Live,Corporate
+water,PIP,pip/game_004.wav,Looks like it took a crisp bounce off a fish.,Live,"Mates, Family"
+water,PIP,pip/game_023.wav,This one has a better personality anyway.,Live,"Mates, Corporate, Family"
+water,PIP,pip/game_055.wav,There goes my swimming lesson.,Live,"Mates, Corporate, Family"
+water,PIP,pip/game_056.wav,That pond owes me a sleeve of balls.,Live,"Mates, Corporate, Family"
+water,PIP,pip/game_057.wav,Good depth. Wrong sport.,Live,"Mates, Corporate, Family"
+water,PIP,pip/game_114.wav,I’ll file that under liquid assets.,Live,Corporate
+water,RUSTY,rusty/game_004.wav,Looks like it took a crisp bounce off a fish.,Live,"Mates, Family"
+water,RUSTY,rusty/game_023.wav,This one has a better personality anyway.,Live,"Mates, Corporate, Family"
+water,RUSTY,rusty/game_055.wav,There goes my swimming lesson.,Live,"Mates, Corporate, Family"
+water,RUSTY,rusty/game_056.wav,That pond owes me a sleeve of balls.,Live,"Mates, Corporate, Family"
+water,RUSTY,rusty/game_057.wav,Good depth. Wrong sport.,Live,"Mates, Corporate, Family"
+water,RUSTY,rusty/game_114.wav,I’ll file that under liquid assets.,Live,Corporate
+water,TANK,tank/game_004.wav,Looks like it took a crisp bounce off a fish.,Live,"Mates, Family"
+water,TANK,tank/game_023.wav,This one has a better personality anyway.,Live,"Mates, Corporate, Family"
+water,TANK,tank/game_055.wav,There goes my swimming lesson.,Live,"Mates, Corporate, Family"
+water,TANK,tank/game_056.wav,That pond owes me a sleeve of balls.,Live,"Mates, Corporate, Family"
+water,TANK,tank/game_057.wav,Good depth. Wrong sport.,Live,"Mates, Corporate, Family"
+water,TANK,tank/game_114.wav,I’ll file that under liquid assets.,Live,Corporate
+water,WILLOW,willow/game_004.wav,Looks like it took a crisp bounce off a fish.,Live,"Mates, Family"
+water,WILLOW,willow/game_023.wav,This one has a better personality anyway.,Live,"Mates, Corporate, Family"
+water,WILLOW,willow/game_055.wav,There goes my swimming lesson.,Live,"Mates, Corporate, Family"
+water,WILLOW,willow/game_056.wav,That pond owes me a sleeve of balls.,Live,"Mates, Corporate, Family"
+water,WILLOW,willow/game_057.wav,Good depth. Wrong sport.,Live,"Mates, Corporate, Family"
+water,WILLOW,willow/game_114.wav,I’ll file that under liquid assets.,Live,Corporate
+winLongestDrive,ACE,ace/new_013.wav,Write my name down. In pen. The kind that doesn't erase.,New trigger,Mates
+winLongestDrive,ACE,ace/new_050.wav,Write my name down. In pen. The kind that doesn't rub out.,New trigger,Mates
+winLongestDrive,NUTWORTH,nutworth/new_013.wav,Write my name down. In pen. The kind that doesn't erase.,New trigger,Mates
+winLongestDrive,NUTWORTH,nutworth/new_050.wav,Write my name down. In pen. The kind that doesn't rub out.,New trigger,Mates
+winLongestDrive,PIP,pip/new_013.wav,Write my name down. In pen. The kind that doesn't erase.,New trigger,Mates
+winLongestDrive,PIP,pip/new_050.wav,Write my name down. In pen. The kind that doesn't rub out.,New trigger,Mates
+winLongestDrive,RUSTY,rusty/new_013.wav,Write my name down. In pen. The kind that doesn't erase.,New trigger,Mates
+winLongestDrive,RUSTY,rusty/new_050.wav,Write my name down. In pen. The kind that doesn't rub out.,New trigger,Mates
+winLongestDrive,TANK,tank/new_013.wav,Write my name down. In pen. The kind that doesn't erase.,New trigger,Mates
+winLongestDrive,TANK,tank/new_050.wav,Write my name down. In pen. The kind that doesn't rub out.,New trigger,Mates
+winLongestDrive,WILLOW,willow/new_013.wav,Write my name down. In pen. The kind that doesn't erase.,New trigger,Mates
+winLongestDrive,WILLOW,willow/new_050.wav,Write my name down. In pen. The kind that doesn't rub out.,New trigger,Mates
+windComplaint,ACE,ace/new_117.wav,The wind's fine. It's your swing that's got a mind of its own.,New trigger,Mates
+windComplaint,NUTWORTH,nutworth/new_117.wav,The wind's fine. It's your swing that's got a mind of its own.,New trigger,Mates
+windComplaint,PIP,pip/new_117.wav,The wind's fine. It's your swing that's got a mind of its own.,New trigger,Mates
+windComplaint,RUSTY,rusty/new_117.wav,The wind's fine. It's your swing that's got a mind of its own.,New trigger,Mates
+windComplaint,TANK,tank/new_117.wav,The wind's fine. It's your swing that's got a mind of its own.,New trigger,Mates
+windComplaint,WILLOW,willow/new_117.wav,The wind's fine. It's your swing that's got a mind of its own.,New trigger,Mates
+wood,ACE,ace/game_035.wav,Pure course management.,Live,"Mates, Corporate, Family"
+wood,ACE,ace/game_071.wav,Nice pass. The tree sent it straight back.,Live,"Mates, Corporate, Family"
+wood,ACE,ace/game_072.wav,A little help from the locals.,Live,"Mates, Corporate, Family"
+wood,NUTWORTH,nutworth/game_035.wav,Pure course management.,Live,"Mates, Corporate, Family"
+wood,NUTWORTH,nutworth/game_071.wav,Nice pass. The tree sent it straight back.,Live,"Mates, Corporate, Family"
+wood,NUTWORTH,nutworth/game_072.wav,A little help from the locals.,Live,"Mates, Corporate, Family"
+wood,PIP,pip/game_035.wav,Pure course management.,Live,"Mates, Corporate, Family"
+wood,PIP,pip/game_071.wav,Nice pass. The tree sent it straight back.,Live,"Mates, Corporate, Family"
+wood,PIP,pip/game_072.wav,A little help from the locals.,Live,"Mates, Corporate, Family"
+wood,RUSTY,rusty/game_035.wav,Pure course management.,Live,"Mates, Corporate, Family"
+wood,RUSTY,rusty/game_071.wav,Nice pass. The tree sent it straight back.,Live,"Mates, Corporate, Family"
+wood,RUSTY,rusty/game_072.wav,A little help from the locals.,Live,"Mates, Corporate, Family"
+wood,TANK,tank/game_035.wav,Pure course management.,Live,"Mates, Corporate, Family"
+wood,TANK,tank/game_071.wav,Nice pass. The tree sent it straight back.,Live,"Mates, Corporate, Family"
+wood,TANK,tank/game_072.wav,A little help from the locals.,Live,"Mates, Corporate, Family"
+wood,WILLOW,willow/game_035.wav,Pure course management.,Live,"Mates, Corporate, Family"
+wood,WILLOW,willow/game_071.wav,Nice pass. The tree sent it straight back.,Live,"Mates, Corporate, Family"
+wood,WILLOW,willow/game_072.wav,A little help from the locals.,Live,"Mates, Corporate, Family"

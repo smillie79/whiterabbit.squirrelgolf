@@ -1,0 +1,38 @@
+﻿character,trigger,text,file,status,other_triggers,audience,cue,id,sources,voice_key,base_voice
+PIP,acceptBet,"I'll take your money, but I won't enjoy it. Actually, I will.",pip/new_040.wav,New trigger,,Mates,Accept bet,new_040,new_040,pip,female
+PIP,bad,"I’m not saying I’m bad, but the course ranger just asked me to leave.",pip/game_018.wav,Live,,"Mates, Family",Terrible swing,game_018,game_018,pip,female
+PIP,bunkerToBunker,I'll have what I ordered—just not where I ordered it.,pip/new_091.wav,New trigger,,Mates,Hitting over a bunker and landing in another,new_091,new_091,pip,female
+PIP,close,I could tap that in with my tail.,pip/game_081.wav,Live,,"Mates, Corporate, Family",close,game_081,game_081,pip,female
+PIP,collectBet,Hand it over slow—I want to feel the regret.,pip/new_005.wav,New trigger,,Mates,Settling up at the end,new_005,new_005,pip,female
+PIP,declineGimme,Don't. I want to miss it and earn the banter.,pip/new_132.wav,New trigger,,Mates,"A mate says ""I'll give you that one.""",new_132,new_132,pip,female
+PIP,first,That was just a practice swing with a ball.,pip/game_014.wav,Live,,"Mates, Family",First tee mulligan,game_014,game_014,pip,female
+PIP,first,Just warming up the turf for everyone behind us.,pip/game_032.wav,Live,,"Mates, Family",Nervous swing,game_032,game_032,pip,female
+PIP,firstTee,My handicap's 18. My confidence is scratch. My anxiety's off the charts.,pip/new_065.wav,New trigger,,Mates,First tee,new_065,new_065,pip,female
+PIP,foundOtherBall,"Good news, I found a brand new ball. Bad news, it’s not mine.",pip/game_022.wav,Guide only,,Mates,Finding someone else’s Pro V1,game_022,game_022,pip,female
+PIP,gimme,That’s inside the leather — if we’re using a broomstick.,pip/game_051.wav,Live,,Mates,Generous gimme,game_051,game_051 new_055,pip,female
+PIP,green,We’re on the dance floor.,pip/game_105.wav,Live,,"Mates, Corporate, Family",green,game_105,game_105,pip,female
+PIP,handicapAsked,"Golf, mostly.",pip/new_028.wav,New trigger,,Mates,Someone asks your handicap,new_028,new_028 new_068,pip,female
+PIP,high,Did that come down with ice on it?,pip/game_003.wav,Live,,Mates,Skyed shot,game_003,game_003,pip,female
+PIP,high,Tell the clouds I said hello.,pip/game_092.wav,Live,,"Mates, Corporate, Family",high,game_092,game_092,pip,female
+PIP,high,Wave to the birds for me!,pip/game_124.wav,Live,,"Mates, Family",High ball,game_124,game_124,pip,female
+PIP,intro,"Quick, quick! Last one there’s a pine cone!",pip/intro_pip.wav,Fixed intro,,"Mates, Corporate, Family",First confirmed selection or Test voice,intro_pip,intro_pip,pip,female
+PIP,long,Send me a postcard when you land.,pip/game_090.wav,Live,,"Mates, Corporate, Family",long,game_090,game_090,pip,female
+PIP,lucky,You beauty! Even a blind chook finds a grain now and then.,pip/new_078.wav,New line • existing trigger,,Mates,Lucky,new_078,new_078,pip,female
+PIP,opponentLucky,That's not skill. That's the course feeling sorry for you.,pip/new_127.wav,New trigger,,Mates,Someone celebrates a lucky bounce,new_127,new_127,pip,female
+PIP,opponentRecovery,See? There's a golfer in there somewhere. Lock the door before he escapes.,pip/new_130.wav,New trigger,,Mates,A mate hits a brilliant recovery,new_130,new_130,pip,female
+PIP,opponentShank,"That's going in the highlight reel. The blooper reel, but still a reel.",pip/new_108.wav,New trigger,,Mates,A mate shanks one into the scrub,new_108,new_108,pip,female
+PIP,opponentStruggling,Chin up. You're not playing badly—you're just exploring new ways to be terrible.,pip/new_123.wav,New trigger,,Mates,Someone's having a shocker,new_123,new_123,pip,female
+PIP,opponentWinsHole,Enjoy it. Frame it. Put it on the fridge. It won't happen again.,pip/new_116.wav,New trigger,,Mates,A mate finally wins a hole,new_116,new_116,pip,female
+PIP,past,That one’s got a train to catch.,pip/game_066.wav,Live,,"Mates, Corporate, Family",past,game_066,game_066,pip,female
+PIP,press,Double or nothing on the back nine? My game only wakes up after lunch.,pip/game_044.wav,Guide only,,Mates,Calling a press,game_044,game_044,pip,female
+PIP,press,Double or nothing on the back nine? I'm a slow starter and a fast liar.,pip/new_036.wav,New trigger,,Mates,Press,new_036,new_036,pip,female
+PIP,recoveryCompliment,"Yeah, shame about the shot before it. And the one before that.",pip/new_099.wav,New trigger,,Mates,"Someone says ""nice recovery.""",new_099,new_099,pip,female
+PIP,rough,That grass is taller than I am.,pip/game_074.wav,Live,,"Mates, Corporate, Family",rough,game_074,game_074,pip,female
+PIP,roughRound,First round’s on whoever had the most fun — which by stroke count was definitely me.,pip/game_042.wav,Live,,Mates,Ordering drinks,game_042,game_042,pip,female
+PIP,round,Clubs away. Time for a snack.,pip/game_099.wav,Live,,"Mates, Corporate, Family",round,game_099,game_099,pip,female
+PIP,round,That’s a wrap. Who packed the acorns?,pip/game_116.wav,Live,,Family,Round complete,game_116,game_116,pip,female
+PIP,sandFirstEscape,Out in one—someone write that down before I ruin it.,pip/new_083.wav,New trigger,,Mates,Escaping the sand first try,new_083,new_083,pip,female
+PIP,short,One acorn short of a picnic.,pip/game_112.wav,Live,,Family,Short putt,game_112,game_112,pip,female
+PIP,takeMulligan,I'm invoking the 'first one didn't count' clause. It's in the bylaws.,pip/new_020.wav,New trigger,,Mates,Taking a mulligan without asking,new_020,new_020 new_061,pip,female
+PIP,tree,Found the family tree.,pip/game_069.wav,Live,,"Mates, Corporate, Family",tree,game_069,game_069,pip,female
+PIP,water,There goes my swimming lesson.,pip/game_055.wav,Live,,"Mates, Corporate, Family",water,game_055,game_055,pip,female

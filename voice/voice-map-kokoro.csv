@@ -1,0 +1,9 @@
+character,voice_key,base_voice,delivery,kokoro_voice,speed,pitch_shift_percent,notes
+GENERIC_MALE,squirrel_male,male,Generic male squirrel announcer,bm_lewis,1.00,0,Audition reference only
+GENERIC_FEMALE,squirrel_female,female,Generic female squirrel announcer,bf_alice,1.00,0,Audition reference only
+RUSTY,rusty,male,Laid-back Australian bush humour. Let the last word land.,bm_george,0.95,0,Full suggested pack generated with this voice
+ACE,ace,male,"Confident, quick, competitive. A grin in the delivery.",am_liam,1.12,0,Full suggested pack generated with this voice
+NUTWORTH,nutworth,male,"Measured, precise, dry. Pause before the punchline.",bm_daniel,0.93,0,Full suggested pack generated with this voice
+TANK,tank,male,"Low, unhurried and blunt. Keep it warm.",am_onyx,0.90,0,Full suggested pack generated with this voice
+PIP,pip,female,"Bright and mischievous. Quick bursts, then a cheeky pause.",bf_lily,1.13,0,Full suggested pack generated with this voice
+WILLOW,willow,female,Warm and clear. Relaxed pace with a wry smile.,bf_emma,0.98,0,Full suggested pack generated with this voice

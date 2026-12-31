@@ -1,0 +1,52 @@
+﻿character,trigger,text,file,status,other_triggers,audience,cue,id,sources,voice_key,base_voice
+WILLOW,chunk,"A very short walk, then.",willow/game_088.wav,Live,,"Mates, Corporate, Family",chunk,game_088,game_088,willow,female
+WILLOW,chunk,That's what we call a gentle start—very gentle.,willow/new_051.wav,New line • existing trigger,,Mates,Chunk,new_051,new_051,willow,female
+WILLOW,close,Almost saved us a putt!,willow/game_118.wav,Live,,"Corporate, Family",Close approach,game_118,game_118,willow,female
+WILLOW,fairway,That’ll do nicely.,willow/game_103.wav,Live,,"Mates, Corporate, Family",fairway,game_103,game_103,willow,female
+WILLOW,firstTee,I'm not here to win. I'm here to make everyone else feel better about themselves.,willow/new_076.wav,New trigger,,Mates,First tee,new_076,new_076,willow,female
+WILLOW,gimme,"I’d love to give you that, mate, but I really want to see you earn it.",willow/game_052.wav,Live,,Mates,Denying a short putt,game_052,game_052,willow,female
+WILLOW,gimme,Nearly home.,willow/game_093.wav,Live,,"Mates, Corporate, Family",gimme,game_093,game_093,willow,female
+WILLOW,gimme,Just a little nudge now.,willow/game_094.wav,Live,,"Mates, Corporate, Family",gimme,game_094,game_094,willow,female
+WILLOW,goodRound,Don't tell anyone. I have a reputation for mediocrity to protect.,willow/new_027.wav,New trigger,,Mates,A good round,new_027,new_027,willow,female
+WILLOW,goodRound,Don't tell anyone I played well. I've got a reputation for mediocrity to protect.,willow/new_067.wav,New trigger,,Mates,Good round,new_067,new_067,willow,female
+WILLOW,great,That one’s going on the fridge.,willow/game_122.wav,Live,,"Mates, Corporate, Family",Under par,game_122,game_122,willow,female
+WILLOW,green,Now for the delicate bit.,willow/game_107.wav,Live,,"Mates, Corporate, Family",green,game_107,game_107,willow,female
+WILLOW,holiday,I spent most of the day in the sand — felt like a holiday.,willow/game_013.wav,Live,,"Corporate, Family",Sandy round,game_013,game_013,willow,female
+WILLOW,intro,"Easy, now. A little flick of the tail.",willow/intro_willow.wav,Fixed intro,,"Mates, Corporate, Family",First confirmed selection or Test voice,intro_willow,intro_willow,willow,female
+WILLOW,latePlayer,Nice of you to join us. We'd already started mourning your absence.,willow/new_107.wav,New trigger,,Mates,Someone's late to the tee,new_107,new_107,willow,female
+WILLOW,lip,That took a tour of the facilities and decided not to stay.,willow/game_010.wav,Live,,"Mates, Corporate, Family",Lip-out,game_010,game_010,willow,female
+WILLOW,long,At least we’re getting our steps in.,willow/game_011.wav,Live,,"Corporate, Family",Long walk,game_011,game_011,willow,female
+WILLOW,lost,This one has a better personality anyway.,willow/game_023.wav,Live,water,"Mates, Corporate, Family",Dropping a new ball,game_023,game_023,willow,female
+WILLOW,lost,That one’s officially a donation to the local wildlife.,willow/game_038.wav,Live,,"Mates, Corporate, Family",Lost ball,game_038,game_038,willow,female
+WILLOW,lost,Last seen heading for the coast.,willow/game_078.wav,Live,,"Mates, Corporate, Family",lost,game_078,game_078,willow,female
+WILLOW,lucky,Better to be lucky than good.,willow/game_019.wav,Live,,"Mates, Corporate, Family",Lucky shot,game_019,game_019,willow,female
+WILLOW,lucky,We’ll take that.,willow/game_083.wav,Live,,"Mates, Corporate, Family",lucky,game_083,game_083,willow,female
+WILLOW,lucky,A little luck never hurt.,willow/game_084.wav,Live,,"Mates, Corporate, Family",lucky,game_084,game_084,willow,female
+WILLOW,lucky,I'd like to thank the tree for its assistance and my opponent for his silence.,willow/new_033.wav,New line • existing trigger,,Mates,A lucky bounce,new_033,new_033,willow,female
+WILLOW,negotiateStrokes,"I’ll give you two strokes a side, plus emotional support.",willow/game_045.wav,Guide only,,Mates,Asking for strokes,game_045,game_045,willow,female
+WILLOW,negotiateStrokes,"Let's be honest, you need shots and I need therapy.",willow/new_003.wav,New trigger,,Mates,Negotiating strokes on the first tee,new_003,new_003,willow,female
+WILLOW,nextHandicaps,"Same handicaps next week? Yeah, righto.",willow/new_044.wav,New trigger,,Mates,Next handicaps,new_044,new_044,willow,female
+WILLOW,offerGimme,Pick it up. I'm feeling generous and you're looking fragile.,willow/new_018.wav,New trigger,,Mates,Offering a gimme,new_018,new_018,willow,female
+WILLOW,offerGimme,"Pick it up, mate, I'm feeling generous and you're looking fragile.",willow/new_056.wav,New trigger,,Mates,Offer gimme,new_056,new_056,willow,female
+WILLOW,opponentBrags,"Easy, tiger. One good shot doesn't make you a pro. It makes you lucky.",willow/new_119.wav,New trigger,,Mates,Someone hits a great shot and milks it,new_119,new_119,willow,female
+WILLOW,outdriven,"Enjoy it. That's the highlight of your round, and we both know it.",willow/new_011.wav,New trigger,,Mates,Someone else outdrives you,new_011,new_011,willow,female
+WILLOW,past,Save that pace for the next tee.,willow/game_065.wav,Live,,"Mates, Corporate, Family",past,game_065,game_065,willow,female
+WILLOW,payBet,Here's your money. Now I know how it feels to fund someone's retirement.,willow/new_022.wav,New trigger,,Mates,Paying up,new_022,new_022 new_064,willow,female
+WILLOW,pluggedLie,It's buried deeper than my chances of winning today.,willow/new_095.wav,New trigger,,Mates,A plugged lie,new_095,new_095,willow,female
+WILLOW,pressAfterPar,Easy on the press—one lucky par doesn't make you a bookie.,willow/new_039.wav,New trigger,,Mates,Press after par,new_039,new_039,willow,female
+WILLOW,refuseBet,I don't gamble on golf. I just take donations.,willow/new_008.wav,New trigger,,Mates,Refusing a side bet,new_008,new_008,willow,female
+WILLOW,rough,Who planted a forest in my fairway?,willow/game_115.wav,Live,,Family,Rough,game_115,game_115,willow,female
+WILLOW,round,Same time next week? I’ve got more balls to donate.,willow/game_031.wav,Live,,"Mates, Corporate, Family",Closing out the day,game_031,game_031,willow,female
+WILLOW,round,See you at the first tee tomorrow!,willow/game_100.wav,Live,,"Mates, Corporate, Family",round,game_100,game_100,willow,female
+WILLOW,roundAsked,I'm having a memorable one. That's different.,willow/new_133.wav,New trigger,,Mates,Someone asks if you're having a good round,new_133,new_133,willow,female
+WILLOW,sand,Anyone bring a beach towel?,willow/game_059.wav,Live,,"Mates, Corporate, Family",sand,game_059,game_059,willow,female
+WILLOW,sandClubAsked,The one that came with the most optimism.,willow/new_090.wav,New trigger,,Mates,Someone asks what club you used out of the sand,new_090,new_090,willow,female
+WILLOW,sandCompliment,"That's not a compliment, mate. That's a diagnosis.",willow/new_104.wav,New trigger,,Mates,"Someone says ""you're getting good at bunker shots.""",new_104,new_104,willow,female
+WILLOW,sandLateEscape,"I wasn't stuck, I was doing sand art.",willow/new_084.wav,New trigger,,Mates,Escaping the sand... eventually,new_084,new_084,willow,female
+WILLOW,sandThirdEscape,I'd like to thank the sand for its patience.,willow/new_098.wav,New trigger,,Mates,After finally getting out after three attempts,new_098,new_098,willow,female
+WILLOW,scoreAsked,Depends. Are we counting the banter or just the golf?,willow/new_129.wav,New trigger,,Mates,"Someone asks ""who's winning?""",new_129,new_129,willow,female
+WILLOW,slice,Just taking the scenic route to the pin.,willow/game_034.wav,Live,,"Mates, Corporate, Family",Slicing right,game_034,game_034,willow,female
+WILLOW,swingAdvice,My advice? Lower your expectations. Works for me.,willow/new_121.wav,New trigger,,Mates,Someone asks for advice on their swing,new_121,new_121,willow,female
+WILLOW,teeThoughts,Usually nothing. Occasionally lunch.,willow/new_111.wav,New trigger,,Mates,Someone asks what you're thinking on the tee,new_111,new_111,willow,female
+WILLOW,tough,Let’s turn the page on that one.,willow/game_110.wav,Live,,"Mates, Corporate, Family",tough,game_110,game_110,willow,female
+WILLOW,wood,A little help from the locals.,willow/game_072.wav,Live,,"Mates, Corporate, Family",wood,game_072,game_072,willow,female

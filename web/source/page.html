@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Acorn Air 3D</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<style>
+@font-face{font-family:N;src:url('@FONT@');font-weight:700}
+*{margin:0;box-sizing:border-box;touch-action:none;user-select:none;-webkit-user-select:none}
+html,body{height:100%;overflow:hidden;background:#0e3a3b;color:#fffae5;font:700 clamp(13px,2.2vmin + 6px,19px) N,sans-serif}
+[hidden]{display:none!important}canvas{display:block;position:fixed;inset:0;width:100%;height:100%}
+#loading{position:fixed;inset:0;display:grid;place-items:center;background:#0e3a3b;font-size:1.4em;z-index:9}
+#hud{position:fixed;inset:max(10px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));pointer-events:none}
+.pill{position:absolute;background:#082e37e6;border:2px solid #fffae5;border-radius:22px;padding:.4em .9em}
+#left{left:0;top:0;display:flex;gap:.7em;align-items:center}#num{background:#ffcc4d;color:#103b42;width:1.9em;height:1.9em;border-radius:50%;display:grid;place-items:center;font-size:1.15em}
+#hole b{display:block;font-size:1.08em}small{color:#82efd3;font-size:.76em;letter-spacing:.03em}
+#right{right:0;top:0;text-align:right}#dist{font-size:1.35em;color:#ffcc4d}
+#windy{left:50%;top:0;transform:translateX(-50%);display:flex;align-items:center;gap:.5em}#arrow{width:1.5em;height:1.5em}
+#clubs{right:0;bottom:0;display:flex;align-items:center;gap:.35em;pointer-events:auto;padding:.3em}
+#clubs div{min-width:5.6em;text-align:center}#clubs small{display:block}
+button{font:inherit;color:#fffae5;background:#184c52;border:0;border-radius:16px;padding:.5em .85em;min-height:42px;min-width:42px;cursor:pointer;touch-action:manipulation}
+#look{position:absolute;left:0;bottom:0;pointer-events:auto;background:#082e37e6;border:2px solid #82efd3;border-radius:22px}
+#hint{position:absolute;left:50%;bottom:0;transform:translateX(-50%);background:#082e37d9;border-radius:22px;padding:.5em 1.1em;white-space:nowrap;max-width:62vw;overflow:hidden;text-overflow:ellipsis}
+#say{position:absolute;left:50%;top:19%;transform:translate(-50%,-10px) scale(.9);opacity:0;transition:.18s;font-size:2em;text-shadow:0 3px 0 #103b42,0 0 12px #103b42cc;text-align:center;width:90%}#say.on{opacity:1;transform:translate(-50%,0)}
+#meter{position:absolute;left:50%;bottom:3.3em;transform:translateX(-50%);width:min(420px,58vw);height:34px;border-radius:17px;border:3px solid #fffae5;background:linear-gradient(90deg,#d8412c,#ffb13d 26%,#ffcc4d 38%,#7be07f 45%,#c9ffcf 49%,#c9ffcf 51%,#7be07f 55%,#ffcc4d 62%,#ffb13d 74%,#d8412c)}
+#pinpoint{position:absolute;top:-9px;bottom:-9px;width:8px;margin-left:-4px;background:#082e37;border:2px solid #fff;border-radius:5px;left:50%}
+#power{position:absolute;left:4%;top:27%;bottom:20%;width:24px;border-radius:13px;border:3px solid #fffae5;background:#082e37c0;overflow:hidden}#fill{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(0deg,#82efd3,#ffcc4d 65%,#fc5841)}
+.tag{position:fixed;left:0;top:0;pointer-events:none;background:#082e37d9;border-radius:12px;padding:.1em .55em;font-size:.86em;white-space:nowrap}#mark{color:#ffcc4d}
+#card{position:fixed;inset:0;display:grid;place-items:center;background:#05252e99;z-index:5;overflow:auto;touch-action:pan-y}
+#card article{background:#082e37;border:2px solid #82efd3;border-radius:26px;padding:1em 1.4em;width:min(560px,94vw)}#card h2{color:#ffcc4d;font-size:1.5em}
+.r{display:flex;background:#123f46;border-radius:14px;padding:.45em .9em;margin:.4em 0}.r span:first-child{flex:1;white-space:pre}.r span{min-width:3.2em}.r.now{outline:2px solid #82efd3}
+#sum{color:#a5eada;margin:.5em 0;font-size:.9em;white-space:pre-wrap}.go{display:flex;gap:.6em;flex-wrap:wrap}.go button{flex:1}#next{background:#ffcc4d;color:#103b42}
+@media(orientation:portrait){#say{top:24%;font-size:1.6em}#windy{top:4.6em}#hint{bottom:4.4em;max-width:94vw}#meter{bottom:7.8em;width:86vw}}
+</style></head><body data-golfer="@GOLFER@">
+<canvas id="view" aria-label="Golf course. Slide to aim, pull down for power, let go, then tap."></canvas>
+<div id="hud" hidden>
+<div id="left" class="pill"><span id="num"></span><span id="hole"></span></div>
+<div id="windy" class="pill"><svg id="arrow" viewBox="0 0 24 24"><path d="M12 2 L20 14 H15 V22 H9 V14 H4Z" fill="#82efd3"/></svg><span id="wind"></span></div>
+<div id="right" class="pill"><span id="dist"></span><br><small id="lie"></small></div>
+<div id="say" role="status"></div><div id="power" hidden><div id="fill"></div></div><div id="meter" hidden><div id="pinpoint"></div></div>
+<button id="look">Look ahead</button><div id="hint" hidden></div>
+<div id="clubs" class="pill"><button id="up" aria-label="Longer club">▲</button><div><span id="club"></span><small id="reach"></small></div><button id="down" aria-label="Shorter club">▼</button></div>
+<div id="mark" class="tag" hidden></div><div id="pin" class="tag" hidden></div>
+</div>
+<div id="card" hidden><article><h2 id="title"></h2><div id="rows"></div><p id="sum"></p>
+<div class="go"><button id="next">Next hole</button><button id="again">Replay this hole</button></div><div class="go" style="margin-top:.6em"><button id="report">Share phone test</button><button id="snd">Sound on</button></div></article></div>
+<div id="loading">Getting the course ready…</div>
+<script>@JS@</script>
+<!-- three.js, MIT licence, Copyright 2010-present three.js authors. Font: Nunito, SIL Open Font Licence 1.1. -->
+</body></html>

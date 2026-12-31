@@ -1,0 +1,246 @@
+﻿character,trigger,text,file,status,other_triggers,audience,cue,id,sources,voice_key,base_voice
+PIP,acceptBet,"I'll take your money, but I won't enjoy it. Actually, I will.",pip/new_040.wav,New trigger,,Mates,Accept bet,new_040,new_040,pip,female
+ACE,ace,One swing. No witnesses. Typical.,ace/game_121.wav,Live,,"Mates, Corporate, Family",Hole in one,game_121,game_121,ace,male
+NUTWORTH,avoidPayment,"The scorecard doesn't lie, and neither does my memory.",nutworth/new_023.wav,New trigger,,Mates,Someone tries to avoid paying,new_023,new_023,nutworth,male
+NUTWORTH,bad,That’s why they call it ‘golf’ — all the other four-letter words were taken.,nutworth/game_008.wav,Live,,Corporate,Bad shot,game_008,game_008,nutworth,male
+PIP,bad,"I’m not saying I’m bad, but the course ranger just asked me to leave.",pip/game_018.wav,Live,,"Mates, Family",Terrible swing,game_018,game_018,pip,female
+RUSTY,badWeather,Perfect golf weather—for ducks and blokes who've already lost their money.,rusty/new_071.wav,New trigger,,Mates,Bad weather,new_071,new_071,rusty,male
+TANK,badWeather,Perfect golf weather—for ducks and people who already lost their money.,tank/new_031.wav,New trigger,,Mates,Weather turns bad,new_031,new_031,tank,male
+TANK,beerExcuse,"Good, because your golf's not here at all.",tank/new_118.wav,New trigger,,Mates,"A mate says ""I'm just here for the beers.""",new_118,new_118,tank,male
+RUSTY,bigBet,I'll play for that—but only because my wife already knows I'm irresponsible.,rusty/new_007.wav,New trigger,,Mates,A big-money bet offer,new_007,new_007,rusty,male
+RUSTY,blameClubs,"It's not the arrow, mate. It's the bloke holding it.",rusty/new_122.wav,New trigger,,Mates,A mate blames their clubs,new_122,new_122,rusty,male
+ACE,bogey,One over. We’ll get it back.,ace/game_108.wav,Live,,"Mates, Corporate, Family",bogey,game_108,game_108,ace,male
+TANK,bogey,Nearly had par there.,tank/game_109.wav,Live,,"Mates, Corporate, Family",bogey,game_109,game_109,tank,male
+TANK,bunkerDepth,Deep enough to lose a small child and your sense of humour.,tank/new_081.wav,New trigger,,Mates,Someone asks how deep the bunker is,new_081,new_081,tank,male
+PIP,bunkerToBunker,I'll have what I ordered—just not where I ordered it.,pip/new_091.wav,New trigger,,Mates,Hitting over a bunker and landing in another,new_091,new_091,pip,female
+RUSTY,bush,I’m not looking for my ball anymore — I’m just harvesting whatever’s in here.,rusty/game_020.wav,Live,,"Mates, Family",Searching in the scrub,game_020,game_020,rusty,male
+RUSTY,bush,"I’m not lost, I’m just exploring parts of the course the architect forgot about.",rusty/game_037.wav,Live,,"Mates, Corporate, Family",Searching the bush,game_037,game_037,rusty,male
+RUSTY,bush,I know a shortcut through these bushes.,rusty/game_076.wav,Live,,"Mates, Corporate, Family",bush,game_076,game_076,rusty,male
+RUSTY,bush,"That went bush. Not to worry, the kangaroos'll kick it back.",rusty/new_079.wav,New line • existing trigger,,Mates,Bush,new_079,new_079,rusty,male
+TANK,bush,Anyone see where I parked the ball?,tank/game_075.wav,Live,,"Mates, Corporate, Family",bush,game_075,game_075,tank,male
+TANK,buyDrinks,"I played terrible, so I’m drinking to forget. You played great, so you’re drinking to celebrate.",tank/game_029.wav,Guide only,,Mates,First round,game_029,game_029,tank,male
+RUSTY,chunk,I was aiming for the seniors' tees—mission accomplished.,rusty/new_047.wav,New line • existing trigger,,Mates,Chunk,new_047,new_047,rusty,male
+NUTWORTH,chunk,Just setting a realistic benchmark for everyone else.,nutworth/game_048.wav,Live,,Mates,Poor tee shot,game_048,game_048 new_048,nutworth,male
+NUTWORTH,chunk,That's what we call a 'gentleman's start.',nutworth/new_014.wav,New line • existing trigger,,Mates,A tee shot that barely moves,new_014,new_014,nutworth,male
+TANK,chunk,Still your turn.,tank/game_002.wav,Live,,Mates,Chunked drive,game_002,game_002,tank,male
+TANK,chunk,Great worm-burner — no birds were harmed in that shot.,tank/game_033.wav,Live,,"Mates, Family",Topped shot,game_033,game_033,tank,male
+TANK,chunk,Good news. I can still see it.,tank/game_087.wav,Live,,"Mates, Corporate, Family",chunk,game_087,game_087,tank,male
+TANK,chunk,I was aiming for the senior tees—mission accomplished.,tank/new_010.wav,New line • existing trigger,,Mates,A drive that goes nowhere,new_010,new_010,tank,male
+WILLOW,chunk,"A very short walk, then.",willow/game_088.wav,Live,,"Mates, Corporate, Family",chunk,game_088,game_088,willow,female
+WILLOW,chunk,That's what we call a gentle start—very gentle.,willow/new_051.wav,New line • existing trigger,,Mates,Chunk,new_051,new_051,willow,female
+ACE,close,"Put your wallets away, boys, the tape measure stays in the bag.",ace/game_049.wav,Live,,Mates,Close on a par 3,game_049,game_049 new_053,ace,male
+ACE,close,Almost in the tin!,ace/game_082.wav,Live,,"Mates, Corporate, Family",close,game_082,game_082,ace,male
+PIP,close,I could tap that in with my tail.,pip/game_081.wav,Live,,"Mates, Corporate, Family",close,game_081,game_081,pip,female
+WILLOW,close,Almost saved us a putt!,willow/game_118.wav,Live,,"Corporate, Family",Close approach,game_118,game_118,willow,female
+ACE,clubhouseRace,"Then you'd better start jogging, mate.",ace/new_134.wav,New trigger,,Mates,"A mate says ""last one to the clubhouse buys.""",new_134,new_134,ace,male
+ACE,collectBet,"I'll take that in cash, card, or a round of drinks with a sincere apology.",ace/new_024.wav,New trigger,,Mates,Collecting winnings,new_024,new_024,ace,male
+ACE,collectBet,Thanks for the donation. I'll invest it wisely—probably in the bar tab.,ace/new_126.wav,New trigger,,Mates,A mate pays up,new_126,new_126,ace,male
+TANK,collectBet,Settle up slow—I want to savour the look on your face.,tank/new_043.wav,New trigger,,Mates,Collect bet,new_043,new_043,tank,male
+PIP,collectBet,Hand it over slow—I want to feel the regret.,pip/new_005.wav,New trigger,,Mates,Settling up at the end,new_005,new_005,pip,female
+TANK,collectDrinks,Thanks for sponsoring today’s beers — same handicaps next week?,tank/game_054.wav,Guide only,,Mates,Collecting at the 19th,game_054,game_054 new_063,tank,male
+ACE,courseComplaint,The course is fine. It's the golfer who needs a tune-up.,ace/new_032.wav,New trigger,,Mates,Someone complains about the course,new_032,new_032 new_072,ace,male
+PIP,declineGimme,Don't. I want to miss it and earn the banter.,pip/new_132.wav,New trigger,,Mates,"A mate says ""I'll give you that one.""",new_132,new_132,pip,female
+ACE,declinePress,"I'd love to take your money twice, but I'm already busy spending it once.",ace/new_001.wav,New trigger,,Mates,Declining a press,new_001,new_001,ace,male
+TANK,driveDistance,Far enough that you should stop asking questions.,tank/new_015.wav,New trigger,,Mates,Someone asks how far your drive went,new_015,new_015,tank,male
+NUTWORTH,eight,Put me down for a snowman.,nutworth/game_007.wav,Live,,Mates,Eight on a hole,game_007,game_007,nutworth,male
+RUSTY,fairway,Short grass. Happy days.,rusty/game_102.wav,Live,,"Mates, Corporate, Family",fairway,game_102,game_102,rusty,male
+ACE,fairway,Centre cut. Lovely.,ace/game_101.wav,Live,,"Mates, Corporate, Family",fairway,game_101,game_101,ace,male
+ACE,fairway,Straight down the middle.,ace/game_104.wav,Live,,"Mates, Corporate, Family",fairway,game_104,game_104,ace,male
+ACE,fairway,"That's not a drive, that's a statement.",ace/new_009.wav,New line • existing trigger,,Mates,A drive that finds the fairway,new_009,new_009 new_046,ace,male
+WILLOW,fairway,That’ll do nicely.,willow/game_103.wav,Live,,"Mates, Corporate, Family",fairway,game_103,game_103,willow,female
+PIP,first,That was just a practice swing with a ball.,pip/game_014.wav,Live,,"Mates, Family",First tee mulligan,game_014,game_014,pip,female
+PIP,first,Just warming up the turf for everyone behind us.,pip/game_032.wav,Live,,"Mates, Family",Nervous swing,game_032,game_032,pip,female
+RUSTY,firstTee,"No worries, she'll be right—famous last words on the first tee.",rusty/new_075.wav,New trigger,,Mates,First tee,new_075,new_075,rusty,male
+NUTWORTH,firstTee,My handicap is 18. My confidence is scratch. My anxiety is off the charts.,nutworth/new_025.wav,New trigger,,Mates,First tee nerves,new_025,new_025,nutworth,male
+TANK,firstTee,"Righto, let's get this over with before I sober up.",tank/new_105.wav,New trigger,,Mates,"First tee, everyone's watching",new_105,new_105,tank,male
+PIP,firstTee,My handicap's 18. My confidence is scratch. My anxiety's off the charts.,pip/new_065.wav,New trigger,,Mates,First tee,new_065,new_065,pip,female
+WILLOW,firstTee,I'm not here to win. I'm here to make everyone else feel better about themselves.,willow/new_076.wav,New trigger,,Mates,First tee,new_076,new_076,willow,female
+ACE,flopOverBunker,"High risk, high reward, medium embarrassment.",ace/new_100.wav,New trigger,,Mates,Hitting a flop shot over a bunker,new_100,new_100,ace,male
+PIP,foundOtherBall,"Good news, I found a brand new ball. Bad news, it’s not mine.",pip/game_022.wav,Guide only,,Mates,Finding someone else’s Pro V1,game_022,game_022,pip,female
+RUSTY,frontNine,The first nine holes were just a warm-up for the back nine.,rusty/game_030.wav,Guide only,,Mates,Bad front nine,game_030,game_030,rusty,male
+TANK,gimme,"I'd love to give you that, but I really want to see you earn it.",tank/new_057.wav,New line • existing trigger,,Mates,Gimme,new_057,new_057,tank,male
+PIP,gimme,That’s inside the leather — if we’re using a broomstick.,pip/game_051.wav,Live,,Mates,Generous gimme,game_051,game_051 new_055,pip,female
+WILLOW,gimme,"I’d love to give you that, mate, but I really want to see you earn it.",willow/game_052.wav,Live,,Mates,Denying a short putt,game_052,game_052,willow,female
+WILLOW,gimme,Nearly home.,willow/game_093.wav,Live,,"Mates, Corporate, Family",gimme,game_093,game_093,willow,female
+WILLOW,gimme,Just a little nudge now.,willow/game_094.wav,Live,,"Mates, Corporate, Family",gimme,game_094,game_094,willow,female
+WILLOW,goodRound,Don't tell anyone. I have a reputation for mediocrity to protect.,willow/new_027.wav,New trigger,,Mates,A good round,new_027,new_027,willow,female
+WILLOW,goodRound,Don't tell anyone I played well. I've got a reputation for mediocrity to protect.,willow/new_067.wav,New trigger,,Mates,Good round,new_067,new_067,willow,female
+RUSTY,great,How good was that?,rusty/game_096.wav,Live,,"Mates, Corporate, Family",great,game_096,game_096,rusty,male
+ACE,great,That’s one for the highlight reel!,ace/game_095.wav,Live,,"Mates, Corporate, Family",great,game_095,game_095,ace,male
+WILLOW,great,That one’s going on the fridge.,willow/game_122.wav,Live,,"Mates, Corporate, Family",Under par,game_122,game_122,willow,female
+NUTWORTH,green,Time to bring out the putter.,nutworth/game_106.wav,Live,,"Mates, Corporate, Family",green,game_106,game_106,nutworth,male
+PIP,green,We’re on the dance floor.,pip/game_105.wav,Live,,"Mates, Corporate, Family",green,game_105,game_105,pip,female
+WILLOW,green,Now for the delicate bit.,willow/game_107.wav,Live,,"Mates, Corporate, Family",green,game_107,game_107,willow,female
+PIP,handicapAsked,"Golf, mostly.",pip/new_028.wav,New trigger,,Mates,Someone asks your handicap,new_028,new_028 new_068,pip,female
+TANK,handicapBoast,"Handicap's a number, mate. Yours is a cry for help.",tank/new_109.wav,New trigger,,Mates,Someone brags about their handicap,new_109,new_109,tank,male
+RUSTY,high,That cleared the treetops!,rusty/game_091.wav,Live,,"Mates, Corporate, Family",high,game_091,game_091,rusty,male
+PIP,high,Did that come down with ice on it?,pip/game_003.wav,Live,,Mates,Skyed shot,game_003,game_003,pip,female
+PIP,high,Tell the clouds I said hello.,pip/game_092.wav,Live,,"Mates, Corporate, Family",high,game_092,game_092,pip,female
+PIP,high,Wave to the birds for me!,pip/game_124.wav,Live,,"Mates, Family",High ball,game_124,game_124,pip,female
+TANK,hitInto,"Oi! I'm right here! You want to lose your money, not my teeth.",tank/new_124.wav,New trigger,,Mates,A mate hits into you,new_124,new_124,tank,male
+WILLOW,holiday,I spent most of the day in the sand — felt like a holiday.,willow/game_013.wav,Live,,"Corporate, Family",Sandy round,game_013,game_013,willow,female
+RUSTY,intro,"Oi, mate! Watch this little ripper.",rusty/intro_rusty.wav,Fixed intro,,"Mates, Corporate, Family",First confirmed selection or Test voice,intro_rusty,intro_rusty,rusty,male
+ACE,intro,"Heads up! Big stick, tiny paws.",ace/intro_ace.wav,Fixed intro,,"Mates, Corporate, Family",First confirmed selection or Test voice,intro_ace,intro_ace,ace,male
+NUTWORTH,intro,"Hmm. Wind, slope… yes. Definitely a tree.",nutworth/intro_nutworth.wav,Fixed intro,,"Mates, Corporate, Family",First confirmed selection or Test voice,intro_nutworth,intro_nutworth,nutworth,male
+TANK,intro,"Right! Stand back, little nuts.",tank/intro_tank.wav,Fixed intro,,"Mates, Corporate, Family",First confirmed selection or Test voice,intro_tank,intro_tank,tank,male
+PIP,intro,"Quick, quick! Last one there’s a pine cone!",pip/intro_pip.wav,Fixed intro,,"Mates, Corporate, Family",First confirmed selection or Test voice,intro_pip,intro_pip,pip,female
+WILLOW,intro,"Easy, now. A little flick of the tail.",willow/intro_willow.wav,Fixed intro,,"Mates, Corporate, Family",First confirmed selection or Test voice,intro_willow,intro_willow,willow,female
+WILLOW,latePlayer,Nice of you to join us. We'd already started mourning your absence.,willow/new_107.wav,New trigger,,Mates,Someone's late to the tee,new_107,new_107,willow,female
+ACE,lip,Right round the rim!,ace/game_068.wav,Live,,"Mates, Corporate, Family",lip,game_068,game_068,ace,male
+NUTWORTH,lip,It had a look. Didn’t like the rent.,nutworth/game_067.wav,Live,,"Mates, Corporate, Family",lip,game_067,game_067,nutworth,male
+WILLOW,lip,That took a tour of the facilities and decided not to stay.,willow/game_010.wav,Live,,"Mates, Corporate, Family",Lip-out,game_010,game_010,willow,female
+ACE,long,Good luck beating that — bring a packed lunch if you’re walking past it.,ace/game_047.wav,Live,,Mates,Crushing a drive,game_047,game_047 new_045,ace,male
+ACE,long,That one needs a boarding pass!,ace/game_089.wav,Live,,"Mates, Corporate, Family",long,game_089,game_089,ace,male
+PIP,long,Send me a postcard when you land.,pip/game_090.wav,Live,,"Mates, Corporate, Family",long,game_090,game_090,pip,female
+WILLOW,long,At least we’re getting our steps in.,willow/game_011.wav,Live,,"Corporate, Family",Long walk,game_011,game_011,willow,female
+NUTWORTH,longGimme,That's not inside the leather—that's inside the parking lot.,nutworth/new_017.wav,New trigger,,Mates,Someone asks for a gimme from twelve feet,new_017,new_017,nutworth,male
+NUTWORTH,longGimme,That's not inside the leather—that's inside the car park.,nutworth/new_060.wav,New trigger,,Mates,Long gimme,new_060,new_060,nutworth,male
+TANK,longSandShot,I've got a good feeling about this. Ignore the last four holes.,tank/new_102.wav,New trigger,,Mates,Staring down a long bunker shot,new_102,new_102,tank,male
+ACE,lost,"If anyone asks, it was a practice ball.",ace/game_077.wav,Live,,"Mates, Corporate, Family",lost,game_077,game_077,ace,male
+TANK,lost,"Forget it, that ball belongs to the course now.",tank/game_021.wav,Live,,"Mates, Corporate, Family",Calling off the search,game_021,game_021,tank,male
+WILLOW,lost,This one has a better personality anyway.,willow/game_023.wav,Live,water,"Mates, Corporate, Family",Dropping a new ball,game_023,game_023,willow,female
+WILLOW,lost,That one’s officially a donation to the local wildlife.,willow/game_038.wav,Live,,"Mates, Corporate, Family",Lost ball,game_038,game_038,willow,female
+WILLOW,lost,Last seen heading for the coast.,willow/game_078.wav,Live,,"Mates, Corporate, Family",lost,game_078,game_078,willow,female
+ACE,lucky,Member’s bounce!,ace/game_017.wav,Live,,"Mates, Family",Member’s bounce,game_017,game_017,ace,male
+NUTWORTH,lucky,I'd like to thank that tree for its assistance and my opponent for his silence.,nutworth/new_073.wav,New line • existing trigger,recoveryTree,Mates,Lucky,new_073,new_073 new_089,nutworth,male
+PIP,lucky,You beauty! Even a blind chook finds a grain now and then.,pip/new_078.wav,New line • existing trigger,,Mates,Lucky,new_078,new_078,pip,female
+WILLOW,lucky,Better to be lucky than good.,willow/game_019.wav,Live,,"Mates, Corporate, Family",Lucky shot,game_019,game_019,willow,female
+WILLOW,lucky,We’ll take that.,willow/game_083.wav,Live,,"Mates, Corporate, Family",lucky,game_083,game_083,willow,female
+WILLOW,lucky,A little luck never hurt.,willow/game_084.wav,Live,,"Mates, Corporate, Family",lucky,game_084,game_084,willow,female
+WILLOW,lucky,I'd like to thank the tree for its assistance and my opponent for his silence.,willow/new_033.wav,New line • existing trigger,,Mates,A lucky bounce,new_033,new_033,willow,female
+RUSTY,missFairwayWide,I'm playing a different hole—one with better scenery.,rusty/new_016.wav,New trigger,,Mates,Missing the fairway by a mile,new_016,new_016,rusty,male
+RUSTY,missGreen,"Technically, I’m still nearest the pin on the next hole over.",rusty/game_050.wav,Live,,Mates,Missing the green,game_050,game_050 new_054,rusty,male
+NUTWORTH,negotiateStrokes,"You want strokes? Fair dinkum, I'll give you two a side and a shoulder to cry on.",nutworth/new_037.wav,New trigger,,Mates,Negotiate strokes,new_037,new_037,nutworth,male
+WILLOW,negotiateStrokes,"I’ll give you two strokes a side, plus emotional support.",willow/game_045.wav,Guide only,,Mates,Asking for strokes,game_045,game_045,willow,female
+WILLOW,negotiateStrokes,"Let's be honest, you need shots and I need therapy.",willow/new_003.wav,New trigger,,Mates,Negotiating strokes on the first tee,new_003,new_003,willow,female
+WILLOW,nextHandicaps,"Same handicaps next week? Yeah, righto.",willow/new_044.wav,New trigger,,Mates,Next handicaps,new_044,new_044,willow,female
+WILLOW,offerGimme,Pick it up. I'm feeling generous and you're looking fragile.,willow/new_018.wav,New trigger,,Mates,Offering a gimme,new_018,new_018,willow,female
+WILLOW,offerGimme,"Pick it up, mate, I'm feeling generous and you're looking fragile.",willow/new_056.wav,New trigger,,Mates,Offer gimme,new_056,new_056,willow,female
+RUSTY,opener,Mind if I play through? Looks like you’re camping here.,rusty/game_001.wav,Live,,Mates,Tee box,game_001,game_001,rusty,male
+TANK,opener,Should we order lunch while they line up that six-footer?,tank/game_024.wav,Live,,Mates,Waiting on the tee,game_024,game_024,tank,male
+TANK,opponentBoasts,I've seen your swing. Confidence is a hell of a drug.,tank/new_004.wav,New trigger,,Mates,A confident opponent,new_004,new_004,tank,male
+WILLOW,opponentBrags,"Easy, tiger. One good shot doesn't make you a pro. It makes you lucky.",willow/new_119.wav,New trigger,,Mates,Someone hits a great shot and milks it,new_119,new_119,willow,female
+ACE,opponentLosing,"Don't worry, mate. You're not losing—you're donating.",ace/new_115.wav,New trigger,,Mates,Someone's losing badly,new_115,new_115,ace,male
+PIP,opponentLucky,That's not skill. That's the course feeling sorry for you.,pip/new_127.wav,New trigger,,Mates,Someone celebrates a lucky bounce,new_127,new_127,pip,female
+TANK,opponentMissFairway,"Fairway's over there, mate—just thought I'd mention it.",tank/new_049.wav,New trigger,,Mates,Opponent miss fairway,new_049,new_049,tank,male
+PIP,opponentRecovery,See? There's a golfer in there somewhere. Lock the door before he escapes.,pip/new_130.wav,New trigger,,Mates,A mate hits a brilliant recovery,new_130,new_130,pip,female
+PIP,opponentShank,"That's going in the highlight reel. The blooper reel, but still a reel.",pip/new_108.wav,New trigger,,Mates,A mate shanks one into the scrub,new_108,new_108,pip,female
+RUSTY,opponentShortMiss,That's why we don't give gimmes—character building.,rusty/new_021.wav,New trigger,,Mates,Someone misses a short putt,new_021,new_021 new_062,rusty,male
+RUSTY,opponentShortMiss,"That's why we don't give gimmes. Character building, isn't it?",rusty/new_110.wav,New trigger,,Mates,A mate misses a two-footer,new_110,new_110,rusty,male
+PIP,opponentStruggling,Chin up. You're not playing badly—you're just exploring new ways to be terrible.,pip/new_123.wav,New trigger,,Mates,Someone's having a shocker,new_123,new_123,pip,female
+TANK,opponentSulks,"Don't sulk. It's not a good look on anyone, and it's a terrible look on you.",tank/new_131.wav,New trigger,,Mates,Someone's sulking after a bad hole,new_131,new_131,tank,male
+NUTWORTH,opponentThreePutt,You're not putting. You're conducting a survey of the green.,nutworth/new_120.wav,New trigger,,Mates,A mate three-putts,new_120,new_120,nutworth,male
+ACE,opponentTop,Good to see you've brought your A-game. Shame it's the A for 'awful.',ace/new_106.wav,New trigger,,Mates,A mate tops it off the first tee,new_106,new_106,ace,male
+PIP,opponentWinsHole,Enjoy it. Frame it. Put it on the fridge. It won't happen again.,pip/new_116.wav,New trigger,,Mates,A mate finally wins a hole,new_116,new_116,pip,female
+WILLOW,outdriven,"Enjoy it. That's the highlight of your round, and we both know it.",willow/new_011.wav,New trigger,,Mates,Someone else outdrives you,new_011,new_011,willow,female
+RUSTY,paidMulligan,Consider that a small donation to the clubhouse bar tab.,rusty/game_053.wav,Guide only,,Mates,Paid mulligan,game_053,game_053 new_059,rusty,male
+NUTWORTH,par,All square on that one.,nutworth/game_097.wav,Live,,"Mates, Corporate, Family",par,game_097,game_097,nutworth,male
+NUTWORTH,par,Right on the nut.,nutworth/game_123.wav,Live,,"Mates, Corporate, Family",Par,game_123,game_123,nutworth,male
+TANK,par,Right on the money.,tank/game_098.wav,Live,,"Mates, Corporate, Family",par,game_098,game_098,tank,male
+TANK,past,"Good speed, wrong country.",tank/game_040.wav,Live,,"Mates, Family",Long putt,game_040,game_040,tank,male
+PIP,past,That one’s got a train to catch.,pip/game_066.wav,Live,,"Mates, Corporate, Family",past,game_066,game_066,pip,female
+WILLOW,past,Save that pace for the next tee.,willow/game_065.wav,Live,,"Mates, Corporate, Family",past,game_065,game_065,willow,female
+WILLOW,payBet,Here's your money. Now I know how it feels to fund someone's retirement.,willow/new_022.wav,New trigger,,Mates,Paying up,new_022,new_022 new_064,willow,female
+ACE,perfectSandShot,That's not luck. That's about ten years of embarrassing myself in sand.,ace/new_093.wav,New trigger,,Mates,A perfect bunker shot,new_093,new_093,ace,male
+TANK,phoneRings,That's a one-shot penalty and a lifetime of grief from me.,tank/new_113.wav,New trigger,,Mates,Someone's phone goes off mid-backswing,new_113,new_113,tank,male
+NUTWORTH,pluggedLie,Great. My ball's found the one spot in this bunker with a mortgage.,nutworth/new_082.wav,New trigger,,Mates,A fried-egg lie,new_082,new_082,nutworth,male
+WILLOW,pluggedLie,It's buried deeper than my chances of winning today.,willow/new_095.wav,New trigger,,Mates,A plugged lie,new_095,new_095,willow,female
+PIP,press,Double or nothing on the back nine? My game only wakes up after lunch.,pip/game_044.wav,Guide only,,Mates,Calling a press,game_044,game_044,pip,female
+PIP,press,Double or nothing on the back nine? I'm a slow starter and a fast liar.,pip/new_036.wav,New trigger,,Mates,Press,new_036,new_036,pip,female
+NUTWORTH,pressAfterBirdie,Easy there—one good hole doesn't make you a bookie.,nutworth/new_002.wav,New trigger,,Mates,Someone wants to press after a birdie,new_002,new_002,nutworth,male
+WILLOW,pressAfterPar,Easy on the press—one lucky par doesn't make you a bookie.,willow/new_039.wav,New trigger,,Mates,Press after par,new_039,new_039,willow,female
+TANK,punchOut,"Not pretty, but neither's your scorecard.",tank/new_087.wav,New trigger,,Mates,Punching out to the fairway,new_087,new_087,tank,male
+RUSTY,rakeIn,"Time to smooth things over. The sand, not my round.",rusty/new_096.wav,New trigger,,Mates,Walking into the bunker with a rake,new_096,new_096,rusty,male
+NUTWORTH,rakeOut,That's not a penalty—that's just me being tidy.,nutworth/new_097.wav,New trigger,,Mates,Leaving the rake outside the bunker,new_097,new_097,nutworth,male
+PIP,recoveryCompliment,"Yeah, shame about the shot before it. And the one before that.",pip/new_099.wav,New trigger,,Mates,"Someone says ""nice recovery.""",new_099,new_099,pip,female
+RUSTY,recoveryHoleOut,Even a blind chook finds a grain now and then. Don't tell anyone.,rusty/new_101.wav,New trigger,,Mates,A recovery that hits the flag and drops in,new_101,new_101,rusty,male
+RUSTY,recoveryTree,I'll take that as a sign the trees wanted some company.,rusty/new_086.wav,New trigger,,Mates,Hitting a recovery shot into the trees,new_086,new_086,rusty,male
+RUSTY,refuseBet,I don't gamble on golf. I just accept donations.,rusty/new_042.wav,New trigger,,Mates,Refuse bet,new_042,new_042,rusty,male
+WILLOW,refuseBet,I don't gamble on golf. I just take donations.,willow/new_008.wav,New trigger,,Mates,Refusing a side bet,new_008,new_008,willow,female
+TANK,refuseMulligan,Mulligans are for practice rounds and broken promises.,tank/new_019.wav,New trigger,,Mates,Refusing a mulligan request,new_019,new_019 new_058 new_114,tank,male
+NUTWORTH,rematchThreat,I've heard that before. I've got the receipts.,nutworth/new_125.wav,New trigger,,Mates,"Someone says ""I'll get you next week.""",new_125,new_125,nutworth,male
+NUTWORTH,renegotiateBet,"The bet was locked on the first tee, not in your imagination.",nutworth/new_006.wav,New trigger,,Mates,Someone tries to renegotiate a bet,new_006,new_006 new_041,nutworth,male
+ACE,riskyBet,You’re writing cheques your short game can’t cash.,ace/game_046.wav,Guide only,,Mates,Risky bet,game_046,game_046,ace,male
+ACE,riskyBet,"You're writing cheques your short game can't cash, mate.",ace/new_038.wav,New trigger,,Mates,Risky bet,new_038,new_038,ace,male
+RUSTY,rough,Looks like you’re playing from the cheap seats.,rusty/game_009.wav,Live,,"Mates, Corporate",Tough lie,game_009,game_009,rusty,male
+RUSTY,rough,We’re going cross-country.,rusty/game_073.wav,Live,,"Mates, Corporate, Family",rough,game_073,game_073,rusty,male
+PIP,rough,That grass is taller than I am.,pip/game_074.wav,Live,,"Mates, Corporate, Family",rough,game_074,game_074,pip,female
+WILLOW,rough,Who planted a forest in my fairway?,willow/game_115.wav,Live,,Family,Rough,game_115,game_115,willow,female
+RUSTY,roughRound,I'm not playing badly—I'm exploring the course's hidden features.,rusty/new_066.wav,New line • existing trigger,,Mates,Rough round,new_066,new_066,rusty,male
+NUTWORTH,roughRound,"My handicap isn’t a number, it’s a cry for help.",nutworth/game_028.wav,Live,,Mates,Rough scorecard,game_028,game_028,nutworth,male
+NUTWORTH,roughRound,I didn’t play golf today — I went for a long walk and occasionally swung a stick in anger.,nutworth/game_041.wav,Live,,Mates,Tallying the score,game_041,game_041,nutworth,male
+TANK,roughRound,I'm not playing badly—I'm just exploring the course's hidden features.,tank/new_026.wav,New line • existing trigger,,Mates,A bad round,new_026,new_026,tank,male
+PIP,roughRound,First round’s on whoever had the most fun — which by stroke count was definitely me.,pip/game_042.wav,Live,,Mates,Ordering drinks,game_042,game_042,pip,female
+ACE,roughShank,"That's called a 'strategic redirect.' It's a technique, mate.",ace/new_088.wav,New trigger,,Mates,After a shank out of the rough,new_088,new_088,ace,male
+RUSTY,round,Same time next week? I'll bring my A-game and you bring your wallet.,rusty/new_034.wav,New line • existing trigger,,Mates,Finishing a round,new_034,new_034 new_074 new_135,rusty,male
+NUTWORTH,round,Meeting adjourned. Same time next week?,nutworth/game_117.wav,Live,,Corporate,Round complete,game_117,game_117,nutworth,male
+PIP,round,Clubs away. Time for a snack.,pip/game_099.wav,Live,,"Mates, Corporate, Family",round,game_099,game_099,pip,female
+PIP,round,That’s a wrap. Who packed the acorns?,pip/game_116.wav,Live,,Family,Round complete,game_116,game_116,pip,female
+WILLOW,round,Same time next week? I’ve got more balls to donate.,willow/game_031.wav,Live,,"Mates, Corporate, Family",Closing out the day,game_031,game_031,willow,female
+WILLOW,round,See you at the first tee tomorrow!,willow/game_100.wav,Live,,"Mates, Corporate, Family",round,game_100,game_100,willow,female
+WILLOW,roundAsked,I'm having a memorable one. That's different.,willow/new_133.wav,New trigger,,Mates,Someone asks if you're having a good round,new_133,new_133,willow,female
+RUSTY,sand,That's not a sand trap—that's a beach holiday I didn't book.,rusty/new_080.wav,New line • existing trigger,,Mates,Hitting into a bunker,new_080,new_080,rusty,male
+TANK,sand,I should’ve packed a bucket and spade.,tank/game_058.wav,Live,,"Mates, Corporate, Family",sand,game_058,game_058,tank,male
+WILLOW,sand,Anyone bring a beach towel?,willow/game_059.wav,Live,,"Mates, Corporate, Family",sand,game_059,game_059,willow,female
+WILLOW,sandClubAsked,The one that came with the most optimism.,willow/new_090.wav,New trigger,,Mates,Someone asks what club you used out of the sand,new_090,new_090,willow,female
+TANK,sandCompliment,"Don't—I've had plenty of practice. Too much, honestly.",tank/new_094.wav,New trigger,,Mates,Someone compliments your sand game,new_094,new_094,tank,male
+WILLOW,sandCompliment,"That's not a compliment, mate. That's a diagnosis.",willow/new_104.wav,New trigger,,Mates,"Someone says ""you're getting good at bunker shots.""",new_104,new_104,willow,female
+PIP,sandFirstEscape,Out in one—someone write that down before I ruin it.,pip/new_083.wav,New trigger,,Mates,Escaping the sand first try,new_083,new_083,pip,female
+WILLOW,sandLateEscape,"I wasn't stuck, I was doing sand art.",willow/new_084.wav,New trigger,,Mates,Escaping the sand... eventually,new_084,new_084,willow,female
+NUTWORTH,sandOvershoot,I was aiming for the next tee. Efficient golf.,nutworth/new_103.wav,New trigger,,Mates,After a bunker shot goes fifty metres past the green,new_103,new_103,nutworth,male
+WILLOW,sandThirdEscape,I'd like to thank the sand for its patience.,willow/new_098.wav,New trigger,,Mates,After finally getting out after three attempts,new_098,new_098,willow,female
+ACE,save,Saved it like a true professional.,ace/game_012.wav,Live,,"Mates, Corporate, Family",Good recovery,game_012,game_012,ace,male
+NUTWORTH,save,Just like we drew it up.,nutworth/game_080.wav,Live,,"Mates, Corporate, Family",save,game_080,game_080,nutworth,male
+TANK,save,Back in business!,tank/game_079.wav,Live,,"Mates, Corporate, Family",save,game_079,game_079,tank,male
+WILLOW,scoreAsked,Depends. Are we counting the banter or just the golf?,willow/new_129.wav,New trigger,,Mates,"Someone asks ""who's winning?""",new_129,new_129,willow,female
+RUSTY,setStakes,Let’s play for something small — like your pride or a round of beers.,rusty/game_043.wav,Guide only,,Mates,Setting the stakes,game_043,game_043,rusty,male
+TANK,setStakes,"Let's keep it small—a slab or your dignity, dealer's choice.",tank/new_035.wav,New trigger,,Mates,Set stakes,new_035,new_035,tank,male
+NUTWORTH,shank,That's called a 'strategic redirect.',nutworth/new_029.wav,New trigger,,Mates,After a shank,new_029,new_029,nutworth,male
+NUTWORTH,shank,That's not a shank—it's a strategic redirect.,nutworth/new_069.wav,New trigger,,Mates,Shank,new_069,new_069,nutworth,male
+RUSTY,short,Ran out of petrol.,rusty/game_062.wav,Live,,"Mates, Corporate, Family",short,game_062,game_062,rusty,male
+ACE,short,You’re still away.,ace/game_006.wav,Live,,Mates,Short putt missed,game_006,game_006,ace,male
+ACE,short,Did you hit it with your purse?,ace/game_039.wav,Live,,Mates,Left it short,game_039,game_039,ace,male
+ACE,short,Someone left the handbrake on.,ace/game_064.wav,Live,,"Mates, Corporate, Family",short,game_064,game_064,ace,male
+NUTWORTH,short,Just needed one more revolution.,nutworth/game_063.wav,Live,,"Mates, Corporate, Family",short,game_063,game_063,nutworth,male
+NUTWORTH,short,Let’s pencil in a follow-up.,nutworth/game_113.wav,Live,,Corporate,Short putt,game_113,game_113,nutworth,male
+TANK,short,Does your husband play?,tank/game_016.wav,Live,,Mates,Slow putt,game_016,game_016,tank,male
+PIP,short,One acorn short of a picnic.,pip/game_112.wav,Live,,Family,Short putt,game_112,game_112,pip,female
+RUSTY,sidewaysRecovery,I'm not going backwards. I'm taking the scenic route to the green.,rusty/new_092.wav,New trigger,,Mates,Playing out sideways,new_092,new_092,rusty,male
+RUSTY,slice,There’s a fairway over there somewhere.,rusty/game_085.wav,Live,,"Mates, Corporate, Family",slice,game_085,game_085,rusty,male
+NUTWORTH,slice,That’s a very wide right turn.,nutworth/game_086.wav,Live,,"Mates, Corporate, Family",slice,game_086,game_086,nutworth,male
+WILLOW,slice,Just taking the scenic route to the pin.,willow/game_034.wav,Live,,"Mates, Corporate, Family",Slicing right,game_034,game_034,willow,female
+RUSTY,slow,"Any day now, mate — the greens are growing.",rusty/game_025.wav,Live,,"Mates, Family",Taking forever,game_025,game_025,rusty,male
+RUSTY,slow,I could grow an oak tree in this time.,rusty/game_119.wav,Live,,Family,Waiting,game_119,game_119,rusty,male
+ACE,slow,"Take one more practice swing, I don’t think the grass heard you.",ace/game_027.wav,Live,,Mates,Long pre-shot routine,game_027,game_027,ace,male
+NUTWORTH,slow,Shall we set up a meeting to discuss the swing?,nutworth/game_120.wav,Live,,Corporate,Waiting,game_120,game_120,nutworth,male
+NUTWORTH,slowGroup,I think they’re reading the green in Braille.,nutworth/game_026.wav,Guide only,,Mates,Slow group ahead,game_026,game_026,nutworth,male
+NUTWORTH,slowOpponentPutt,Take your time. We've got all day. Literally. The sun's still up.,nutworth/new_112.wav,New trigger,,Mates,A mate takes forever to line up a putt,new_112,new_112,nutworth,male
+WILLOW,swingAdvice,My advice? Lower your expectations. Works for me.,willow/new_121.wav,New trigger,,Mates,Someone asks for advice on their swing,new_121,new_121,willow,female
+ACE,swingSpeed,Flat out like a lizard drinking—and that's just my swing speed.,ace/new_077.wav,New trigger,,Mates,Swing speed,new_077,new_077,ace,male
+PIP,takeMulligan,I'm invoking the 'first one didn't count' clause. It's in the bylaws.,pip/new_020.wav,New trigger,,Mates,Taking a mulligan without asking,new_020,new_020 new_061,pip,female
+WILLOW,teeThoughts,Usually nothing. Occasionally lunch.,willow/new_111.wav,New trigger,,Mates,Someone asks what you're thinking on the tee,new_111,new_111,willow,female
+RUSTY,threePutt,I was just checking if the hole was still there. Twice.,rusty/new_030.wav,New trigger,,Mates,A three-putt,new_030,new_030,rusty,male
+TANK,threePutt,I was just checking the hole was still there. Twice.,tank/new_070.wav,New trigger,,Mates,Three putt,new_070,new_070,tank,male
+RUSTY,tough,We got there in the end.,rusty/game_111.wav,Live,,"Mates, Corporate, Family",tough,game_111,game_111,rusty,male
+WILLOW,tough,Let’s turn the page on that one.,willow/game_110.wav,Live,,"Mates, Corporate, Family",tough,game_110,game_110,willow,female
+NUTWORTH,trapped,Found the sand again. Very consistent.,nutworth/game_060.wav,Live,,"Mates, Corporate, Family",trapped,game_060,game_060,nutworth,male
+NUTWORTH,trapped,Just checking the sand quality. Very gritty. Would not recommend.,nutworth/new_085.wav,New line • existing trigger,,Mates,Leaving it in the bunker,new_085,new_085,nutworth,male
+TANK,trapped,You building a castle in there or playing golf?,tank/game_005.wav,Live,,Mates,Bunker struggles,game_005,game_005,tank,male
+TANK,trapped,At least I’m getting my beach time in today.,tank/game_036.wav,Live,sand,"Mates, Corporate, Family",Bunker,game_036,game_036,tank,male
+TANK,trapped,I think I live here now.,tank/game_061.wav,Live,,"Mates, Corporate, Family",trapped,game_061,game_061,tank,male
+RUSTY,tree,Just feeding the local koalas.,rusty/game_015.wav,Live,,"Mates, Family",Caught in a tree,game_015,game_015,rusty,male
+RUSTY,tree,Might leave that one for the cousins.,rusty/game_070.wav,Live,,"Mates, Corporate, Family",tree,game_070,game_070,rusty,male
+RUSTY,tree,I'm not lost—I'm exploring alternative routes.,rusty/new_012.wav,New line • existing trigger,,Mates,A drive into the trees,new_012,new_012 new_052,rusty,male
+PIP,tree,Found the family tree.,pip/game_069.wav,Live,,"Mates, Corporate, Family",tree,game_069,game_069,pip,female
+RUSTY,warmupExcuse,"It's the eighth hole, mate. That's not a warm-up. That's a recovery mission.",rusty/new_128.wav,New trigger,,Mates,"A mate says ""I'm warming up.""",new_128,new_128,rusty,male
+RUSTY,water,Looks like it took a crisp bounce off a fish.,rusty/game_004.wav,Live,,"Mates, Family",Splash,game_004,game_004,rusty,male
+RUSTY,water,That pond owes me a sleeve of balls.,rusty/game_056.wav,Live,,"Mates, Corporate, Family",water,game_056,game_056,rusty,male
+NUTWORTH,water,Good depth. Wrong sport.,nutworth/game_057.wav,Live,,"Mates, Corporate, Family",water,game_057,game_057,nutworth,male
+NUTWORTH,water,I’ll file that under liquid assets.,nutworth/game_114.wav,Live,,Corporate,Water,game_114,game_114,nutworth,male
+PIP,water,There goes my swimming lesson.,pip/game_055.wav,Live,,"Mates, Corporate, Family",water,game_055,game_055,pip,female
+RUSTY,windComplaint,The wind's fine. It's your swing that's got a mind of its own.,rusty/new_117.wav,New trigger,,Mates,Someone complains about the wind,new_117,new_117,rusty,male
+ACE,winLongestDrive,Write my name down. In pen. The kind that doesn't erase.,ace/new_013.wav,New trigger,,Mates,Nailing the longest drive,new_013,new_013,ace,male
+ACE,winLongestDrive,Write my name down. In pen. The kind that doesn't rub out.,ace/new_050.wav,New trigger,,Mates,Win longest drive,new_050,new_050,ace,male
+NUTWORTH,wood,Pure course management.,nutworth/game_035.wav,Live,,"Mates, Corporate, Family",Tree rebound,game_035,game_035,nutworth,male
+TANK,wood,Nice pass. The tree sent it straight back.,tank/game_071.wav,Live,,"Mates, Corporate, Family",wood,game_071,game_071,tank,male
+WILLOW,wood,A little help from the locals.,willow/game_072.wav,Live,,"Mates, Corporate, Family",wood,game_072,game_072,willow,female

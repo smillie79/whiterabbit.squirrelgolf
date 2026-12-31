@@ -1,0 +1,45 @@
+﻿character,trigger,text,file,status,other_triggers,audience,cue,id,sources,voice_key,base_voice
+RUSTY,badWeather,Perfect golf weather—for ducks and blokes who've already lost their money.,rusty/new_071.wav,New trigger,,Mates,Bad weather,new_071,new_071,rusty,male
+RUSTY,bigBet,I'll play for that—but only because my wife already knows I'm irresponsible.,rusty/new_007.wav,New trigger,,Mates,A big-money bet offer,new_007,new_007,rusty,male
+RUSTY,blameClubs,"It's not the arrow, mate. It's the bloke holding it.",rusty/new_122.wav,New trigger,,Mates,A mate blames their clubs,new_122,new_122,rusty,male
+RUSTY,bush,I’m not looking for my ball anymore — I’m just harvesting whatever’s in here.,rusty/game_020.wav,Live,,"Mates, Family",Searching in the scrub,game_020,game_020,rusty,male
+RUSTY,bush,"I’m not lost, I’m just exploring parts of the course the architect forgot about.",rusty/game_037.wav,Live,,"Mates, Corporate, Family",Searching the bush,game_037,game_037,rusty,male
+RUSTY,bush,I know a shortcut through these bushes.,rusty/game_076.wav,Live,,"Mates, Corporate, Family",bush,game_076,game_076,rusty,male
+RUSTY,bush,"That went bush. Not to worry, the kangaroos'll kick it back.",rusty/new_079.wav,New line • existing trigger,,Mates,Bush,new_079,new_079,rusty,male
+RUSTY,chunk,I was aiming for the seniors' tees—mission accomplished.,rusty/new_047.wav,New line • existing trigger,,Mates,Chunk,new_047,new_047,rusty,male
+RUSTY,fairway,Short grass. Happy days.,rusty/game_102.wav,Live,,"Mates, Corporate, Family",fairway,game_102,game_102,rusty,male
+RUSTY,firstTee,"No worries, she'll be right—famous last words on the first tee.",rusty/new_075.wav,New trigger,,Mates,First tee,new_075,new_075,rusty,male
+RUSTY,frontNine,The first nine holes were just a warm-up for the back nine.,rusty/game_030.wav,Guide only,,Mates,Bad front nine,game_030,game_030,rusty,male
+RUSTY,great,How good was that?,rusty/game_096.wav,Live,,"Mates, Corporate, Family",great,game_096,game_096,rusty,male
+RUSTY,high,That cleared the treetops!,rusty/game_091.wav,Live,,"Mates, Corporate, Family",high,game_091,game_091,rusty,male
+RUSTY,intro,"Oi, mate! Watch this little ripper.",rusty/intro_rusty.wav,Fixed intro,,"Mates, Corporate, Family",First confirmed selection or Test voice,intro_rusty,intro_rusty,rusty,male
+RUSTY,missFairwayWide,I'm playing a different hole—one with better scenery.,rusty/new_016.wav,New trigger,,Mates,Missing the fairway by a mile,new_016,new_016,rusty,male
+RUSTY,missGreen,"Technically, I’m still nearest the pin on the next hole over.",rusty/game_050.wav,Live,,Mates,Missing the green,game_050,game_050 new_054,rusty,male
+RUSTY,opener,Mind if I play through? Looks like you’re camping here.,rusty/game_001.wav,Live,,Mates,Tee box,game_001,game_001,rusty,male
+RUSTY,opponentShortMiss,That's why we don't give gimmes—character building.,rusty/new_021.wav,New trigger,,Mates,Someone misses a short putt,new_021,new_021 new_062,rusty,male
+RUSTY,opponentShortMiss,"That's why we don't give gimmes. Character building, isn't it?",rusty/new_110.wav,New trigger,,Mates,A mate misses a two-footer,new_110,new_110,rusty,male
+RUSTY,paidMulligan,Consider that a small donation to the clubhouse bar tab.,rusty/game_053.wav,Guide only,,Mates,Paid mulligan,game_053,game_053 new_059,rusty,male
+RUSTY,rakeIn,"Time to smooth things over. The sand, not my round.",rusty/new_096.wav,New trigger,,Mates,Walking into the bunker with a rake,new_096,new_096,rusty,male
+RUSTY,recoveryHoleOut,Even a blind chook finds a grain now and then. Don't tell anyone.,rusty/new_101.wav,New trigger,,Mates,A recovery that hits the flag and drops in,new_101,new_101,rusty,male
+RUSTY,recoveryTree,I'll take that as a sign the trees wanted some company.,rusty/new_086.wav,New trigger,,Mates,Hitting a recovery shot into the trees,new_086,new_086,rusty,male
+RUSTY,refuseBet,I don't gamble on golf. I just accept donations.,rusty/new_042.wav,New trigger,,Mates,Refuse bet,new_042,new_042,rusty,male
+RUSTY,rough,Looks like you’re playing from the cheap seats.,rusty/game_009.wav,Live,,"Mates, Corporate",Tough lie,game_009,game_009,rusty,male
+RUSTY,rough,We’re going cross-country.,rusty/game_073.wav,Live,,"Mates, Corporate, Family",rough,game_073,game_073,rusty,male
+RUSTY,roughRound,I'm not playing badly—I'm exploring the course's hidden features.,rusty/new_066.wav,New line • existing trigger,,Mates,Rough round,new_066,new_066,rusty,male
+RUSTY,round,Same time next week? I'll bring my A-game and you bring your wallet.,rusty/new_034.wav,New line • existing trigger,,Mates,Finishing a round,new_034,new_034 new_074 new_135,rusty,male
+RUSTY,sand,That's not a sand trap—that's a beach holiday I didn't book.,rusty/new_080.wav,New line • existing trigger,,Mates,Hitting into a bunker,new_080,new_080,rusty,male
+RUSTY,setStakes,Let’s play for something small — like your pride or a round of beers.,rusty/game_043.wav,Guide only,,Mates,Setting the stakes,game_043,game_043,rusty,male
+RUSTY,short,Ran out of petrol.,rusty/game_062.wav,Live,,"Mates, Corporate, Family",short,game_062,game_062,rusty,male
+RUSTY,sidewaysRecovery,I'm not going backwards. I'm taking the scenic route to the green.,rusty/new_092.wav,New trigger,,Mates,Playing out sideways,new_092,new_092,rusty,male
+RUSTY,slice,There’s a fairway over there somewhere.,rusty/game_085.wav,Live,,"Mates, Corporate, Family",slice,game_085,game_085,rusty,male
+RUSTY,slow,"Any day now, mate — the greens are growing.",rusty/game_025.wav,Live,,"Mates, Family",Taking forever,game_025,game_025,rusty,male
+RUSTY,slow,I could grow an oak tree in this time.,rusty/game_119.wav,Live,,Family,Waiting,game_119,game_119,rusty,male
+RUSTY,threePutt,I was just checking if the hole was still there. Twice.,rusty/new_030.wav,New trigger,,Mates,A three-putt,new_030,new_030,rusty,male
+RUSTY,tough,We got there in the end.,rusty/game_111.wav,Live,,"Mates, Corporate, Family",tough,game_111,game_111,rusty,male
+RUSTY,tree,Just feeding the local koalas.,rusty/game_015.wav,Live,,"Mates, Family",Caught in a tree,game_015,game_015,rusty,male
+RUSTY,tree,Might leave that one for the cousins.,rusty/game_070.wav,Live,,"Mates, Corporate, Family",tree,game_070,game_070,rusty,male
+RUSTY,tree,I'm not lost—I'm exploring alternative routes.,rusty/new_012.wav,New line • existing trigger,,Mates,A drive into the trees,new_012,new_012 new_052,rusty,male
+RUSTY,warmupExcuse,"It's the eighth hole, mate. That's not a warm-up. That's a recovery mission.",rusty/new_128.wav,New trigger,,Mates,"A mate says ""I'm warming up.""",new_128,new_128,rusty,male
+RUSTY,water,Looks like it took a crisp bounce off a fish.,rusty/game_004.wav,Live,,"Mates, Family",Splash,game_004,game_004,rusty,male
+RUSTY,water,That pond owes me a sleeve of balls.,rusty/game_056.wav,Live,,"Mates, Corporate, Family",water,game_056,game_056,rusty,male
+RUSTY,windComplaint,The wind's fine. It's your swing that's got a mind of its own.,rusty/new_117.wav,New trigger,,Mates,Someone complains about the wind,new_117,new_117,rusty,male

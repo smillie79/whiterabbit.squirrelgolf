@@ -1,0 +1,266 @@
+﻿source,id,trigger,cue,text
+intro_ace,intro_ace,intro,First confirmed selection or Test voice,"Heads up! Big stick, tiny paws."
+intro_nutworth,intro_nutworth,intro,First confirmed selection or Test voice,"Hmm. Wind, slope… yes. Definitely a tree."
+intro_tank,intro_tank,intro,First confirmed selection or Test voice,"Right! Stand back, little nuts."
+intro_pip,intro_pip,intro,First confirmed selection or Test voice,"Quick, quick! Last one there’s a pine cone!"
+intro_willow,intro_willow,intro,First confirmed selection or Test voice,"Easy, now. A little flick of the tail."
+intro_rusty,intro_rusty,intro,First confirmed selection or Test voice,"Oi, mate! Watch this little ripper."
+game_001,game_001,opener,Tee box,Mind if I play through? Looks like you’re camping here.
+game_002,game_002,chunk,Chunked drive,Still your turn.
+game_003,game_003,high,Skyed shot,Did that come down with ice on it?
+game_004,game_004,water,Splash,Looks like it took a crisp bounce off a fish.
+game_005,game_005,trapped,Bunker struggles,You building a castle in there or playing golf?
+game_006,game_006,short,Short putt missed,You’re still away.
+game_007,game_007,eight,Eight on a hole,Put me down for a snowman.
+game_008,game_008,bad,Bad shot,That’s why they call it ‘golf’ — all the other four-letter words were taken.
+game_009,game_009,rough,Tough lie,Looks like you’re playing from the cheap seats.
+game_010,game_010,lip,Lip-out,That took a tour of the facilities and decided not to stay.
+game_011,game_011,long,Long walk,At least we’re getting our steps in.
+game_012,game_012,save,Good recovery,Saved it like a true professional.
+game_013,game_013,holiday,Sandy round,I spent most of the day in the sand — felt like a holiday.
+game_014,game_014,first,First tee mulligan,That was just a practice swing with a ball.
+game_015,game_015,tree,Caught in a tree,Just feeding the local koalas.
+game_016,game_016,short,Slow putt,Does your husband play?
+game_017,game_017,lucky,Member’s bounce,Member’s bounce!
+game_018,game_018,bad,Terrible swing,"I’m not saying I’m bad, but the course ranger just asked me to leave."
+game_019,game_019,lucky,Lucky shot,Better to be lucky than good.
+game_020,game_020,bush,Searching in the scrub,I’m not looking for my ball anymore — I’m just harvesting whatever’s in here.
+game_021,game_021,lost,Calling off the search,"Forget it, that ball belongs to the course now."
+game_022,game_022,foundOtherBall,Finding someone else’s Pro V1,"Good news, I found a brand new ball. Bad news, it’s not mine."
+game_023,game_023,lost water,Dropping a new ball,This one has a better personality anyway.
+game_024,game_024,opener,Waiting on the tee,Should we order lunch while they line up that six-footer?
+game_025,game_025,slow,Taking forever,"Any day now, mate — the greens are growing."
+game_026,game_026,slowGroup,Slow group ahead,I think they’re reading the green in Braille.
+game_027,game_027,slow,Long pre-shot routine,"Take one more practice swing, I don’t think the grass heard you."
+game_028,game_028,roughRound,Rough scorecard,"My handicap isn’t a number, it’s a cry for help."
+game_029,game_029,buyDrinks,First round,"I played terrible, so I’m drinking to forget. You played great, so you’re drinking to celebrate."
+game_030,game_030,frontNine,Bad front nine,The first nine holes were just a warm-up for the back nine.
+game_031,game_031,round,Closing out the day,Same time next week? I’ve got more balls to donate.
+game_032,game_032,first,Nervous swing,Just warming up the turf for everyone behind us.
+game_033,game_033,chunk,Topped shot,Great worm-burner — no birds were harmed in that shot.
+game_034,game_034,slice,Slicing right,Just taking the scenic route to the pin.
+game_035,game_035,wood,Tree rebound,Pure course management.
+game_036,game_036,trapped sand,Bunker,At least I’m getting my beach time in today.
+game_037,game_037,bush,Searching the bush,"I’m not lost, I’m just exploring parts of the course the architect forgot about."
+game_038,game_038,lost,Lost ball,That one’s officially a donation to the local wildlife.
+game_039,game_039,short,Left it short,Did you hit it with your purse?
+game_040,game_040,past,Long putt,"Good speed, wrong country."
+game_041,game_041,roughRound,Tallying the score,I didn’t play golf today — I went for a long walk and occasionally swung a stick in anger.
+game_042,game_042,roughRound,Ordering drinks,First round’s on whoever had the most fun — which by stroke count was definitely me.
+game_043,game_043,setStakes,Setting the stakes,Let’s play for something small — like your pride or a round of beers.
+game_044,game_044,press,Calling a press,Double or nothing on the back nine? My game only wakes up after lunch.
+game_045,game_045,negotiateStrokes,Asking for strokes,"I’ll give you two strokes a side, plus emotional support."
+game_046,game_046,riskyBet,Risky bet,You’re writing cheques your short game can’t cash.
+game_047,game_047,long,Crushing a drive,Good luck beating that — bring a packed lunch if you’re walking past it.
+game_048,game_048,chunk,Poor tee shot,Just setting a realistic benchmark for everyone else.
+game_049,game_049,close,Close on a par 3,"Put your wallets away, boys, the tape measure stays in the bag."
+game_050,game_050,missGreen,Missing the green,"Technically, I’m still nearest the pin on the next hole over."
+game_051,game_051,gimme,Generous gimme,That’s inside the leather — if we’re using a broomstick.
+game_052,game_052,gimme,Denying a short putt,"I’d love to give you that, mate, but I really want to see you earn it."
+game_053,game_053,paidMulligan,Paid mulligan,Consider that a small donation to the clubhouse bar tab.
+game_054,game_054,collectDrinks,Collecting at the 19th,Thanks for sponsoring today’s beers — same handicaps next week?
+game_055,game_055,water,water,There goes my swimming lesson.
+game_056,game_056,water,water,That pond owes me a sleeve of balls.
+game_057,game_057,water,water,Good depth. Wrong sport.
+game_058,game_058,sand,sand,I should’ve packed a bucket and spade.
+game_059,game_059,sand,sand,Anyone bring a beach towel?
+game_060,game_060,trapped,trapped,Found the sand again. Very consistent.
+game_061,game_061,trapped,trapped,I think I live here now.
+game_062,game_062,short,short,Ran out of petrol.
+game_063,game_063,short,short,Just needed one more revolution.
+game_064,game_064,short,short,Someone left the handbrake on.
+game_065,game_065,past,past,Save that pace for the next tee.
+game_066,game_066,past,past,That one’s got a train to catch.
+game_067,game_067,lip,lip,It had a look. Didn’t like the rent.
+game_068,game_068,lip,lip,Right round the rim!
+game_069,game_069,tree,tree,Found the family tree.
+game_070,game_070,tree,tree,Might leave that one for the cousins.
+game_071,game_071,wood,wood,Nice pass. The tree sent it straight back.
+game_072,game_072,wood,wood,A little help from the locals.
+game_073,game_073,rough,rough,We’re going cross-country.
+game_074,game_074,rough,rough,That grass is taller than I am.
+game_075,game_075,bush,bush,Anyone see where I parked the ball?
+game_076,game_076,bush,bush,I know a shortcut through these bushes.
+game_077,game_077,lost,lost,"If anyone asks, it was a practice ball."
+game_078,game_078,lost,lost,Last seen heading for the coast.
+game_079,game_079,save,save,Back in business!
+game_080,game_080,save,save,Just like we drew it up.
+game_081,game_081,close,close,I could tap that in with my tail.
+game_082,game_082,close,close,Almost in the tin!
+game_083,game_083,lucky,lucky,We’ll take that.
+game_084,game_084,lucky,lucky,A little luck never hurt.
+game_085,game_085,slice,slice,There’s a fairway over there somewhere.
+game_086,game_086,slice,slice,That’s a very wide right turn.
+game_087,game_087,chunk,chunk,Good news. I can still see it.
+game_088,game_088,chunk,chunk,"A very short walk, then."
+game_089,game_089,long,long,That one needs a boarding pass!
+game_090,game_090,long,long,Send me a postcard when you land.
+game_091,game_091,high,high,That cleared the treetops!
+game_092,game_092,high,high,Tell the clouds I said hello.
+game_093,game_093,gimme,gimme,Nearly home.
+game_094,game_094,gimme,gimme,Just a little nudge now.
+game_095,game_095,great,great,That’s one for the highlight reel!
+game_096,game_096,great,great,How good was that?
+game_097,game_097,par,par,All square on that one.
+game_098,game_098,par,par,Right on the money.
+game_099,game_099,round,round,Clubs away. Time for a snack.
+game_100,game_100,round,round,See you at the first tee tomorrow!
+game_101,game_101,fairway,fairway,Centre cut. Lovely.
+game_102,game_102,fairway,fairway,Short grass. Happy days.
+game_103,game_103,fairway,fairway,That’ll do nicely.
+game_104,game_104,fairway,fairway,Straight down the middle.
+game_105,game_105,green,green,We’re on the dance floor.
+game_106,game_106,green,green,Time to bring out the putter.
+game_107,game_107,green,green,Now for the delicate bit.
+game_108,game_108,bogey,bogey,One over. We’ll get it back.
+game_109,game_109,bogey,bogey,Nearly had par there.
+game_110,game_110,tough,tough,Let’s turn the page on that one.
+game_111,game_111,tough,tough,We got there in the end.
+game_112,game_112,short,Short putt,One acorn short of a picnic.
+game_113,game_113,short,Short putt,Let’s pencil in a follow-up.
+game_114,game_114,water,Water,I’ll file that under liquid assets.
+game_115,game_115,rough,Rough,Who planted a forest in my fairway?
+game_116,game_116,round,Round complete,That’s a wrap. Who packed the acorns?
+game_117,game_117,round,Round complete,Meeting adjourned. Same time next week?
+game_118,game_118,close,Close approach,Almost saved us a putt!
+game_119,game_119,slow,Waiting,I could grow an oak tree in this time.
+game_120,game_120,slow,Waiting,Shall we set up a meeting to discuss the swing?
+game_121,game_121,ace,Hole in one,One swing. No witnesses. Typical.
+game_122,game_122,great,Under par,That one’s going on the fridge.
+game_123,game_123,par,Par,Right on the nut.
+game_124,game_124,high,High ball,Wave to the birds for me!
+new_001,new_001,declinePress,Declining a press,"I'd love to take your money twice, but I'm already busy spending it once."
+new_002,new_002,pressAfterBirdie,Someone wants to press after a birdie,Easy there—one good hole doesn't make you a bookie.
+new_003,new_003,negotiateStrokes,Negotiating strokes on the first tee,"Let's be honest, you need shots and I need therapy."
+new_004,new_004,opponentBoasts,A confident opponent,I've seen your swing. Confidence is a hell of a drug.
+new_005,new_005,collectBet,Settling up at the end,Hand it over slow—I want to feel the regret.
+new_006,new_006,renegotiateBet,Someone tries to renegotiate a bet,"The bet was locked on the first tee, not in your imagination."
+new_007,new_007,bigBet,A big-money bet offer,I'll play for that—but only because my wife already knows I'm irresponsible.
+new_008,new_008,refuseBet,Refusing a side bet,I don't gamble on golf. I just take donations.
+new_009,new_009,fairway,A drive that finds the fairway,"That's not a drive, that's a statement."
+new_010,new_010,chunk,A drive that goes nowhere,I was aiming for the senior tees—mission accomplished.
+new_011,new_011,outdriven,Someone else outdrives you,"Enjoy it. That's the highlight of your round, and we both know it."
+new_012,new_012,tree,A drive into the trees,I'm not lost—I'm exploring alternative routes.
+new_013,new_013,winLongestDrive,Nailing the longest drive,Write my name down. In pen. The kind that doesn't erase.
+new_014,new_014,chunk,A tee shot that barely moves,That's what we call a 'gentleman's start.'
+new_015,new_015,driveDistance,Someone asks how far your drive went,Far enough that you should stop asking questions.
+new_016,new_016,missFairwayWide,Missing the fairway by a mile,I'm playing a different hole—one with better scenery.
+new_017,new_017,longGimme,Someone asks for a gimme from twelve feet,That's not inside the leather—that's inside the parking lot.
+new_018,new_018,offerGimme,Offering a gimme,Pick it up. I'm feeling generous and you're looking fragile.
+new_019,new_019,refuseMulligan,Refusing a mulligan request,Mulligans are for practice rounds and broken promises.
+new_020,new_020,takeMulligan,Taking a mulligan without asking,I'm invoking the 'first one didn't count' clause. It's in the bylaws.
+new_021,new_021,opponentShortMiss,Someone misses a short putt,That's why we don't give gimmes—character building.
+new_022,new_022,payBet,Paying up,Here's your money. Now I know how it feels to fund someone's retirement.
+new_023,new_023,avoidPayment,Someone tries to avoid paying,"The scorecard doesn't lie, and neither does my memory."
+new_024,new_024,collectBet,Collecting winnings,"I'll take that in cash, card, or a round of drinks with a sincere apology."
+new_025,new_025,firstTee,First tee nerves,My handicap is 18. My confidence is scratch. My anxiety is off the charts.
+new_026,new_026,roughRound,A bad round,I'm not playing badly—I'm just exploring the course's hidden features.
+new_027,new_027,goodRound,A good round,Don't tell anyone. I have a reputation for mediocrity to protect.
+new_028,new_028,handicapAsked,Someone asks your handicap,"Golf, mostly."
+new_029,new_029,shank,After a shank,That's called a 'strategic redirect.'
+new_030,new_030,threePutt,A three-putt,I was just checking if the hole was still there. Twice.
+new_031,new_031,badWeather,Weather turns bad,Perfect golf weather—for ducks and people who already lost their money.
+new_032,new_032,courseComplaint,Someone complains about the course,The course is fine. It's the golfer who needs a tune-up.
+new_033,new_033,lucky,A lucky bounce,I'd like to thank the tree for its assistance and my opponent for his silence.
+new_034,new_034,round,Finishing a round,Same time next week? I'll bring my A-game and you bring your wallet.
+new_035,new_035,setStakes,Set stakes,"Let's keep it small—a slab or your dignity, dealer's choice."
+new_036,new_036,press,Press,Double or nothing on the back nine? I'm a slow starter and a fast liar.
+new_037,new_037,negotiateStrokes,Negotiate strokes,"You want strokes? Fair dinkum, I'll give you two a side and a shoulder to cry on."
+new_038,new_038,riskyBet,Risky bet,"You're writing cheques your short game can't cash, mate."
+new_039,new_039,pressAfterPar,Press after par,Easy on the press—one lucky par doesn't make you a bookie.
+new_040,new_040,acceptBet,Accept bet,"I'll take your money, but I won't enjoy it. Actually, I will."
+new_041,new_006,renegotiateBet,Renegotiate bet,"The bet was locked on the first tee, not in your imagination."
+new_042,new_042,refuseBet,Refuse bet,I don't gamble on golf. I just accept donations.
+new_043,new_043,collectBet,Collect bet,Settle up slow—I want to savour the look on your face.
+new_044,new_044,nextHandicaps,Next handicaps,"Same handicaps next week? Yeah, righto."
+new_045,game_047,long,Long,Good luck beating that—bring a packed lunch if you're walking past it.
+new_046,new_009,fairway,Fairway,"That's not a drive, that's a statement."
+new_047,new_047,chunk,Chunk,I was aiming for the seniors' tees—mission accomplished.
+new_048,game_048,chunk,Chunk,Just setting a realistic benchmark for everyone else.
+new_049,new_049,opponentMissFairway,Opponent miss fairway,"Fairway's over there, mate—just thought I'd mention it."
+new_050,new_050,winLongestDrive,Win longest drive,Write my name down. In pen. The kind that doesn't rub out.
+new_051,new_051,chunk,Chunk,That's what we call a gentle start—very gentle.
+new_052,new_012,tree,Tree,"I'm not lost, I'm exploring alternative routes."
+new_053,game_049,close,Close,"Put your wallets away, boys—the tape measure stays in the bag."
+new_054,game_050,missGreen,Miss green,Technically I'm still nearest the pin on the next hole over.
+new_055,game_051,gimme,Gimme,That's inside the leather—if we're using a broomstick.
+new_056,new_056,offerGimme,Offer gimme,"Pick it up, mate, I'm feeling generous and you're looking fragile."
+new_057,new_057,gimme,Gimme,"I'd love to give you that, but I really want to see you earn it."
+new_058,new_019,refuseMulligan,Refuse mulligan,Mulligans are for practice rounds and broken promises.
+new_059,game_053,paidMulligan,Paid mulligan,Consider that a small donation to the clubhouse bar tab.
+new_060,new_060,longGimme,Long gimme,That's not inside the leather—that's inside the car park.
+new_061,new_020,takeMulligan,Take mulligan,I'm invoking the 'first one didn't count' clause. It's in the bylaws.
+new_062,new_021,opponentShortMiss,Opponent short miss,That's why we don't give gimmes—character building.
+new_063,game_054,collectDrinks,Collect drinks,Thanks for sponsoring today's beers—same handicaps next week?
+new_064,new_022,payBet,Pay bet,Here's your money. Now I know how it feels to fund someone's retirement.
+new_065,new_065,firstTee,First tee,My handicap's 18. My confidence is scratch. My anxiety's off the charts.
+new_066,new_066,roughRound,Rough round,I'm not playing badly—I'm exploring the course's hidden features.
+new_067,new_067,goodRound,Good round,Don't tell anyone I played well. I've got a reputation for mediocrity to protect.
+new_068,new_028,handicapAsked,Someone asks your handicap,"meone asks your handicap? 'Golf, mostly.'"
+new_069,new_069,shank,Shank,That's not a shank—it's a strategic redirect.
+new_070,new_070,threePutt,Three putt,I was just checking the hole was still there. Twice.
+new_071,new_071,badWeather,Bad weather,Perfect golf weather—for ducks and blokes who've already lost their money.
+new_072,new_032,courseComplaint,Course complaint,The course is fine. It's the golfer who needs a tune-up.
+new_073,new_073,lucky,Lucky,I'd like to thank that tree for its assistance and my opponent for his silence.
+new_074,new_034,round,Round,Same time next week? I'll bring my A-game and you bring your wallet.
+new_075,new_075,firstTee,First tee,"No worries, she'll be right—famous last words on the first tee."
+new_076,new_076,firstTee,First tee,I'm not here to win. I'm here to make everyone else feel better about themselves.
+new_077,new_077,swingSpeed,Swing speed,Flat out like a lizard drinking—and that's just my swing speed.
+new_078,new_078,lucky,Lucky,You beauty! Even a blind chook finds a grain now and then.
+new_079,new_079,bush,Bush,"That went bush. Not to worry, the kangaroos'll kick it back."
+new_080,new_080,sand,Hitting into a bunker,That's not a sand trap—that's a beach holiday I didn't book.
+new_081,new_081,bunkerDepth,Someone asks how deep the bunker is,Deep enough to lose a small child and your sense of humour.
+new_082,new_082,pluggedLie,A fried-egg lie,Great. My ball's found the one spot in this bunker with a mortgage.
+new_083,new_083,sandFirstEscape,Escaping the sand first try,Out in one—someone write that down before I ruin it.
+new_084,new_084,sandLateEscape,Escaping the sand... eventually,"I wasn't stuck, I was doing sand art."
+new_085,new_085,trapped,Leaving it in the bunker,Just checking the sand quality. Very gritty. Would not recommend.
+new_086,new_086,recoveryTree,Hitting a recovery shot into the trees,I'll take that as a sign the trees wanted some company.
+new_087,new_087,punchOut,Punching out to the fairway,"Not pretty, but neither's your scorecard."
+new_088,new_088,roughShank,After a shank out of the rough,"That's called a 'strategic redirect.' It's a technique, mate."
+new_089,new_073,recoveryTree,A tree-bound recovery,I'd like to thank that tree for its assistance and my opponent for his silence.
+new_090,new_090,sandClubAsked,Someone asks what club you used out of the sand,The one that came with the most optimism.
+new_091,new_091,bunkerToBunker,Hitting over a bunker and landing in another,I'll have what I ordered—just not where I ordered it.
+new_092,new_092,sidewaysRecovery,Playing out sideways,I'm not going backwards. I'm taking the scenic route to the green.
+new_093,new_093,perfectSandShot,A perfect bunker shot,That's not luck. That's about ten years of embarrassing myself in sand.
+new_094,new_094,sandCompliment,Someone compliments your sand game,"Don't—I've had plenty of practice. Too much, honestly."
+new_095,new_095,pluggedLie,A plugged lie,It's buried deeper than my chances of winning today.
+new_096,new_096,rakeIn,Walking into the bunker with a rake,"Time to smooth things over. The sand, not my round."
+new_097,new_097,rakeOut,Leaving the rake outside the bunker,That's not a penalty—that's just me being tidy.
+new_098,new_098,sandThirdEscape,After finally getting out after three attempts,I'd like to thank the sand for its patience.
+new_099,new_099,recoveryCompliment,"Someone says ""nice recovery.""","Yeah, shame about the shot before it. And the one before that."
+new_100,new_100,flopOverBunker,Hitting a flop shot over a bunker,"High risk, high reward, medium embarrassment."
+new_101,new_101,recoveryHoleOut,A recovery that hits the flag and drops in,Even a blind chook finds a grain now and then. Don't tell anyone.
+new_102,new_102,longSandShot,Staring down a long bunker shot,I've got a good feeling about this. Ignore the last four holes.
+new_103,new_103,sandOvershoot,After a bunker shot goes fifty metres past the green,I was aiming for the next tee. Efficient golf.
+new_104,new_104,sandCompliment,"Someone says ""you're getting good at bunker shots.""","That's not a compliment, mate. That's a diagnosis."
+new_105,new_105,firstTee,"First tee, everyone's watching","Righto, let's get this over with before I sober up."
+new_106,new_106,opponentTop,A mate tops it off the first tee,Good to see you've brought your A-game. Shame it's the A for 'awful.'
+new_107,new_107,latePlayer,Someone's late to the tee,Nice of you to join us. We'd already started mourning your absence.
+new_108,new_108,opponentShank,A mate shanks one into the scrub,"That's going in the highlight reel. The blooper reel, but still a reel."
+new_109,new_109,handicapBoast,Someone brags about their handicap,"Handicap's a number, mate. Yours is a cry for help."
+new_110,new_110,opponentShortMiss,A mate misses a two-footer,"That's why we don't give gimmes. Character building, isn't it?"
+new_111,new_111,teeThoughts,Someone asks what you're thinking on the tee,Usually nothing. Occasionally lunch.
+new_112,new_112,slowOpponentPutt,A mate takes forever to line up a putt,Take your time. We've got all day. Literally. The sun's still up.
+new_113,new_113,phoneRings,Someone's phone goes off mid-backswing,That's a one-shot penalty and a lifetime of grief from me.
+new_114,new_019,refuseMulligan,A mate tries to claim a mulligan,Mulligans are for practice rounds and broken promises.
+new_115,new_115,opponentLosing,Someone's losing badly,"Don't worry, mate. You're not losing—you're donating."
+new_116,new_116,opponentWinsHole,A mate finally wins a hole,Enjoy it. Frame it. Put it on the fridge. It won't happen again.
+new_117,new_117,windComplaint,Someone complains about the wind,The wind's fine. It's your swing that's got a mind of its own.
+new_118,new_118,beerExcuse,"A mate says ""I'm just here for the beers.""","Good, because your golf's not here at all."
+new_119,new_119,opponentBrags,Someone hits a great shot and milks it,"Easy, tiger. One good shot doesn't make you a pro. It makes you lucky."
+new_120,new_120,opponentThreePutt,A mate three-putts,You're not putting. You're conducting a survey of the green.
+new_121,new_121,swingAdvice,Someone asks for advice on their swing,My advice? Lower your expectations. Works for me.
+new_122,new_122,blameClubs,A mate blames their clubs,"It's not the arrow, mate. It's the bloke holding it."
+new_123,new_123,opponentStruggling,Someone's having a shocker,Chin up. You're not playing badly—you're just exploring new ways to be terrible.
+new_124,new_124,hitInto,A mate hits into you,"Oi! I'm right here! You want to lose your money, not my teeth."
+new_125,new_125,rematchThreat,"Someone says ""I'll get you next week.""",I've heard that before. I've got the receipts.
+new_126,new_126,collectBet,A mate pays up,Thanks for the donation. I'll invest it wisely—probably in the bar tab.
+new_127,new_127,opponentLucky,Someone celebrates a lucky bounce,That's not skill. That's the course feeling sorry for you.
+new_128,new_128,warmupExcuse,"A mate says ""I'm warming up.""","It's the eighth hole, mate. That's not a warm-up. That's a recovery mission."
+new_129,new_129,scoreAsked,"Someone asks ""who's winning?""",Depends. Are we counting the banter or just the golf?
+new_130,new_130,opponentRecovery,A mate hits a brilliant recovery,See? There's a golfer in there somewhere. Lock the door before he escapes.
+new_131,new_131,opponentSulks,Someone's sulking after a bad hole,"Don't sulk. It's not a good look on anyone, and it's a terrible look on you."
+new_132,new_132,declineGimme,"A mate says ""I'll give you that one.""",Don't. I want to miss it and earn the banter.
+new_133,new_133,roundAsked,Someone asks if you're having a good round,I'm having a memorable one. That's different.
+new_134,new_134,clubhouseRace,"A mate says ""last one to the clubhouse buys.""","Then you'd better start jogging, mate."
+new_135,new_034,round,At the end of the round,Same time next week? I'll bring my A-game and you bring your wallet.

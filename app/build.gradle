@@ -1,0 +1,35 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'au.com.whiterabbit.acornair'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'whiterabbit.squirrelgolf'
+        minSdk 26
+        targetSdk 35
+        versionCode 2
+        versionName '0.2.0'
+    }
+    if (System.getenv('SQ_KEYSTORE')) {
+        signingConfigs {
+            release {
+                storeFile file(System.getenv('SQ_KEYSTORE'))
+                storePassword System.getenv('SQ_KS_PASS')
+                keyAlias System.getenv('SQ_KS_ALIAS') ?: 'key0'
+                keyPassword System.getenv('SQ_KS_PASS')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (System.getenv('SQ_KEYSTORE')) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+    androidResources { noCompress += ['bin','wav','mp3'] }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
