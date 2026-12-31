@@ -100,6 +100,12 @@ The AAB is written under `app/build/outputs/bundle/release/`.
 
 `.github/workflows/debug.yml` is a manual workflow that runs `bash tests/run.sh`, builds and lints the debug APK, and uploads `Squirrel-Golf-debug` as an artifact.
 
+## Play listing assets
+
+- **App icon (512×512):** `assets/play-icon-512.png`
+- **Feature graphic (1024×500):** `assets/play-feature-graphic-1024x500.png`
+- **Screenshots (7 × 1920×1080):** `assets/screenshots/` — crew select (Rusty and Ace), Barron Bend, Croc Creek, Cane Train, voices/banter panel and course overview.
+
 ## Credits and asset notes
 
 - Mesh/browser code is derived from the project's three.js-based authoring sources; see `app/src/main/assets/three-license.txt` and `web/source/`.
@@ -110,7 +116,8 @@ The AAB is written under `app/build/outputs/bundle/release/`.
 ## Test status
 
 - `bash tests/run.sh`: PASS — voice allowlist/ZIP import, penalties, spin, and all 18 golfer/hole simulations.
-- `./gradlew :app:assembleRelease :app:lintRelease` with the White Rabbit upload key: BUILD SUCCESSFUL for 0.2.1 (versionCode 3) portrait build with 245 bundled voice WAVs; manifest `screenOrientation=portrait` verified; voice assets 245; private S24 APK SHA-256 `d185a640596ca1a4fe0b2b346d1fd48401234e2044afe17cb74475e3fe4c2ae9`.
+- `./gradlew :app:assembleRelease :app:bundleRelease :app:lintRelease` with the White Rabbit upload key: BUILD SUCCESSFUL for 0.2.1 (versionCode 3) public portrait build with 245 bundled voice WAVs; manifest `screenOrientation=portrait`, targetSdk 36, 245 voice assets, no `clubhouse`/MP3 resource in APK or AAB; signed with upload cert `b46d37be7376d7d9d4cfbfaf70839be5cb353ab248d612f0bfca60050d4a6f94`.
+- **Public release artifacts (v0.2.1, voices, no music):** APK SHA-256 `aba709b769d6fbe404b33a5a2b425a5a009ba14b9f789a45af0bd233a5225e09`; AAB SHA-256 `aad0fed7b57a393bb6595c81ad04dc8b73bc0c89f1e1f0130d58406094bc5488`. Private S24 testing APK (with locally supplied music) is archived separately at `/root/squirrel-golf-releases/0.2.1-private-s24/` and is not published.
 - **S24 (SM-S928B, Android 17) on-device check (2026-12-31):** installed 0.2.1 (3); portrait menu and gameplay captured; `dumpsys audio` showed music MediaPlayer started at 44.1 kHz and bundled voice MediaPlayer started at 24 kHz; no MediaPlayer/openFd errors. Private S24 build includes locally supplied music (not public/Play).
-- **Google Play internal testing:** 0.2.0 (versionCode 2) uploaded and `completed` on the `internal` track (2026-12-31); bundle SHA-256 `18eb0edd6c65e8f743a69981841968b9928ae74dbd74a2b376fca9a90f04dcc7`. 0.2.1 not yet uploaded; public production release is pending store listing assets, content declarations and review.
+- **Google Play internal testing:** 0.2.0 (versionCode 2) uploaded and `completed` on the `internal` track (2026-12-31); bundle SHA-256 `18eb0edd6c65e8f743a69981841968b9928ae74dbd74a2b376fca9a90f04dcc7`. 0.2.1 has not been uploaded to Play; public production release is pending store listing assets, content declarations and review.
 - Still to check: tutorial/card/settings overlays in portrait on more screen sizes, full round and resume-after-background, water penalty, and voice import.
