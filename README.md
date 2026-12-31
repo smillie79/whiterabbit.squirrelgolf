@@ -4,8 +4,8 @@ Three holes. Six golfers. One acorn air classic, rebuilt for the browser and nat
 
 - **Website:** <https://games.white-rabbit.com.au/squirrel-golf/>
 - **Play in your browser:** <https://games.white-rabbit.com.au/squirrel-golf/play/>
-- **Google Play package:** `whiterabbit.squirrelgolf` (Play title: Squirrel Golf — release in preparation)
-- **Version:** 0.2.0 (version code 2) · Android 8.0+ · OpenGL ES 3 · landscape
+- **Google Play package:** `whiterabbit.squirrelgolf` (Play title: Squirrel Golf — 0.2.0 (2) is live on internal testing; public store listing in preparation)
+- **Version:** 0.2.0 (version code 2) · Android 8.0+ · targetSdk 36 · OpenGL ES 3 · landscape
 - **Games privacy & terms:** <https://games.white-rabbit.com.au/privacy/> · <https://games.white-rabbit.com.au/terms/>
 
 ## What is in this repository
@@ -65,7 +65,7 @@ The 245-clip pack follows the suggested list (each line assigned to one golfer).
 
 ## Build
 
-Requirements: JDK 17+ (JDK 21 works), Android SDK Platform 35, Build Tools 35.0.0. Gradle wrapper 8.13 is included.
+Requirements: JDK 17+ (JDK 21 works), Android SDK Platform 36, Build Tools 36.0.0. Gradle wrapper 8.13 is included.
 
 ```bash
 export ANDROID_HOME=/path/to/android-sdk
@@ -101,4 +101,6 @@ The AAB is written under `app/build/outputs/bundle/release/`.
 
 - `bash tests/run.sh`: PASS — voice allowlist/ZIP import, penalties, spin, and all 18 golfer/hole simulations.
 - `./gradlew :app:assembleDebug :app:lintDebug`: BUILD SUCCESSFUL (debug APK 0.2.0 with `applicationId whiterabbit.squirrelgolf`).
-- Physical-phone UI/audio/OpenGL checks and the Play release upload are still pending. On-device checklist: launch in airplane mode, rotate the model, start the tutorial, try a putt, trigger a water penalty, finish a round, resume after backgrounding, import a small voice ZIP and check music/effects/voice levels.
+- `./gradlew :app:assembleRelease :app:bundleRelease` with the White Rabbit upload key: signed APK/AAB built, targetSdk 36 verified with bundletool, no `clubhouse.mp3` in the APK.
+- **Google Play internal testing:** 0.2.0 (versionCode 2) uploaded and `completed` on the `internal` track (2026-12-31); bundle SHA-256 `18eb0edd6c65e8f743a69981841968b9928ae74dbd74a2b376fca9a90f04dcc7`. Public production release is pending store listing assets, content declarations and review.
+- Physical-phone UI/audio/OpenGL checks are still pending. On-device checklist: launch in airplane mode, rotate the model, start the tutorial, try a putt, trigger a water penalty, finish a round, resume after backgrounding, import a small voice ZIP and check music/effects/voice levels.
