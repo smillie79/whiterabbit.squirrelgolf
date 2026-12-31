@@ -59,7 +59,7 @@ Imported files take precedence; partial packs work; missing clips fall back to c
 
 - Audition ZIP (3.3 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Audition-0.2.0.zip>
 - 245-clip suggested WAV pack (27 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Pack-0.2.0-Kokoro-Suggested.zip>
-- Casting notes: <https://games.white-rabbit.com.au/squirrel-golf/voices/README-KOKORO.txt>
+- Casting notes: <https://games.white-rabbit.com.au/squirrel-golf/voices/casting-notes.txt>
 
 The 245-clip pack follows the suggested list (each line assigned to one golfer). For every golfer to be able to say every shared line, use the 1,440-clip `all-voices.jsonl` list; the casting map makes that a larger export.
 
