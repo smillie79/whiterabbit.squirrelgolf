@@ -42,7 +42,7 @@ The previous 0.1.0 WebView prototype remains in git history; this tree is the 0.
 
 ## Browser edition
 
-Open `web/Acorn-Air-3D.html` directly in a modern browser, or play it at <https://games.white-rabbit.com.au/squirrel-golf/play/>. It needs no internet and stores the best round in browser local storage. To edit it, see `web/source/README.md` (`npm install`, edit `course.js`/`main.js`, then `bash build.sh`; `node check.mjs` simulates rounds; `play.py` uses Python Playwright).
+Open `web/Acorn-Air-3D.html` directly in a modern browser, or play it at <https://games.white-rabbit.com.au/squirrel-golf/play/>. It needs no internet and stores the best round in browser local storage. RUSTY’s ElevenLabs voice clips are embedded for his intro and in-game lines; the other golfers use browser speech. To edit it, see `web/source/README.md` (`npm install`, edit `course.js`/`main.js`, then `bash build.sh`; `node check.mjs` simulates rounds; `play.py` uses Python Playwright).
 
 ## Voices
 
