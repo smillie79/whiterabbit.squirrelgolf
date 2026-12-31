@@ -42,7 +42,7 @@ The previous 0.1.0 WebView prototype remains in git history; this tree is the 0.
 
 ## Browser edition
 
-Open `web/Acorn-Air-3D.html` directly in a modern browser, or play it at <https://games.white-rabbit.com.au/squirrel-golf/play/>. It needs no internet and stores the best round in browser local storage. RUSTY’s ElevenLabs voice clips are embedded for his intro and in-game lines; the other golfers use browser speech. To edit it, see `web/source/README.md` (`npm install`, edit `course.js`/`main.js`, then `bash build.sh`; `node check.mjs` simulates rounds; `play.py` uses Python Playwright).
+Open `web/Acorn-Air-3D.html` directly in a modern browser, or play it at <https://games.white-rabbit.com.au/squirrel-golf/play/>. It needs no internet and stores the best round in browser local storage. RUSTY and ACE’s ElevenLabs voice clips are embedded for their intros and in-game lines; the other golfers use browser speech. To edit it, see `web/source/README.md` (`npm install`, edit `course.js`/`main.js`, then `bash build.sh`; `node check.mjs` simulates rounds; `play.py` uses Python Playwright).
 
 ## Voices
 
@@ -57,10 +57,13 @@ Imported files take precedence; partial packs work; missing clips fall back to c
 
 **RUSTY — ElevenLabs voice:** `voice/rusty-elevenlabs/rusty/` contains all 44 RUSTY lines voiced with the ElevenLabs “Jarnathan — Confident and Versatile” voice, split from the supplied MP3 recording to 24 kHz 16-bit mono WAV. Details: `voice/RUSTY-ELEVENLABS.txt`, `voice/voice-map-rusty-elevenlabs.csv`.
 
+**ACE — ElevenLabs voice:** `voice/ace-elevenlabs/ace/` contains all 34 ACE lines voiced with the ElevenLabs “Adam — American, Dark and Tough” voice, split from the supplied MP3 recording to 24 kHz 16-bit mono WAV. Details: `voice/ACE-ELEVENLABS.txt`, `voice/voice-map-ace-elevenlabs.csv`.
+
 **Downloadable packs:**
 
-- 245-clip suggested pack with RUSTY in the ElevenLabs voice and the other five golfers from Kokoro (26 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Pack-0.2.0-Suggested-RUSTY-ElevenLabs.zip>
+- 245-clip suggested pack with RUSTY and ACE in ElevenLabs voices and the other four golfers from Kokoro (26 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Pack-0.2.0-Suggested-RUSTY-ACE-ElevenLabs.zip>
 - RUSTY-only ElevenLabs partial pack — 44 clips (4.5 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Pack-RUSTY-ElevenLabs-0.2.0.zip>
+- ACE-only ElevenLabs partial pack — 34 clips (3.9 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Pack-ACE-ElevenLabs-0.2.0.zip>
 - Audition ZIP (3.3 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Audition-0.2.0.zip>
 - All-Kokoro 245-clip suggested WAV pack (27 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Pack-0.2.0-Kokoro-Suggested.zip>
 - Casting notes: <https://games.white-rabbit.com.au/squirrel-golf/voices/casting-notes.txt>

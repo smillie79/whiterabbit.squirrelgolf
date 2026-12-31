@@ -1,0 +1,23 @@
+ACE VOICE — ELEVENLABS "ADAM - AMERICAN, DARK AND TOUGH"
+
+Source recording: ElevenLabs_2026-12-31T08_04_23_Adam - American, Dark and Tough_pvc_s50_sim75_v4.mp3
+Source SHA-256: eea0d033f9dd752b17d73f82ed28ab6e18cf401646ff448867dfc16bba3756aa
+Contents: all 34 ACE lines from voice/ACE.csv, in CSV order, split at pauses and aligned to the
+text with local whisper.cpp (small.en). Output format: RIFF WAV, 24 kHz, 16-bit PCM, mono, 8 ms fades.
+
+Files:
+  voice/ace-elevenlabs/ace/<id>.wav — 34 clips matching voice/ACE.csv
+  voice/voice-map-ace-elevenlabs.csv — casting metadata
+
+Downloadable packs:
+  Acorn-Air-Voice-Pack-ACE-ElevenLabs-0.2.0.zip — 34 ACE clips (partial pack; import on top of the
+    suggested pack or alone; replaces matching ACE clips)
+  Acorn-Air-Voice-Pack-0.2.0-Suggested-RUSTY-ACE-ElevenLabs.zip — all 245 suggested clips, with RUSTY
+    and ACE voiced by ElevenLabs and the other four golfers from the Kokoro-82M suggested pack
+
+Import: copy the ZIP to the phone, then in Squirrel Golf open Sound & voices → Import WAV ZIP. The
+importer accepts ace/<id>.wav and reports how many clips were installed. The app never records or
+uploads your voice.
+
+This is a synthetic AI-generated voice. Confirm the ElevenLabs plan/licence covers redistribution
+before commercial publication.

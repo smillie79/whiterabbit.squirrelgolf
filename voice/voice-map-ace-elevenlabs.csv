@@ -1,0 +1,2 @@
+character,voice_key,base_voice,provider,voice,source_file,notes
+ACE,ace,male,ElevenLabs,"Adam - American, Dark and Tough (PVC s50 sim75 v4)",ace-adam.mp3,"34 suggested ACE lines; source MP3 SHA-256 eea0d033f9dd752b17d73f82ed28ab6e18cf401646ff448867dfc16bba3756aa; split to 24 kHz 16-bit mono WAV using pause/Whisper alignment"
