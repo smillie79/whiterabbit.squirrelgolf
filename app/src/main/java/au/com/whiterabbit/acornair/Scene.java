@@ -14,14 +14,16 @@ import static au.com.whiterabbit.acornair.Golf.*;
 final class Scene implements GLSurfaceView.Renderer {
  private final AssetManager assets;
  private final Golf g;
+ // Written and read under the game lock. Keep the impact anchor during follow-through.
+ float ballU=.68f,ballV=.62f;
  private float aspect;
  private Framing fit;
  private float shift;
  private int program,matrix,model,tint,eye,ground=-1;
  private final float[] proj=new float[16],view=new float[16],vp=new float[16],actor=new float[16],local=new float[16],world=new float[16];
  private Mesh[] shapes;
- private int[] parts,colors;
- private float[] poses;
+
+
  private Mesh terrain;
  private final float[] trail={1,.8f,.2f};
  private static final String VERT="#version 300 es\n"+
@@ -65,9 +67,6 @@ final class Scene implements GLSurfaceView.Renderer {
     ShortBuffer s=direct(in.readInt()*2).asShortBuffer();while(s.hasRemaining())s.put(in.readShort());s.rewind();
     shapes[i]=new Mesh(v,s,false);
    }
-   parts=new int[in.readInt()];for(int i=0;i<parts.length;i++)parts[i]=in.readInt();
-   colors=new int[6*162*parts.length];poses=new float[16*colors.length];
-   for(int i=0;i<colors.length;i++){colors[i]=in.readInt();if(colors[i]!=0)for(int j=0;j<16;j++)poses[i*16+j]=in.readFloat();}
   }catch(IOException ex){throw new IllegalStateException(ex);}
  }
  public void onSurfaceChanged(GL10 ignored,int w,int h){glViewport(0,0,w,h);aspect=(float)w/max(h,1);fit=new Framing(aspect);}
@@ -101,15 +100,6 @@ final class Scene implements GLSurfaceView.Renderer {
   Matrix.setIdentityM(world,0);Matrix.translateM(world,0,(float)x,(float)y,(float)-z);
   Matrix.scaleM(world,0,(float)a,(float)b,(float)d);paint(shapes[7],color);
  }
- void golfer(double x,double y,double z,double yaw,float scale,int frame){
-  Matrix.setIdentityM(actor,0);Matrix.translateM(actor,0,(float)x,(float)y,(float)-z);
-  Matrix.rotateM(actor,0,(float)toDegrees(yaw),0,1,0);Matrix.scaleM(actor,0,scale,scale,scale);
-  int start=(g.player*162+frame)*parts.length;
-  for(int j=0;j<parts.length;j++){
-   int pos=start+j;if(colors[pos]==0)continue;
-   Matrix.multiplyMM(world,0,actor,0,poses,pos*16);paint(shapes[parts[j]],colors[pos]-1);
-  }
- }
  public void onDrawFrame(GL10 gl){
   synchronized(g){render();}
  }
@@ -125,7 +115,7 @@ final class Scene implements GLSurfaceView.Renderer {
    oval(0,-.38,0,9,.29,8,0x58a847);oval(0,-.115,0,1.77,.14,1.44,0xb6e670);
    oval(-.1,.016,0,.89,.02,.49,0x538840);
    for(int j=-4;j<=4;j++)oval(j*2,2.55+sin(j)*.5,6,1.35,.28,.42,0xfff8dd);
-   golfer(0,0,0,g.rotation+.06*sin(g.elapsed),1,(int)(g.elapsed*12)%48);return;
+   return;
   }
   if(ground!=g.hole)buildGround();
   Course c=g.c;int h=g.hole;double s=sin(g.aim),co=cos(g.aim),x=g.x,z=g.z,y=c.y(x,z),dist=g.dist();
@@ -165,17 +155,16 @@ final class Scene implements GLSurfaceView.Renderer {
    oval(fx,fy+1.55*k,fz,.04*k,1.6*k,.04*k,0xffffff);
    oval(fx+.46*k,fy+2.92*k,fz,.61*k,.29*k,.1*k,0xff4726);
   }
-  if(!g.overhead&&(!fly||g.age<.75)){
-   double side=putt?1.25:1.75,a=(win?fx:g.x)-co*side,b=(win?fz:g.z)+s*side;
-   int base=48+(putt?49:0);
-   double p=g.power;
-   if(g.state==STRIKE)p*=pow(max(0,1-g.age/g.duration()),1.35);
-   int frame=win?146+((int)(g.age*12)%16):fly?base+25+min(24,(int)(g.age/.022)):base+(int)round(24*p);
-   oval(a,c.y(a,b)+.01,b,.6,.04,.39,0x376432);
-   golfer(a,c.y(a,b)-.025+(win?.29*abs(sin(g.age*6)):0),b,win?-g.aim:PI/2-g.aim,putt?.72f:1,frame);
-  }
   if(!win){
    double rad=g.overhead?max(.4,dist*.014):putt?.09:.145;
+   if(!fly&&!g.overhead){
+    double by=y+rad;
+    double clipW=vp[3]*x+vp[7]*by-vp[11]*z+vp[15];
+    if(clipW>.01){
+     ballU=(float)(.5+.5*(vp[0]*x+vp[4]*by-vp[8]*z+vp[12])/clipW);
+     ballV=(float)(.5-.5*(vp[1]*x+vp[5]*by-vp[9]*z+vp[13])/clipW);
+    }
+   }
    oval(x,c.y(x,z)+.025,z,rad*1.35,.018,rad,0x253e28);
    oval(x,y+rad,z,rad,rad,rad,0xfffcec);
   }

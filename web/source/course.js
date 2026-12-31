@@ -78,9 +78,10 @@ export const power=(kind,club)=>club===7||kind==='sand'&&club>=5?1:lie[kind];
 export function strike(h,from,shot){
  // shot: {club, aim, power 0..1, miss -1..1}
  const kind=surface(h,from.x,from.z),c=clubs[shot.club],v=speedFor(shot.club,shot.power*power(kind,shot.club));
+ const rollSpin=c.loft?clamp(shot.rollSpin??0,-1,1):0,sideSpin=c.loft?clamp(shot.sideSpin??0,-1,1):0;
  const a=c.loft*Math.PI/180,go=shot.aim+(c.loft?shot.miss*.035:shot.miss*.02);
  return {x:from.x,z:from.z,y:height(h,from.x,from.z)+.02,vx:Math.sin(go)*v*Math.cos(a),vz:Math.cos(go)*v*Math.cos(a),vy:v*Math.sin(a),
-  curl:c.loft?shot.miss*(c.max/215)*7.5:0,air:!!c.loft,hit:-1,t:0}
+  rollSpin,sideSpin,windFactor:shot.windFactor??1,curl:c.loft?(shot.miss*7.5+sideSpin*1.85)*(c.max/215)*(shot.curveFactor??1):0,air:!!c.loft,hit:-1,t:0}
 }
 const bounce={tee:.36,fairway:.38,fringe:.3,green:.3,rough:.2,bush:.15,cane:.08,sand:0};
 const grip={tee:3.4,fairway:3.4,fringe:3.4,green:1.55,rough:9,bush:13,cane:18,sand:30};
@@ -91,7 +92,8 @@ export function step(b,h,wood=[]){
   const v=Math.hypot(b.vx,b.vy,b.vz),k=DRAG*v*DT,flat=Math.hypot(b.vx,b.vz)||1;
   const low=clamp((b.y-height(h,b.x,b.z))/8,0,1);
   const nx=b.vz/flat,nz=-b.vx/flat;
-  b.vx+=(-b.vx*k)+(h.wind[0]*.42*low+nx*b.curl*low)*DT;b.vz+=(-b.vz*k)+(h.wind[1]*.42*low+nz*b.curl*low)*DT;b.vy-=b.vy*k+9.81*DT;
+  b.vx+=(-b.vx*k)+(h.wind[0]*(b.windFactor??1)*.42*low+nx*b.curl*low)*DT;b.vz+=(-b.vz*k)+(h.wind[1]*(b.windFactor??1)*.42*low+nz*b.curl*low)*DT;b.vy-=b.vy*k+9.81*DT;
+  b.vy-=b.rollSpin*Math.min(1.15,flat*.023)*low*DT;
   b.x+=b.vx*DT;b.y+=b.vy*DT;b.z+=b.vz*DT;
   for(let i=0;i<wood.length;i++){
    const t=wood[i],dx=b.x-t.x,dz=b.z-t.z,d=Math.hypot(dx,dz);if(d>t.r+1||i===b.hit)continue;
@@ -107,7 +109,8 @@ export function step(b,h,wood=[]){
   const [sx,sz]=slope(h,b.x,b.z),n=1/Math.hypot(sx,1,sz),into=(-sx*b.vx+b.vy-sz*b.vz)*n;
   if(cup(b,h))return 'cup';
   if(into<0){const e=1+bounce[kind];b.vx+=e*into*sx*n;b.vz+=e*into*sz*n;b.vy-=e*into*n}
-  const keep=kind==='green'?.62:kind==='fairway'||kind==='tee'||kind==='fringe'?.72:.5;b.vx*=keep;b.vz*=keep;
+  const keep=kind==='green'?.62:kind==='fairway'||kind==='tee'||kind==='fringe'?.72:.5;const retention=keep*(1+(b.rollSpin<0?.48:.22)*b.rollSpin);
+  b.vx*=retention;b.vz*=retention;b.rollSpin*=.32;b.sideSpin*=.35;
   if(b.vy<1.1||kind==='sand'){b.air=false;b.vy=0}
   return kind==='sand'?'sand':'bounce'
  }

@@ -27,20 +27,58 @@ button{font:inherit;color:#fffae5;background:#184c52;border:0;border-radius:16px
 .r{display:flex;background:#123f46;border-radius:14px;padding:.45em .9em;margin:.4em 0}.r span:first-child{flex:1;white-space:pre}.r span{min-width:3.2em}.r.now{outline:2px solid #82efd3}
 #sum{color:#a5eada;margin:.5em 0;font-size:.9em;white-space:pre-wrap}.go{display:flex;gap:.6em;flex-wrap:wrap}.go button{flex:1}#next{background:#ffcc4d;color:#103b42}
 @media(orientation:portrait){#say{top:24%;font-size:1.6em}#windy{top:4.6em}#hint{bottom:4.4em;max-width:94vw}#meter{bottom:7.8em;width:86vw}}
+#spin{position:absolute;right:0;bottom:4.65em;max-width:45vw;pointer-events:auto;touch-action:manipulation;background:#082e37f5;border:2px solid #82efd3;color:#fffbe2;font:inherit;font-size:.85em;border-radius:1.5em;padding:.48em .75em;min-height:36px}
+@media(orientation:portrait){#spin{bottom:8.55em}}
+#quip{position:absolute;left:50%;transform:translateX(-50%);top:31%;width:max-content;max-width:min(490px,72vw);padding:.65em 1em;border-radius:1.2em;background:#fff9e7;color:#113c40;border:2px solid #123f46;box-shadow:0 .2em #092e38aa;line-height:1.25;text-align:center;font-size:clamp(13px,2.15vmin,18px);pointer-events:none}
+#speaker{font-size:.83em;letter-spacing:.07em;color:#0c7164;margin-right:.38em}
+#cardLine{margin:.6em 0;color:#ffdb80;font-size:.9em}
+@media(orientation:portrait){#quip{top:34%;max-width:87vw}}
+@media(max-height:500px){#quip{top:38%;max-width:62vw}#card{align-items:safe center}#card *,#card{touch-action:pan-y}}
+
+
+
+@media(max-width:380px){#crewPanel #brand{font-size:1.08em}#crewPanel #banterButton{padding:.42em .5em}}
+
+@media(orientation:portrait){
+ body #coachHelp{top:calc(max(10px,env(safe-area-inset-top)) + 116px);right:max(12px,env(safe-area-inset-right))}
+ #hud{font-size:clamp(12px,3.6vw,16px)}
+ #left,#right{padding:5px 8px;max-width:60%}#right{max-width:39%}
+ #windy{top:60px;height:46px;padding:4px 8px;font-size:12px}
+ #hud #look{top:60px;bottom:auto;right:0;left:auto;width:29%;padding:3px;min-height:46px}
+ #hud #clubs{left:0;right:0;justify-content:space-between}
+ #clubs button,#hud #spin{min-height:48px;min-width:48px}
+ #hud #spin{bottom:65px;left:0;max-width:46%;font-size:1em}
+ #hint{bottom:65px;left:auto;right:0;transform:none;width:52%;white-space:normal;text-align:center;padding:5px;min-height:48px;display:grid;place-items:center}
+ #hud:not(:has(#spin:not([hidden]))) #hint{width:100%}
+ #hud #meter{bottom:8px}#power{left:0;width:14px}
+ #card,#card *{touch-action:pan-y}#card{align-items:safe center}
+ #card article{padding:12px}#say{top:22%;font-size:1.25em}
+ body #crewBtn{left:max(12px,env(safe-area-inset-left));top:calc(max(10px,env(safe-area-inset-top)) + 60px);width:26%;padding:3px;min-height:46px;font-size:clamp(11px,3vw,15px)}
+}
 </style></head><body data-golfer="@GOLFER@">
 <canvas id="view" aria-label="Golf course. Slide to aim, pull down for power, let go, then tap."></canvas>
+
+<canvas id="painted" style="pointer-events:none"></canvas>
 <div id="hud" hidden>
 <div id="left" class="pill"><span id="num"></span><span id="hole"></span></div>
 <div id="windy" class="pill"><svg id="arrow" viewBox="0 0 24 24"><path d="M12 2 L20 14 H15 V22 H9 V14 H4Z" fill="#82efd3"/></svg><span id="wind"></span></div>
 <div id="right" class="pill"><span id="dist"></span><br><small id="lie"></small></div>
+<div id="quip" hidden role="status"><strong id="speaker"></strong> <span id="words"></span></div>
 <div id="say" role="status"></div><div id="power" hidden><div id="fill"></div></div><div id="meter" hidden><div id="pinpoint"></div></div>
 <button id="look">Look ahead</button><div id="hint" hidden></div>
+<select id="spin" aria-label="Ball spin" hidden>
+<option value="0">Spin · Neutral</option><option value="1">Backspin</option><option value="2">Topspin</option>
+<option value="3">Draw ↶</option><option value="4">Fade ↷</option>
+<option value="5">Back + draw</option><option value="6">Back + fade</option>
+<option value="7">Top + draw</option><option value="8">Top + fade</option></select>
 <div id="clubs" class="pill"><button id="up" aria-label="Longer club">▲</button><div><span id="club"></span><small id="reach"></small></div><button id="down" aria-label="Shorter club">▼</button></div>
 <div id="mark" class="tag" hidden></div><div id="pin" class="tag" hidden></div>
 </div>
-<div id="card" hidden><article><h2 id="title"></h2><div id="rows"></div><p id="sum"></p>
-<div class="go"><button id="next">Next hole</button><button id="again">Replay this hole</button></div><div class="go" style="margin-top:.6em"><button id="report">Share phone test</button><button id="snd">Sound on</button></div></article></div>
+<div id="card" hidden><article><h2 id="title"></h2><div id="rows"></div><p id="sum"></p><p id="cardLine" hidden></p>
+<div class="go"><button id="next">Next hole</button><button id="again">Replay this hole</button></div><div class="go" style="margin-top:.6em"><button id="report">Share phone test</button><button id="snd">Effects on</button></div></article></div>
 <div id="loading">Getting the course ready…</div>
 <script>@JS@</script>
 <!-- three.js, MIT licence, Copyright 2010-present three.js authors. Font: Nunito, SIL Open Font Licence 1.1. -->
+<style>#coach{position:fixed;z-index:7;left:50%;top:50%;transform:translate(-50%,-50%);width:min(420px,92vw);padding:16px;background:#082e37f5;border:2px solid #82efd3;border-radius:22px;box-shadow:0 8px 35px #0008}#coach h2{color:#ffcc4d;font-size:1.3em}#coach p{margin:8px 0;line-height:1.4}#coach .go{margin-top:10px}#coachStart{background:#ffcc4d;color:#103b42}#coachTip{position:fixed;z-index:4;left:50%;top:30%;transform:translateX(-50%);width:max-content;max-width:88vw;text-align:center;background:#082e37e8;border:1px solid #82efd3;border-radius:14px;padding:8px 14px;pointer-events:none}#coachHelp{position:fixed;z-index:4;right:12px;top:6em;min-width:42px;border:1px solid #82efd3}#coachShade{position:fixed;inset:0;background:#05252e99;z-index:6}@media(orientation:portrait){#coachHelp{top:8em}#coachTip{top:34%}}</style><div id="coachShade" hidden></div><section id="coach" hidden role="dialog" aria-modal="true" aria-labelledby="coachTitle"><small>ACORN AIR • FLIGHT SCHOOL</small><h2 id="coachTitle">Your first swing</h2><p>Slide sideways to aim. Pull down to build power, then release. Tap when the moving marker reaches the green centre.</p><p>Choose spin above the clubs before pulling down. On the green, pull and release to putt — no timing tap needed.</p><div class="go"><button id="coachStart">Guide me</button><button id="coachSkip">Just play</button></div></section><div id="coachTip" role="status" hidden></div><button id="coachHelp" aria-label="Golf tutorial" hidden>?</button><script>(()=>{const $=id=>document.getElementById(id),key='acorn-tutorial-v1';let seen=false,active=false,stage=0,opened=false,baseAim=0,baseShots=0,putt=false,previous='';try{seen=localStorage.getItem(key)==='1'}catch{}const remember=()=>{seen=true;try{localStorage.setItem(key,'1')}catch{}};function modal(on){$('coach').hidden=$('coachShade').hidden=!on;if(on)$('coachStart').focus()}function tip(t){$('coachTip').textContent=t;$('coachTip').hidden=!t}function begin(){const s=window.golf.s;active=true;stage=0;baseAim=s.aim;baseShots=s.shots;putt=false;modal(false);remember();tip('1 • Slide sideways to aim, or pull down to start.')}function skip(){active=false;modal(false);tip('');remember()}$('coachStart').onclick=begin;$('coachSkip').onclick=skip;$('coachHelp').onclick=()=>{if(window.golf?.s.state==='aim')modal(true)};document.addEventListener('keydown',e=>{if(!$('coach').hidden&&e.key==='Escape')skip()});setInterval(()=>{const s=window.golf?.s;if(!window.crewStarted||!s||!$('crewPanel')?.hidden)return;const aiming=s.state==='aim'&&!$('hud').hidden;$('coachHelp').hidden=!aiming||!$('coach').hidden;if(!opened&&aiming){opened=true;if(!seen)modal(true)}if(!active||!$('coach').hidden)return;if($('hud').hidden){tip('');return}if(s.state==='needle'){stage=2;tip('3 • Tap when the marker reaches the green centre.')}else if(s.state==='fly'){stage=3;tip('4 • Watch your ball fly!')}else if(s.state==='aim'){if(s.club===7){putt=true;tip(s.pull>.05?'Release to putt.':'Putting • Pull down gently, then release.')}else if(s.shots>baseShots){tip('');active=false}else if(s.pull>.05){stage=1;tip('2 • Release to start the swing.')}else if(Math.abs(s.aim-baseAim)>.025||stage>0){stage=1;tip('2 • Pull down to build power.')}else tip('1 • Slide sideways to aim, or pull down to start.')}else if(s.state==='done'||s.state==='wait'){tip('');if(putt)active=false}previous=s.state},100)})();</script>
+@CLUBHOUSE@
 </body></html>

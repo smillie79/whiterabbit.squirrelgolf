@@ -1,0 +1,179 @@
+<style>
+#crewBtn{position:fixed;left:12px;top:7em;z-index:4;border:1px solid #82efd3}
+#crewPanel{position:fixed;inset:0;z-index:12;display:grid;grid-template-rows:14% 62% 24%;background:linear-gradient(#49bfe9,#fff6c5 70%,#88c54d 70%);color:#103d42;font-size:clamp(13px,2.25vmin,22px);isolation:isolate;overflow:hidden}
+#land{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+#crewPanel header{display:flex;align-items:center;justify-content:space-between;width:min(92%,1180px);margin:auto;height:100%}
+#brand{font:italic 1000 1.65em Arial,sans-serif;letter-spacing:-.065em;color:white;text-shadow:0 .085em #103d42;-webkit-text-stroke:.04em #103d42;paint-order:stroke fill}
+#brand b{color:#ffd053}
+#crewPanel header span{font-size:.82em;letter-spacing:.16em;background:#113e46;color:#ffffec;padding:.58em 1.2em;border-radius:3em}
+#crewPanel main{width:min(94%,1180px,157vh);margin:auto;height:100%;display:grid;grid-template-columns:55% 42%;gap:2%;align-items:center}
+#stage{height:100%;position:relative;display:grid;place-items:center;cursor:grab}
+#stage:active{cursor:grabbing}
+#stage:before,#stage:after{content:"";position:absolute;bottom:6%;width:76%;height:18%;border-radius:50%;background:radial-gradient(ellipse,#449940,#8cd347 66%,#ceef71 67%);box-shadow:0 .45em #43853c,0 .74em #285d36,0 1em 1em #103a384d;z-index:-1}
+#stage:after{bottom:10%;height:9%;width:54%;background:radial-gradient(ellipse,#173b2d99,transparent 70%);box-shadow:none}
+#stage canvas{position:absolute;width:100%;height:100%;pointer-events:none}
+#stage button{position:absolute;top:42%;border-radius:50%;font:900 1.8em Arial;background:#103d42;color:white;padding:0;width:1.52em;height:1.52em;border:2px solid #ffffec;box-shadow:0 3px #103d4266}
+#prev{left:0}#crewNext{right:0}
+#stage label{position:absolute;bottom:-2%;background:#103d42;color:white;padding:.25em 1em;border-radius:3em;font-size:.75em;pointer-events:none}
+#crewPanel article{background:#fffae9;border:3px solid #154047;box-shadow:0 .42em #123e43,0 .85em 1.4em #1435284a;border-radius:1.5em;padding:1.1em 1.45em;position:relative;font-size:min(2.28vh,1.66vw,21px);transform:rotate(-1deg)}
+#role{color:#127361;letter-spacing:.14em;font-size:.81em;text-transform:uppercase}
+#number{float:right;color:#64827c;font-size:.82em}
+#who{font:italic 1000 3.55em/.99 Arial,sans-serif;letter-spacing:-.068em;margin:.09em 0;color:#103d42}
+#powerInfo{min-height:2.65em;font-size:.93em;line-height:1.28}
+#stats{margin:.48em 0 .92em;padding-top:.55em;border-top:2px dashed #d4d5b6}
+#stats div{display:grid;grid-template-columns:38% 1fr;align-items:center;font-size:.86em;line-height:1.66}
+#stats i{height:.82em;background:#dce6d7;transform:skew(-12deg);border-radius:.16em;overflow:hidden;mask:repeating-linear-gradient(90deg,black 0 9%,transparent 9% 10%)}
+#stats b{display:block;background:#12a587;height:100%;transition:width .42s ease-out}
+#stats div:first-child b{background:#ff9939}
+#crewClose{background:linear-gradient(#ffda62,#ffb52b);color:#103d42;width:100%;border:2px solid;border-radius:.85em;box-shadow:0 .22em #b86c16;font-weight:900;text-transform:uppercase;letter-spacing:.06em}
+#crewChoices{display:flex;gap:min(1.3vw,1.8vh);justify-content:center;align-items:center;padding-top:1vh}
+#crewChoices button{background:#103d42;color:white;border:2px solid #ffffec;border-radius:1em;box-shadow:0 .28em #07333b;overflow:hidden;padding:0 0 .32em;width:min(13vw,15.2vh,149px);font-size:min(1.92vh,1.52vw,18px);transition:transform .18s}
+#crewChoices img{display:block;width:100%;height:min(11.2vh,10vw,110px);object-fit:contain;background:linear-gradient(150deg,#fffde7,#99d8bc);margin-bottom:.28em}
+#crewChoices button[aria-pressed=true]{background:#ffcb44;border-color:#ffcb44;color:#103d42;transform:translateY(-.62em);outline:3px solid #103d42}
+#crewChoices button[aria-pressed=true] img{background:linear-gradient(#fff3be,#ffcb44)}
+#crewPanel button:focus-visible{outline:4px solid #e65527;outline-offset:3px}
+#crewPanel button:active{scale:.96}
+@media(orientation:portrait){
+#crewPanel{grid-template-rows:8% 77% 15%}
+#crewPanel main{grid-template-columns:1fr;grid-template-rows:49% 49%;width:min(94%,62vh)}
+#crewPanel article{font-size:min(1.62vh,3.7vw);transform:none;padding:.84em 1.26em}
+#who{font-size:2.65em}#powerInfo{min-height:2.36em}
+#stats{margin:.25em 0 .6em;padding-top:.32em}#stats div{line-height:1.45}
+#crewChoices button{width:14.6vw;font-size:min(2.55vw,1.55vh);min-width:0}
+#crewChoices img{height:min(14vw,8vh)}
+#crewPanel header span{font-size:.7em}#stage label{bottom:0}
+#crewBtn{top:8em}#land{height:60%}
+#crewPanel{background:linear-gradient(#49bfe9,#fff6c5 44%,#77b942 44%,#2a7044)}
+}
+@media(max-height:500px) and (orientation:landscape){#crewPanel{grid-template-rows:10% 65% 25%}#crewPanel article{font-size:2.5vh;padding:.8em 1.35em}#crewClose{min-height:32px}#stats div{line-height:1.4}#crewChoices button{font-size:2.55vh}#crewChoices img{height:12vh}#stage label{display:none}#brand{font-size:1.24em}}
+@media(prefers-reduced-motion:reduce){#crewPanel *{transition:none}}
+#banterButton,#jokesDone{background:#ffcf52;color:#103d42;border:2px solid #103d42;font-size:.86em;min-height:36px;box-shadow:0 2px #103d42}
+#jokes{margin:auto;padding:0;width:min(540px,94vw);max-height:88dvh;background:#fff9e9;color:#103d42;border:3px solid #103d42;border-radius:1.4em;font:inherit;overflow:auto}
+#jokes::backdrop{background:#062d38b8}
+#jokes,#jokes *{touch-action:pan-y}
+#jokes .bar{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:.8em;background:#103d42;color:white}
+#audience{font:inherit;background:#fff9e9;color:#103d42;padding:.38em;border-radius:.6em;max-width:40vw}
+#jokes .copy{padding:1em}#jokes p{font-size:.88em;margin:.4em 0 .85em}
+#jokes details{border-top:1px solid #ced6bc;padding:.7em 0}#jokes summary{cursor:pointer;color:#0e6959}#jokes strong{display:block;margin-top:.8em;font-size:.8em;letter-spacing:.04em;color:#8b4a13}
+@media(max-width:670px){#crewPanel header span{display:none}#brand{font-size:1.28em}}
+#jokes .voiceRow{display:flex;gap:.5em}#jokes .voiceRow button{flex:1;font-size:.89em}#toggleVoice[aria-pressed=true]{background:#117464}#jokes .playLine{float:right;margin:0 0 .25em .55em;border-radius:50%;padding:0;background:#ffcf52;color:#103d42;min-width:36px;min-height:36px}#jokes strong{clear:both}#jokes button:disabled{opacity:.55}
+</style>
+<button id="crewBtn" hidden></button>
+<section id="crewPanel" hidden role="dialog" aria-modal="true" aria-label="Choose your golfer">
+<svg id="land" viewBox="0 0 1400 850" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<linearGradient id="grass" x2="0" y2="1"><stop stop-color="#c6e851"/><stop offset="1" stop-color="#388645"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#fffad7"/><stop offset="1" stop-color="#ffffe0" stop-opacity="0"/></radialGradient>
+<g id="cloud" fill="#fffde9"><rect width="270" height="44" rx="22"/><circle cx="64" r="38"/><circle cx="134" r="67"/><circle cx="206" r="36"/></g>
+<g id="pine"><path fill="#70452c" d="M-8 0h16v-85h-16z"/><path fill="#246959" d="M0-205l-44 90h19l-37 55h23l-32 37H71L39-60h23l-37-55h19Z"/><path fill="#378d62" d="M0-205l-44 90h19l-37 55h23l-32 37H0Z"/></g>
+</defs>
+<circle cx="441" cy="348" r="387" fill="url(#glow)"/>
+<g opacity=".82"><use href="#cloud" x="-40" y="201"/><use href="#cloud" transform="translate(582 151) scale(.55)"/><use href="#cloud" x="1140" y="178"/></g>
+<path fill="#72bcad" d="M0 375Q180 225 368 405Q548 345 654 400Q841 260 1010 364Q1200 222 1400 349V640H0Z"/>
+<path fill="#4c9c73" d="M0 332Q170 461 370 448T780 398T1400 374V640H0Z"/>
+<path fill="url(#grass)" d="M0 472Q361 410 753 460T1400 430V850H0Z"/>
+<path fill="#eeff85" opacity=".36" d="M0 521Q610 401 1120 523Q463 475 103 850H0Z"/>
+<path fill="#1e7343" opacity=".24" d="M1400 510Q942 554 720 850H1400Z"/>
+<use href="#pine" transform="translate(130 470) scale(.77)"/><use href="#pine" transform="translate(39 504) scale(1.34)"/><use href="#pine" transform="translate(1302 460) scale(.82)"/><use href="#pine" transform="translate(1390 480) scale(1.42)"/>
+<ellipse cx="205" cy="498" rx="63" ry="9" fill="#86c948"/><path d="M205 494V378" stroke="#fff" stroke-width="6"/><path fill="#ff603c" d="M207 376l61 21-61 20Z"/>
+</svg>
+<header><div id="brand">ACORN AIR <b>3D</b></div><span>CHOOSE YOUR GOLFER</span><button id="banterButton">Banter · Family</button></header>
+<main>
+<div id="stage"><canvas id="model"></canvas><button id="prev" aria-label="Previous golfer">‹</button><button id="crewNext" aria-label="Next golfer">›</button><label>↻ &nbsp; Drag to preview swing</label></div>
+<article><span id="number"></span><div id="role"></div><h1 id="who" aria-live="polite"></h1><p id="powerInfo"></p><div id="stats"></div><button id="crewClose">Play as Rusty</button></article>
+</main>
+<nav id="crewChoices" aria-label="Golfers"></nav>
+<dialog id="jokes" aria-label="Golf banter"><div class="bar"><label for="audience">Banter</label><select id="audience"><option value="F">Family</option><option value="M">Mates</option><option value="C">Corporate</option><option value="O">Off</option></select><button id="jokesDone">Done</button></div>
+<div class="copy"><div class="voiceRow"><button id="toggleVoice">Voices on</button><button id="tryVoice">Test voice</button></div><p id="voiceStatus" role="status"></p><p id="modeNote"></p><h3>On-course cheat sheet</h3><p>All groups are listed below, including the sharper jokes. Your setting controls automatic speech and captions. Tap a play button to hear any line.</p><div id="jokePages"></div></div></dialog>
+</section>
+<script>
+(()=>{
+ const $=id=>document.getElementById(id),panel=$('crewPanel'),stage=$('stage'),g=window.golf;
+ if(!g)return;
+
+ const guide=$('jokes'),aud=$('audience');
+ const speech=g.commentator;
+ $('toggleVoice').onclick=speech.toggle;
+ $('tryVoice').onclick=()=>speech.intro(index,true);
+ $('tryVoice').disabled=!speech.available;
+ const describe=()=>{speech.stop();speech.display();$('modeNote').textContent={F:'Light, family-friendly captions.',M:'Roast-heavy commentary for a round with mates.',C:'Clean lines for a client day.',O:'On-course banter and scorecard jokes are muted.'}[g.audience]};
+ g.setMode(g.audience);describe();
+ for(const [title,entries] of Object.entries(g.book)){
+  const panel=document.createElement('details'),titleEl=document.createElement('summary');titleEl.textContent=title+' ('+entries.length+')';panel.append(titleEl);
+  for(const [,,event,line] of entries){
+   const heading=document.createElement('strong'),caption=document.createElement('p');heading.textContent=event;caption.textContent=line;const play=document.createElement('button');play.className='playLine';play.textContent='▶';play.setAttribute('aria-label','Hear '+event);play.disabled=!speech.available;play.onclick=()=>speech.speak(line,index,true);heading.append(play);panel.append(heading,caption)
+  }
+  $('jokePages').append(panel)
+ }
+ $('banterButton').onclick=()=>guide.showModal();
+ aud.onchange=()=>{g.setMode(aud.value);describe()};
+ $('jokesDone').onclick=()=>guide.close();guide.onclose=speech.stop;
+ const T=g.T,order=[5,0,1,2,3,4],roles=['The big hitter','The professor','The powerhouse','The trickster','The putting ace','The bush explorer'],
+ notes=['Drives fly 20% farther. Time your swing carefully to keep them straight.','Slower timing and less drift from missed taps. See the wind in your shot preview.','Extra power in sand and rough, with a shorter reach on the green.','Curve the ball around obstacles. Off-centre taps add 55% more curl.','Longer putts and a slower timing marker make up for shorter drives.','Wind has 45% less effect. Get 15% more power from sand, rough and bushes.'];
+ let index=5,angle=0,drag=null,renderer,actor,scene,cam,frameId,first=true;
+ const stats=['Power','Accuracy','Putting','Recovery','Wind control'];
+ $('stats').innerHTML=stats.map(n=>'<div>'+n+'<i><b style="width:0"></b></i></div>').join('');
+ function paint(i){
+  index=i;angle=.24;const p=g.crew[i],n=p[0];
+  $('number').textContent='0'+(order.indexOf(i)+1)+' / 06';$('role').textContent=roles[i];$('who').textContent=n.toUpperCase();
+  $('who').style.fontSize=n.length>7?'2.38em':'';
+  $('powerInfo').textContent=notes[i];$('crewClose').textContent='Play as '+n+'   →';
+  const ratings=[p[3]*10-2,15-8*p[4],20*p[5]-13,14*p[6]-9,16-11*p[7]];
+  document.querySelectorAll('#stats b').forEach((b,j)=>b.style.width=Math.min(10,Math.round(ratings[j]))*10+'%');
+  Array.from($('crewChoices').children).forEach((b,j)=>b.setAttribute('aria-pressed',order[j]===i));
+ }
+ function shift(d){paint(order[(order.indexOf(index)+6+d)%6])}
+ function setup(){
+  renderer=$('model').getContext('2d');
+  for(const i of order){
+   const btn=document.createElement('button'),img=new Image();img.alt='';
+   function thumbnail(){
+    const tile=document.createElement('canvas');tile.width=tile.height=180;
+    g.illustrate(tile.getContext('2d'),i,2,-67,-5,272);
+    img.src=tile.toDataURL()
+   }
+   const sheet=g.sheets[Math.floor(((i+1)%6)/3)];
+   if(sheet.complete===false)sheet.addEventListener('load',thumbnail,{once:true});else thumbnail();
+   btn.append(img,g.crew[i][0]);btn.onclick=()=>paint(i);$('crewChoices').append(btn)
+  }
+ }
+ const reduced=matchMedia('(prefers-reduced-motion:reduce)');
+ function render(ms){
+  if(panel.hidden)return;
+  const w=stage.clientWidth,h=stage.clientHeight,k=Math.min(2,devicePixelRatio||1),canvas=$('model');
+  if(canvas.width!==Math.round(w*k)||canvas.height!==Math.round(h*k)){canvas.width=Math.round(w*k);canvas.height=Math.round(h*k)}
+  renderer.setTransform(k,0,0,k,0,0);renderer.clearRect(0,0,w,h);
+  const size=Math.min(w*.74,h*.87),pose=drag?Math.abs(Math.round((angle-drag[1])*1.8))%3:2;
+  g.illustrate(renderer,index,pose,(w-size)/2,h*.884-size*.94+(reduced.matches?0:Math.sin(ms/490)*size*.009),size);
+  frameId=requestAnimationFrame(render)
+ }
+ function open(){
+  if(g.s.state!=='aim')return;
+  speech.stop();panel.hidden=false;$('crewBtn').hidden=true;
+  if(!renderer)setup();paint(g.selected);render(performance.now());
+  for(const el of document.body.children)if(el!==panel&&el.matches('button,div,section,canvas,main'))el.inert=true;
+  $('crewClose').focus()
+ }
+ function close(commit){
+  const firstPlay=!window.crewStarted;
+  window.crewStarted=true;if(commit)g.selectCrew(index);
+  if(firstPlay&&commit)speech.intro(index);
+  cancelAnimationFrame(frameId);drag=null;panel.hidden=true;
+  for(const el of document.body.children)if(el.inert)el.inert=false;
+  $('crewBtn').textContent=g.crew[g.selected][0]+' ▾';$('crewBtn').hidden=false;$('crewBtn').focus()
+ }
+ $('crewBtn').onclick=open;$('crewClose').onclick=()=>close(true);
+ $('prev').onclick=()=>shift(-1);$('crewNext').onclick=()=>shift(1);
+ stage.onpointerdown=e=>{if(e.target!==stage||!e.isPrimary)return;drag=[e.clientX,angle,e.timeStamp];stage.setPointerCapture(e.pointerId)};
+ stage.onpointermove=e=>{if(drag&&e.isPrimary)angle=drag[1]+(e.clientX-drag[0])*6/stage.clientWidth};
+ stage.onpointerup=e=>{if(!drag||!e.isPrimary)return;const dx=e.clientX-drag[0];if(Math.abs(dx)>55&&e.timeStamp-drag[2]<320)shift(dx<0?1:-1);drag=null};
+ stage.onpointercancel=()=>drag=null;
+ window.addEventListener('keydown',e=>{
+  if(panel.hidden||guide.open)return;e.stopImmediatePropagation();
+  if(e.key==='Escape')close(false);
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();shift(e.key==='ArrowLeft'?-1:1);$('crewClose').focus()}
+ },true);
+ const check=()=>{if(g.s.state==='aim'&&$('coach').hidden&&$('hud').hidden===false&&panel.hidden){if(first){first=false;open()}else $('crewBtn').hidden=false}else $('crewBtn').hidden=true};
+ check();setInterval(check,100)
+})();
+</script>

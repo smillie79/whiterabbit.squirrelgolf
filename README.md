@@ -4,23 +4,29 @@ Three holes. Six golfers. One acorn air classic, rebuilt for the browser and nat
 
 - **Website:** <https://games.white-rabbit.com.au/squirrel-golf/>
 - **Play in your browser:** <https://games.white-rabbit.com.au/squirrel-golf/play/>
-- **Google Play package:** `whiterabbit.squirrelgolf` (Play title: Squirrel Golf — internal testing currently has 0.2.0 (2); public store listing in preparation)
-- **Version:** 0.2.2 (version code 4) · Android 8.0+ · targetSdk 36 · OpenGL ES 3 · portrait
+- **Google Play package:** `whiterabbit.squirrelgolf` (Play title: Squirrel Golf — internal testing 0.2.3 (5); production 0.2.2 (4))
+- **Version:** 0.2.3 (version code 5) · Android 8.0+ · targetSdk 36 · OpenGL ES 3 · portrait
 - **Games privacy & terms:** <https://games.white-rabbit.com.au/privacy/> · <https://games.white-rabbit.com.au/terms/>
+
+## Illustrated golfers
+
+All six players now use painted sprites over the 3D course. The three drawings per player cover address, wind-up and finish. A putt uses a short movement of the address drawing. Drag the preview to see the poses. The club and player are painted together, so changes between drawings are discrete.
+
+The two 1254 × 1254 transparent PNGs in app/src/main/assets are shared by the Android renderer and the standalone web build. Each cell is 410 × 418 with a little unused space on the right. Rows in crew0 are Rusty, Ace and Nutworth. Rows in crew1 are Tank, Pip and Willow. Keep the bin files for course geometry. The web build embeds the art directly. Run bash web/source/build.sh from the project root to regenerate the HTML.
 
 ## What is in this repository
 
 | Path | What it is |
 |---|---|
-| `app/` | Native Android 0.2.2 game in portrait (Java, GLSurfaceView, OpenGL ES 3, Canvas controls, MediaPlayer, SoundPool). Application ID `whiterabbit.squirrelgolf`, namespace `au.com.whiterabbit.acornair`. |
+| `app/` | Native Android 0.2.3 game in portrait (Java, GLSurfaceView, OpenGL ES 3, Canvas controls, MediaPlayer, SoundPool). Application ID `whiterabbit.squirrelgolf`, namespace `au.com.whiterabbit.acornair`. |
 | `web/Acorn-Air-3D.html` | Standalone browser edition — one self-contained HTML file, no server needed. |
 | `web/source/` | Source for the browser edition (`course.js`, `main.js`, `page.html`, `build.sh`, `check.mjs`, `play.py`, Nunito + OFL). |
-| `voice/` | Voice recording list, casting map, trigger/source indexes and synthetic demo audio (`voice/audition/`). See `voice/README-KOKORO.txt`. |
+| `voice/` | Voice scripts and casting metadata. Recordings are separate. |
 | `tests/` | Pure-Java tests (`Checks`: voice allowlist/import, penalties, spin; `Play`: all 18 golfer/hole combinations; `PortraitCheck`: framing/mesh-fit across 11 portrait aspect ratios). |
 | `tools/` | Optional desktop authoring helpers (`mesh-source/`, `rebuild-meshes.cjs`) and the voice metadata copies used by the Android module. |
-| `assets/` | App icon / promotional art (`Acorn-Air.png`). |
+| `assets/` | Play icon, feature graphic and 7 × 1920×1080 screenshots. |
 
-The previous 0.1.0 WebView prototype remains in git history; this tree is the 0.2.2 native rewrite (optimised portrait framing, bundled-voice support). `Framing.java` computes camera distance/offset/overview height and pull limits from the portrait aspect ratio.
+This release includes the 0.2.3 illustrated golfer sprite sheets (`crew0.png`, `crew1.png`) and keeps the application ID and environment-based signing setup. No signing keys are bundled. Recorded WAVs in `app/src/main/assets/voices/` are gitignored and kept locally for Android builds (the existing 245-clip pack); the browser edition embeds the same existing 245 recorded clips via `web/source/voice-data.js`.
 
 ## The game
 
@@ -36,30 +42,26 @@ The previous 0.1.0 WebView prototype remains in git history; this tree is the 0.
 | WILLOW | Putting Ace | Gentle drives and longer putts. | female |
 | RUSTY | Bush Explorer | 45% less wind. Stronger recoveries. | male |
 
-- **Play:** pick a golfer and drag to turn the model; press Play, slide to aim, change club with −/+, cycle Spin through nine options, drag down for power, release and tap with the marker centred. Putts launch on release.
-- **Persistent locally:** golfer selection, effects/voice settings, banter audience mode and best round. Effects/voice toggles and the voice-pack importer are in **Sound & voices**. An unfinished round is memory-only.
+- **Play:** pick a golfer and drag to preview the three poses; press Play, slide to aim, change club with −/+, cycle Spin through nine options, drag down for power, release and tap with the marker centred. Putts launch on release.
+- The Sound menu controls effects, voices and banter. The selected golfer, preferences and best round are stored locally. The current round lives in memory.
 - **Offline:** the Android manifest requests no network permission. `usesCleartextTraffic=false`, backup disabled.
 
 ## Browser edition
 
-Open `web/Acorn-Air-3D.html` directly in a modern browser, or play it at <https://games.white-rabbit.com.au/squirrel-golf/play/>. It needs no internet and stores the best round in browser local storage. RUSTY, ACE and NUTWORTH’s ElevenLabs voice clips are embedded for their intros and in-game lines; the other golfers use browser speech. To edit it, see `web/source/README.md` (`npm install`, edit `course.js`/`main.js`, then `bash build.sh`; `node check.mjs` simulates rounds; `play.py` uses Python Playwright).
+Open `web/Acorn-Air-3D.html` in a WebGL 2 browser, or play it at <https://games.white-rabbit.com.au/squirrel-golf/play/>. This edition uses the six-golfer browser source with the same 18 illustrated poses as the Android game and embeds the existing recorded voice pack for all six golfers — RUSTY, ACE and NUTWORTH in ElevenLabs voices; TANK, PIP and WILLOW in Kokoro voices (245 clips). In-game commentary and selection intros use those recorded clips; browser speech is only a fallback for a guide line without a clip. Run `bash web/source/build.sh` to rebuild it (the generated `web/source/voice-data.js` holds the embedded clips); see `web/source/README.md` for the smoke tests.
 
 ## Voices
 
 The original voice pack is a recording/casting list (245 suggested lines, 1,440 all-voices option); it contains no recordings by default. The Android app supports:
 
-- importing a WAV ZIP via **Sound & voices → Import WAV ZIP** (folders such as `rusty/intro_rusty.wav`, `pip/game_018.wav`; up to 8 MB per file), or
+- importing a WAV ZIP via **Sound → Import WAV ZIP** (folders such as `rusty/intro_rusty.wav`, `pip/game_018.wav`; up to 8 MB per file), or
 - putting WAVs in `app/src/main/assets/voices/` before building — they are bundled in the APK and played via `AssetFileDescriptor` (WAVs are stored uncompressed).
 
-Imported files take precedence; bundled assets are used when no imported file exists; partial packs work; missing clips fall back to captions. The app never substitutes a system voice. The local 0.2.1 (3) S24 test build bundles the 245-clip mixed suggested pack (RUSTY, ACE and NUTWORTH in ElevenLabs voices; TANK, PIP and WILLOW from Kokoro). Voice assets are gitignored and not committed to this public repository.
+Imported files take precedence; bundled assets are used when no imported file exists; partial packs work; missing clips fall back to captions. The app never substitutes a system voice.
 
-**Synthetic demo voices in this repo:** `voice/audition/` contains 14 WAV clips — generic male/female squirrel announcers plus one intro and one live line for each of the six golfers, in raw and +8% pitch-shifted "squirrel-tinted" variants. They were generated locally with the open-source **Kokoro-82M** model (no cloud TTS). Casting and speeds are in `voice/voice-map-kokoro.csv` and `voice/README-KOKORO.txt`.
 
-**RUSTY — ElevenLabs voice:** `voice/rusty-elevenlabs/rusty/` contains all 44 RUSTY lines voiced with the ElevenLabs “Jarnathan — Confident and Versatile” voice, split from the supplied MP3 recording to 24 kHz 16-bit mono WAV. Details: `voice/RUSTY-ELEVENLABS.txt`, `voice/voice-map-rusty-elevenlabs.csv`.
 
-**ACE — ElevenLabs voice:** `voice/ace-elevenlabs/ace/` contains all 34 ACE lines voiced with the ElevenLabs “Adam — American, Dark and Tough” voice, split from the supplied MP3 recording to 24 kHz 16-bit mono WAV. Details: `voice/ACE-ELEVENLABS.txt`, `voice/voice-map-ace-elevenlabs.csv`.
 
-**NUTWORTH — ElevenLabs voice:** `voice/nutworth-elevenlabs/nutworth/` contains all 39 NUTWORTH lines voiced with the ElevenLabs “Spuds Oxley — Grandpa” voice, split from the supplied MP3 recording to 24 kHz 16-bit mono WAV. Details: `voice/NUTWORTH-ELEVENLABS.txt`, `voice/voice-map-nutworth-elevenlabs.csv`.
 
 **Downloadable packs:**
 
@@ -104,20 +106,27 @@ The AAB is written under `app/build/outputs/bundle/release/`.
 
 - **App icon (512×512):** `assets/play-icon-512.png`
 - **Feature graphic (1024×500):** `assets/play-feature-graphic-1024x500.png`
-- **Screenshots (7 × 1920×1080):** `assets/screenshots/` — crew select (Rusty and Ace), Barron Bend, Croc Creek, Cane Train, voices/banter panel and course overview.
+- **Screenshots (7 × 1920×1080):** `assets/screenshots/`
 
 ## Credits and asset notes
 
 - Mesh/browser code is derived from the project's three.js-based authoring sources; see `app/src/main/assets/three-license.txt` and `web/source/`.
 - **Nunito** is used under the SIL Open Font License; see `app/src/main/assets/OFL.txt`.
-- **Music:** 0.2.2 removed all music/clubhouse support. The original 0.2.0 archive’s `res/raw/clubhouse.mp3` (Hot Chocolate – You Sexy Thing, commercial) is not included in this repository or public/Play builds; the Gradle `checkAudio` task also blocks old `clubhouse.*`/`Clubhouse-Remix.mp3` files under `app/src`. A private 0.2.1 S24 test APK with the user-supplied track is archived outside the repo and is not published. The game uses effects and voices only.
+- Only the two golf effects ship as Android audio resources. Music/clubhouse support was removed in 0.2.2; the build rejects any old private clubhouse resource. The existing 245-clip voice pack is kept in `app/src/main/assets/voices/` for Android builds and embedded in the web edition for all six golfers; no new synthetic voices from the 0.2.3 update archive are used.
 - Voice lines are the project's own script content. Synthetic demo audio uses the open-source Kokoro-82M voice model; verify the model/voice pack licence before commercial redistribution, or replace with human recordings.
+
 
 ## Test status
 
-- `bash tests/run.sh`: PASS — voice allowlist/ZIP import, penalties, spin, all 18 golfer/hole simulations, and `PortraitCheck` framing/mesh-fit checks across 11 portrait sizes (including S24 1080×2340 and 1080×2520).
-- `./gradlew :app:assembleRelease :app:bundleRelease :app:lintRelease` with the White Rabbit upload key: BUILD SUCCESSFUL for 0.2.2 (versionCode 4) public portrait-optimised build with 245 bundled voice WAVs; manifest `screenOrientation=portrait`, targetSdk 36, no `clubhouse`/MP3 resource in APK or AAB; signed with upload cert `b46d37be7376d7d9d4cfbfaf70839be5cb353ab248d612f0bfca60050d4a6f94`.
-- **Public release artifacts (v0.2.2, voices only):** APK SHA-256 `5188d774fa589edc2e715c8a97819e95e7ae3f03d0657ac3978e2f8805a9994b`; AAB SHA-256 `6188c07c8a8fdf7ef22a65e39e8d5f20cb87881858a9883342801ab5a949425d`.
-- **S24 install:** 0.2.2 (4) install pending — S24 (`10.2.3.96:44595`) was unreachable when the patch was built. Earlier 0.2.1 (3) S24 check confirmed portrait and bundled voices worked.
-- **Google Play internal testing:** 0.2.0 (versionCode 2) uploaded and `completed` on the `internal` track (2026-12-31); bundle SHA-256 `18eb0edd6c65e8f743a69981841968b9928ae74dbd74a2b376fca9a90f04dcc7`. 0.2.2 has not been uploaded to Play; public production release is pending store listing assets, content declarations and review.
-- Still to check: on-device 0.2.2 UI/gesture pass (menu, tutorial, HUD, settings, card), full round and resume-after-background, water penalty, and voice import.
+- `bash tests/run.sh`: PASS — voice allowlist/ZIP import, penalties, spin, all 18 golfer/hole simulations and `PortraitCheck` framing/mesh-fit checks across 11 portrait sizes.
+- `node web/source/smoke.cjs 360 800` and `node web/source/smoke.cjs`: PASS — illustrated poses, selector, portrait projections, physics/spin, 54 guide lines, audience filters, recorded-voice preference, 245 embedded clips and intro lookups.
+- `./gradlew :app:assembleRelease :app:bundleRelease :app:lintRelease` with the White Rabbit upload key: BUILD SUCCESSFUL for 0.2.3 (versionCode 5): portrait, targetSdk 36, 2 crew sprite sheets, 245 bundled voice WAVs, no `clubhouse`/MP3 resource in APK or AAB; signed with upload cert `b46d37be7376d7d9d4cfbfaf70839be5cb353ab248d612f0bfca60050d4a6f94`.
+- **Public release artifacts (v0.2.3, existing voices only):** APK SHA-256 `6e1a779a1d767beebc79e7fc33cff581f841f48e77070af1b80d02648181e882`; AAB SHA-256 `446e48dac442c58ac61b60ab81244a49935ffa16b960aa443ed7dfc1e6b80ce7`; web HTML SHA-256 `31ae388effc841bfec83edb385fa64743facfc85ee632d092da43d4aa3952381` (15.7 MB, 245 recorded clips embedded for all six golfers).
+- **Google Play:** 0.2.3 (5) uploaded and `completed` on the `internal` track; production currently has 0.2.2 (4) completed.
+- **S24 install:** 0.2.3 (5) sideload pending — S24 ADB endpoint was closed at build time; 0.2.2 (4) was installed and verified earlier. Android 0.2.3 keeps the existing bundled 245 voices and adds illustrated golfers.
+
+## Portrait verification
+
+Run `bash tests/run.sh` with JDK 17 or newer. The tests cover the water penalty, ZIP import, spin, 18 simulated golfer and hole combinations, plus legacy mesh bounds at 11 portrait sizes on level ground. The browser checks use a simulated renderer. The 0.2.3 build has been compiled and signed; its phone install is pending the S24 ADB port being reopened.
+
+On a device, check cutouts and gesture navigation, preview swing poses, use Overview, start a pull near the lower controls, putt, inspect the scorecard, import voices and background the game. Check a fresh build for shot effects and silence between voice clips.

@@ -15,6 +15,7 @@ import static au.com.whiterabbit.acornair.Golf.*;
 
 public class MainActivity extends Activity {
  private GLSurfaceView surface;
+ private Scene renderer;
  private Golf game;
  private Audio sound;
  private Controls ui;
@@ -35,7 +36,7 @@ public class MainActivity extends Activity {
   game.player=max(0,min(5,prefs.getInt("golfer",5)));sound.effects=prefs.getBoolean("fx",true);
   sound.voices=prefs.getBoolean("voices",true);sound.mode=prefs.getInt("mode",0);
   surface=new GLSurfaceView(this);surface.setEGLContextClientVersion(3);surface.setPreserveEGLContextOnPause(true);
-  surface.setRenderer(new Scene(getAssets(),game));
+  renderer=new Scene(getAssets(),game);surface.setRenderer(renderer);
   FrameLayout frame=new FrameLayout(this);frame.addView(surface);ui=new Controls();frame.addView(ui);
   frame.setOnApplyWindowInsetsListener((v,in)->{
    if(Build.VERSION.SDK_INT>=30){
@@ -91,9 +92,16 @@ public class MainActivity extends Activity {
   double startAim,rot;boolean pulled;
   float scale,w,h,x0,y0;
   long last;
+  final Bitmap[] art=new Bitmap[2];
+  final Rect crop=new Rect();
+  final RectF dest=new RectF();
+  final Paint brush=new Paint(Paint.ANTI_ALIAS_FLAG|Paint.FILTER_BITMAP_FLAG);
   Controls(){
    super(MainActivity.this);setLayerType(LAYER_TYPE_HARDWARE,null);
    p.setTypeface(Typeface.createFromAsset(getAssets(),"nunito.ttf"));setClickable(true);
+   for(int j=0;j<2;j++)try(InputStream file=getAssets().open("crew"+j+".png")){
+    art[j]=BitmapFactory.decodeStream(file);
+   }catch(IOException ex){throw new IllegalStateException(ex);}
   }
   void rect(Canvas c,float x,float y,float a,float b,float r,int color){
    p.setColor(color);c.drawRoundRect(x,y,x+a,y+b,r,r,p);
@@ -126,6 +134,32 @@ public class MainActivity extends Activity {
    for(int i=0;i<lines.size();i++)label(c,lines.get(i),m,top+9+line*(i+.5f),size,width-22,ink);
   }
   void pick(int delta){g.player=(g.player+delta+6)%6;g.rotation=.2;prefs.edit().putInt("golfer",g.player).apply();sound.stopVoice();}
+  void illustrate(Canvas c){
+   boolean menu=g.state==MENU,fly=g.state==FLIGHT,putt=g.club==7;
+   boolean cup=g.state==RESULT&&g.path!=null&&"cup".equals(g.path.result);
+   if(g.overhead||g.state==CARD||g.state==RESULT&&!cup||fly&&g.age>.48)return;
+   int index=(g.player+1)%6,row=index%3,sheet=index/3;
+   double progress=g.state==STRIKE?g.age/g.duration():0;
+   int pose=menu?(drag?abs((int)round((g.rotation-rot)*1.85))%3:2):cup?2:
+      fly?(putt||g.age<.035?0:2):!putt&&(g.power>.09||g.state==STRIKE)&&progress<.73?1:0;
+   int left=410*pose,top=row*418;
+   crop.set(left,top,left+410,top+418);
+   float size=menu?min(w*.644f,h*.388f):min(w*(putt?.402f:.47f),h*.249f);
+   float bx=w*renderer.ballU,by=h*renderer.ballV;
+   if(!menu)size=min(size,bx*.99f);
+   float x=bx-size*.945f,y=by-size*(sheet==0?.953f:.963f);
+   if(menu){x=(w-size)/2;y=h*.302f-size*.5f;}
+   if(menu||cup)y-=(float)(size*(cup?.068*abs(sin(g.age*7)):.009*sin(g.elapsed*2)));
+   if(fly&&g.player==3&&!putt)y-=size*.065f*sin(PI*g.age/.48);
+   if(pose==1&&!menu)y+=size*(float)(g.power*(g.player==2?.055:.023));
+   if(putt&&!menu&&!fly&&!cup)x-=size*.09f*(float)(g.power*(1-progress));
+   float fade=fly?(float)min(1,(.48-g.age)/.23):1;
+   brush.setColor(0xff173e24);brush.setAlpha((int)(69*fade));
+   c.drawOval(x+size*.19f,y+size*.9f,x+size*.84f,y+size*.984f,brush);
+   brush.setAlpha((int)(255*fade));
+   dest.set(x,y,x+size,y+size*418/410);
+   c.drawBitmap(art[sheet],crop,dest,brush);
+  }
   void menu(Canvas c){
    float m=w/2,b=min(w-24,436),a=m-b/2;
    float block=min(318,h*.43f),top=h-block-11;
@@ -250,7 +284,7 @@ public class MainActivity extends Activity {
     w=getWidth()/scale;h=getHeight()/scale;c.save();c.scale(scale,scale);areas.clear();actions.clear();
     if(!dialog&&!lesson)tick(last==0?0:min(.08,(now-last)*.001));
     last=now;
-    if(!dialog&&!lesson){if(g.state==MENU)menu(c);else if(g.state==CARD)card(c);else course(c);}
+    if(!dialog&&!lesson){illustrate(c);if(g.state==MENU)menu(c);else if(g.state==CARD)card(c);else course(c);}
     if(!dialog&&!lesson&&!drag&&!g.overhead&&now<sound.until&&(g.state==AIM||g.state==RESULT||g.state==CARD)){
      caption(c,sound.caption,g.state==CARD?max(8,h/2-254):143,min(w-22,442),13,CREAM,DARK);
     }

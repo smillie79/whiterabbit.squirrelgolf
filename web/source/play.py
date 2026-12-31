@@ -6,6 +6,7 @@ with sync_playwright() as pw:
     for size in [(915,412),(412,915)]:
         p=b.new_page(viewport={'width':size[0],'height':size[1]});er=[];p.on('pageerror',lambda e:er.append(str(e)))
         p.goto('file://'+__import__('os').getcwd()+'/Acorn-Air-3D.html');p.wait_for_function("golf.s.state==='aim'",timeout=30000)
+        p.click("#crewClose");p.click("#coachSkip",timeout=10000)
         X,Y=size;u=min(X,Y);tag='L' if X>Y else 'P'
         p.wait_for_timeout(700);p.screenshot(path=f'/tmp/{tag}tee.png')
         for hole in range(3 if tag=='L' else 1):
@@ -22,7 +23,7 @@ with sync_playwright() as pw:
                 if p.evaluate('golf.s.state')=='needle':
                     p.wait_for_function('Math.abs(golf.s.needle)<.3',polling=8);p.mouse.click(X*.5,Y*.5)
                 if hole==1 and n==0:p.wait_for_timeout(1500);p.screenshot(path='/tmp/Lfly.png')
-                p.evaluate("()=>{for(let i=0;i<1200&&golf.s.live;i++)golf.tick(1/60)}")
+                p.evaluate("()=>{for(let i=0;i<1500&&(golf.s.live||golf.s.state==='strike');i++)golf.tick(1/60)}")
             print(tag,p.evaluate("[golf.s.hole+1,golf.s.card[golf.s.hole]]"),flush=True)
             p.wait_for_selector('#next');p.wait_for_function("!document.querySelector('#card').hidden");p.wait_for_timeout(200)
             if hole<2 and tag=='L':p.click('#next');p.wait_for_function(f"golf.s.hole==={hole+1}&&golf.s.state==='aim'",timeout=30000)
