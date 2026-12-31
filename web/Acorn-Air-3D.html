@@ -4914,7 +4914,7 @@ function setMode(m){
 }
 function chooseLine(...events){
  if(audience==='O')return '';
- const vb=voiceBook[String(selected)];
+ const vb=(window.VOICE_BOOK||{})[String(selected)];
  if(Array.isArray(vb)&&vb.length){
   for(const event of events){
    if(!event)continue;
