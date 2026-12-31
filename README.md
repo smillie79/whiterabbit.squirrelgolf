@@ -55,10 +55,14 @@ Imported files take precedence; partial packs work; missing clips fall back to c
 
 **Synthetic demo voices in this repo:** `voice/audition/` contains 14 WAV clips — generic male/female squirrel announcers plus one intro and one live line for each of the six golfers, in raw and +8% pitch-shifted "squirrel-tinted" variants. They were generated locally with the open-source **Kokoro-82M** model (no cloud TTS). Casting and speeds are in `voice/voice-map-kokoro.csv` and `voice/README-KOKORO.txt`.
 
+**RUSTY — ElevenLabs voice:** `voice/rusty-elevenlabs/rusty/` contains all 44 RUSTY lines voiced with the ElevenLabs “Jarnathan — Confident and Versatile” voice, split from the supplied MP3 recording to 24 kHz 16-bit mono WAV. Details: `voice/RUSTY-ELEVENLABS.txt`, `voice/voice-map-rusty-elevenlabs.csv`.
+
 **Downloadable packs:**
 
+- 245-clip suggested pack with RUSTY in the ElevenLabs voice and the other five golfers from Kokoro (26 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Pack-0.2.0-Suggested-RUSTY-ElevenLabs.zip>
+- RUSTY-only ElevenLabs partial pack — 44 clips (4.5 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Pack-RUSTY-ElevenLabs-0.2.0.zip>
 - Audition ZIP (3.3 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Audition-0.2.0.zip>
-- 245-clip suggested WAV pack (27 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Pack-0.2.0-Kokoro-Suggested.zip>
+- All-Kokoro 245-clip suggested WAV pack (27 MB): <https://games.white-rabbit.com.au/squirrel-golf/voices/Acorn-Air-Voice-Pack-0.2.0-Kokoro-Suggested.zip>
 - Casting notes: <https://games.white-rabbit.com.au/squirrel-golf/voices/casting-notes.txt>
 
 The 245-clip pack follows the suggested list (each line assigned to one golfer). For every golfer to be able to say every shared line, use the 1,440-clip `all-voices.jsonl` list; the casting map makes that a larger export.

@@ -1,0 +1,23 @@
+RUSTY VOICE — ELEVENLABS "JARNATHAN - CONFIDENT AND VERSATILE"
+
+Source recording: ElevenLabs_2026-12-31T07_51_24_Jarnathan - Confident and Versatile_pvc_s50_sim75_v4.mp3
+Source SHA-256: 153d9b293f0b0d585d3cab2c184905069d9d3b06ad7501f513cc6690265455ce
+Contents: all 44 RUSTY lines from voice/RUSTY.csv, in CSV order, split at pauses and aligned to the
+text with local whisper.cpp (small.en). Output format: RIFF WAV, 24 kHz, 16-bit PCM, mono, 8 ms fades.
+
+Files:
+  voice/rusty-elevenlabs/rusty/<id>.wav — 44 clips matching voice/RUSTY.csv
+  voice/voice-map-rusty-elevenlabs.csv — casting metadata
+
+Downloadable packs:
+  Acorn-Air-Voice-Pack-RUSTY-ElevenLabs-0.2.0.zip — 44 RUSTY clips (partial pack; import on top of
+    the suggested pack or alone; replaces matching RUSTY clips)
+  Acorn-Air-Voice-Pack-0.2.0-Suggested-RUSTY-ElevenLabs.zip — all 245 suggested clips, with RUSTY
+    voiced by ElevenLabs and the other five golfers from the Kokoro-82M suggested pack
+
+Import: copy the ZIP to the phone, then in Squirrel Golf open Sound & voices → Import WAV ZIP. The
+importer accepts rusty/<id>.wav and reports how many clips were installed. The app never records or
+uploads your voice.
+
+This is a synthetic AI-generated voice. Confirm the ElevenLabs plan/licence covers redistribution
+before commercial publication.

@@ -1,0 +1,2 @@
+character,voice_key,base_voice,provider,voice,source_file,notes
+RUSTY,rusty,male,ElevenLabs,"Jarnathan - Confident and Versatile (PVC s50 sim75 v4)",rusty-jarnathan.mp3,"44 suggested RUSTY lines; source MP3 SHA-256 153d9b293f0b0d585d3cab2c184905069d9d3b06ad7501f513cc6690265455ce; split to 24 kHz 16-bit mono WAV using pause/Whisper alignment"
