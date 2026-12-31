@@ -1,0 +1,24 @@
+NUTWORTH VOICE — ELEVENLABS "SPUDS OXLEY - GRANDPA"
+
+Source recording: ElevenLabs_2026-12-31T08_09_33_Spuds Oxley - Grandpa _pvc_s50_sim75_v4.mp3
+Source SHA-256: be16418d294ceca3669372560c11264e6af87379fbe3bb0f85e051e0ba12c47a
+Contents: all 39 NUTWORTH lines from voice/NUTWORTH.csv, in CSV order, split at pauses and aligned to
+the text with local whisper.cpp (small.en). Output format: RIFF WAV, 24 kHz, 16-bit PCM, mono, 8 ms fades.
+
+Files:
+  voice/nutworth-elevenlabs/nutworth/<id>.wav — 39 clips matching voice/NUTWORTH.csv
+  voice/voice-map-nutworth-elevenlabs.csv — casting metadata
+
+Downloadable packs:
+  Acorn-Air-Voice-Pack-NUTWORTH-ElevenLabs-0.2.0.zip — 39 NUTWORTH clips (partial pack; import on top
+    of the suggested pack or alone; replaces matching NUTWORTH clips)
+  Acorn-Air-Voice-Pack-0.2.0-Suggested-RUSTY-ACE-NUTWORTH-ElevenLabs.zip — all 245 suggested clips,
+    with RUSTY, ACE and NUTWORTH voiced by ElevenLabs and the other three golfers from the Kokoro-82M
+    suggested pack
+
+Import: copy the ZIP to the phone, then in Squirrel Golf open Sound & voices → Import WAV ZIP. The
+importer accepts nutworth/<id>.wav and reports how many clips were installed. The app never records
+or uploads your voice.
+
+This is a synthetic AI-generated voice. Confirm the ElevenLabs plan/licence covers redistribution
+before commercial publication.

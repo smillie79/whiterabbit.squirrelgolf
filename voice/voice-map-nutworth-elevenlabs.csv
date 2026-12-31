@@ -1,0 +1,2 @@
+character,voice_key,base_voice,provider,voice,source_file,notes
+NUTWORTH,nutworth,male,ElevenLabs,"Spuds Oxley - Grandpa (PVC s50 sim75 v4)",nutworth-spuds.mp3,"39 suggested NUTWORTH lines; source MP3 SHA-256 be16418d294ceca3669372560c11264e6af87379fbe3bb0f85e051e0ba12c47a; split to 24 kHz 16-bit mono WAV using pause/Whisper alignment"
